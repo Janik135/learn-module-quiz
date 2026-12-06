@@ -5,8 +5,8 @@
       "id": "F01",
       "behavior": "Import pipeline resolves course AI-200T00 -> its learning paths -> modules -> knowledge-check unit YAML path, and parses a unit YAML into questions with choices, isCorrect flags and explanations.",
       "verification": "node --test tests/unit/import-parse.test.mjs",
-      "state": "not_started",
-      "evidence": null
+      "state": "passing",
+      "evidence": "`node --test tests/unit/import-parse.test.mjs` exited 0 on 2026-11-29T19:19:53.397Z (base commit bd0f17a)"
     },
     {
       "id": "F02",
