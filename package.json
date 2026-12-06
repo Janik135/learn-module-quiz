@@ -15,7 +15,8 @@
     "e2e": "playwright test",
     "check": "npm test && npm run validate && npm run e2e",
     "features": "node scripts/verify-features.mjs",
-    "start": "node scripts/open-app.mjs"
+    "start": "node scripts/open-app.mjs",
+    "serve": "node scripts/serve.mjs"
   },
   "dependencies": {
     "js-yaml": "^4.1.0"
