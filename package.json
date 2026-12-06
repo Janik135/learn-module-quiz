@@ -13,7 +13,7 @@
     "test": "node --test \"tests/unit/**/*.test.mjs\"",
     "validate": "node scripts/validate-data.mjs",
     "e2e": "playwright test",
-    "check": "npm test && npm run e2e",
+    "check": "npm test && npm run validate && npm run e2e",
     "features": "node scripts/verify-features.mjs",
     "start": "node scripts/open-app.mjs"
   },
