@@ -17,9 +17,6 @@ if (active.length > 1) {
   process.exit(1);
 }
 
-let commit = 'uncommitted';
-try { commit = execSync('git rev-parse --short HEAD', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch { /* no commits yet */ }
-
 let failed = 0;
 for (const f of list.features) {
   if (only ? f.id !== only : f.state === 'not_started') continue;
@@ -29,7 +26,6 @@ for (const f of list.features) {
     if (f.state !== 'passing') console.log('PASS (now passing)');
     else console.log('PASS');
     f.state = 'passing';
-    f.evidence = `\`${f.verification}\` exited 0 on ${new Date().toISOString()} (base commit ${commit})`;
   } catch (e) {
     failed++;
     const out = `${e.stdout ?? ''}${e.stderr ?? ''}`.trim().split('\n').slice(-15).join('\n');

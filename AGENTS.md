@@ -16,7 +16,7 @@ CC BY 4.0 repo `MicrosoftDocs/learn`. The app is a static page: `app/index.html`
 - Unit tests: `npm test` · E2E tests: `npm run e2e` · Data check: `npm run validate`
 - Full verification: `npm run check`
 - Feature gate: `npm run features` (runs each feature's verification, updates states)
-- Refresh questions: `npm run import` (all exams, ~2 min) or `npm run import -- AZ-104 AI-200`
+- Refresh questions: `npm run import` (all exams, a few minutes) or `npm run import -- AZ-104 AI-200`
 - Open the app: `npm start`
 
 ## Session routine
@@ -27,4 +27,4 @@ End: `npm run check` and `npm run features` green, no debug code or temp files l
 - `docs/ARCHITECTURE.md`: module layout and data flow (read before changing code)
 - `docs/DATA.md`: data layout, import pipeline, coverage limits, failure policy (read before touching import or data)
 - `DECISIONS.md`: why things are the way they are
-- `PROGRESS.md`: current state and next steps
+- `PROGRESS.md`: current state, known issues and ideas

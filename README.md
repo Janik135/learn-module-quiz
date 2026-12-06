@@ -3,7 +3,7 @@
 Shuffled practice quizzes for Microsoft certification exams, built from the **module assessment
 questions** of each exam's official learning paths on Microsoft Learn.
 
-- 41 exams (AZ-104, AZ-900, AI-200, SC-900, DP-600, GH-300, …), about 2,500 questions
+- 40+ exams (AZ-104, AZ-900, AI-200, SC-900, DP-600, GH-300, …) with thousands of questions
 - Shuffled questions and answers, explanations for every choice, link to the source module
 - Pick an exam, a learning path or a single module, and how many questions
 - Results per learning path; wrong answers are saved so you can practise just your mistakes
@@ -27,11 +27,17 @@ npm run serve      # or serve it at http://localhost:8080
 
 ## Refresh the questions
 ```
-npm run import                 # all exams (~2 minutes)
+npm run import                   # all exams (a few minutes; Learn rate-limits requests)
 npm run import -- AZ-104 AI-200  # selected exams
-npm run check                  # unit tests, data validation, E2E tests
+npm run check                    # unit tests, data validation, E2E tests
 ```
 A GitHub Actions workflow does this weekly and deploys `app/` to GitHub Pages when everything passes.
+
+## Contributing
+Read [AGENTS.md](AGENTS.md) first. It lists the constraints, the commands and links to
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DATA.md](docs/DATA.md).
+Each feature in `feature_list.json` has a verification command; `npm run check` must pass before a change is merged.
+`DECISIONS.md` records why things are the way they are.
 
 ## Attribution
 Questions and explanations are from [Microsoft Learn](https://learn.microsoft.com/training/)
