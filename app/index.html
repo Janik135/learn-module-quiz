@@ -4,8 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI-200 Practice Quiz</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main id="app"><h1>AI-200 Practice Quiz</h1></main>
+  <header class="top">
+    <div class="wrap">
+      <span class="brand">AI-200 <span class="brand-sub">Practice Quiz</span></span>
+    </div>
+  </header>
+  <main class="wrap" id="app" aria-live="polite"></main>
+  <footer class="wrap foot" id="footer"></footer>
+
+  <!-- Classic scripts only: the app must work from file:// (see AGENTS.md). -->
+  <script src="questions.js"></script>
+  <script src="quiz-core.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
