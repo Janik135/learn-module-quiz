@@ -1,0 +1,1240 @@
+{
+  "exam": "AI-300",
+  "course": "AI-300T00",
+  "title": "Operationalize machine learning and generative AI solutions",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.wwl.build-first-machine-operations-workflow",
+      "title": "Operationalize machine learning models (MLOps)",
+      "url": "https://learn.microsoft.com/en-us/training/paths/build-first-machine-operations-workflow/"
+    },
+    {
+      "uid": "learn.wwl.operationalize-gen-ai-apps",
+      "title": "Operationalize generative AI applications (GenAIOps)",
+      "url": "https://learn.microsoft.com/en-us/training/paths/operationalize-gen-ai-apps/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.wwl.design-machine-learning-model-training-solution",
+      "title": "Get started with machine learning in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-machine-learning-model-training-solution/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/design-machine-learning-model-training-solution/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/design-machine-learning-model-training-solution/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.experiment-azure-machine-learning",
+      "title": "Experiment with Azure Machine Learning",
+      "url": "https://learn.microsoft.com/en-us/training/modules/experiment-azure-machine-learning/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/experiment-azure-machine-learning/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/experiment-azure-machine-learning/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.run-training-scripts-track-models-mlflow",
+      "title": "Run training scripts and track models with MLflow in Azure Machine Learning",
+      "url": "https://learn.microsoft.com/en-us/training/modules/run-training-scripts-track-models-mlflow/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/run-training-scripts-track-models-mlflow/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/run-training-scripts-track-models-mlflow/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.perform-hyperparameter-tuning-azure-machine-learning-pipelines",
+      "title": "Perform hyperparameter tuning with Azure Machine Learning",
+      "url": "https://learn.microsoft.com/en-us/training/modules/perform-hyperparameter-tuning-azure-machine-learning-pipelines/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/perform-hyperparameter-tuning-azure-machine-learning-pipelines/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/perform-hyperparameter-tuning-azure-machine-learning-pipelines/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.run-pipelines-azure-machine-learning",
+      "title": "Run pipelines in Azure Machine Learning",
+      "url": "https://learn.microsoft.com/en-us/training/modules/run-pipelines-azure-machine-learning/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/run-pipelines-azure-machine-learning/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/run-pipelines-azure-machine-learning/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions",
+      "title": "Automate model training with GitHub Actions",
+      "url": "https://learn.microsoft.com/en-us/training/modules/trigger-azure-machine-learn-jobs-github-actions/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/trigger-azure-machine-learn-jobs-github-actions/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/trigger-azure-machine-learn-jobs-github-actions/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.deploy-model-github-actions",
+      "title": "Deploy and monitor a model in Azure Machine Learning",
+      "url": "https://learn.microsoft.com/en-us/training/modules/deploy-model-github-actions/",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/deploy-model-github-actions/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/deploy-model-github-actions/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.plan-prepare-genaiops",
+      "title": "Plan and prepare a GenAIOps solution",
+      "url": "https://learn.microsoft.com/en-us/training/modules/plan-prepare-genaiops/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/plan-prepare-genaiops/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/plan-prepare-genaiops/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.prompt-versioning-genaiops",
+      "title": "Manage prompts for agents in Microsoft Foundry with GitHub",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-versioning-genaiops/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/prompt-versioning-genaiops/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/prompt-versioning-genaiops/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.evaluate-optimize-agents",
+      "title": "Evaluate and optimize AI agents through structured experiments",
+      "url": "https://learn.microsoft.com/en-us/training/modules/evaluate-optimize-agents/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/evaluate-optimize-agents/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/evaluate-optimize-agents/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.optimize-finetune-agents",
+      "title": "Fine-tune models for AI agents with managed training in Microsoft Foundry",
+      "url": "https://learn.microsoft.com/en-us/training/modules/optimize-finetune-agents/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/optimize-finetune-agents/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/optimize-finetune-agents/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.automated-evaluation-genaiops",
+      "title": "Automate AI evaluations with Microsoft Foundry and GitHub Actions",
+      "url": "https://learn.microsoft.com/en-us/training/modules/automated-evaluation-genaiops/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/automated-evaluation-genaiops/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/automated-evaluation-genaiops/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.monitor-generative-ai-app",
+      "title": "Monitor your generative AI application",
+      "url": "https://learn.microsoft.com/en-us/training/modules/monitor-generative-ai-app/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/monitor-generative-ai-app/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/monitor-generative-ai-app/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.tracing-generative-ai-app",
+      "title": "Analyze and debug your generative AI app with tracing",
+      "url": "https://learn.microsoft.com/en-us/training/modules/tracing-generative-ai-app/",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/tracing-generative-ai-app/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/tracing-generative-ai-app/8-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.wwl.design-machine-learning-model-training-solution#1",
+      "module": "learn.wwl.design-machine-learning-model-training-solution",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "What does Automated machine learning in Azure Machine Learning enable you to do?",
+      "choices": [
+        {
+          "text": "Automatically deploy new versions of a model as they're trained",
+          "correct": false,
+          "explanation": "Incorrect. Automated machine learning does not automatically deploy models."
+        },
+        {
+          "text": "Automatically provision Azure Machine Learning workspaces for new data scientists in an organization",
+          "correct": false,
+          "explanation": "Incorrect. Automated machine learning does not automate workspace provisioning."
+        },
+        {
+          "text": "Automatically run multiple training jobs using different algorithms and parameters to find the best model",
+          "correct": true,
+          "explanation": "Correct. Automated machine learning runs multiple training jobs, varying algorithms and parameters, to find the best model for your data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.design-machine-learning-model-training-solution#2",
+      "module": "learn.wwl.design-machine-learning-model-training-solution",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "Which of the following factors should you consider when choosing a service to train a machine learning model?",
+      "choices": [
+        {
+          "text": "The number of users in your organization.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "How much time you want to invest in model training.",
+          "correct": true,
+          "explanation": "Correct."
+        },
+        {
+          "text": "The approximate number of predictions the model needs to make in a month.",
+          "correct": false,
+          "explanation": "Incorrect."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.design-machine-learning-model-training-solution#3",
+      "module": "learn.wwl.design-machine-learning-model-training-solution",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "What is a key feature of Azure Machine Learning that supports end-to-end machine learning workflows?",
+      "choices": [
+        {
+          "text": "It provides ready-to-use models for image classification.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "It requires integration with Microsoft Fabric to deploy models.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "It offers centralized dataset management and automated machine learning.",
+          "correct": true,
+          "explanation": "Correct."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.experiment-azure-machine-learning#1",
+      "module": "learn.wwl.experiment-azure-machine-learning",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A data scientist wants to use automated machine learning to find the model with the best AUC_weighted metric. Which parameter of the classification function should be configured?",
+      "choices": [
+        {
+          "text": "`task='AUC_weighted'`",
+          "correct": false,
+          "explanation": "Incorrect. Task is used to specify whether you're training a classification, regression, or forecasting model."
+        },
+        {
+          "text": "`target_column_name='AUC_weighted'`",
+          "correct": false,
+          "explanation": "Incorrect. The target is the column you want to predict."
+        },
+        {
+          "text": "`primary_metric='AUC_weighted'`",
+          "correct": true,
+          "explanation": "Correct. Set the primary metric to the performance score for which you want to optimize the model."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.experiment-azure-machine-learning#2",
+      "module": "learn.wwl.experiment-azure-machine-learning",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A data scientist has preprocessed the training data and wants to use automated machine learning to quickly iterate through various algorithms. The data shouldn't be changed. Which featurization mode should they use?",
+      "choices": [
+        {
+          "text": "`auto`",
+          "correct": false,
+          "explanation": "Incorrect. Auto enables automatic featurization, which transforms the data."
+        },
+        {
+          "text": "`custom`",
+          "correct": false,
+          "explanation": "Incorrect. Custom enables custom featurization."
+        },
+        {
+          "text": "`off`",
+          "correct": true,
+          "explanation": "Correct. Setting featurization to off prevents AutoML from applying any preprocessing transformations to the data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.experiment-azure-machine-learning#3",
+      "module": "learn.wwl.experiment-azure-machine-learning",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "You want to train a diabetes classification model with the scikit-learn library. You want to focus on experimenting with the model, and minimize the effort needed to log the model's results. Which logging method should you use?",
+      "choices": [
+        {
+          "text": "Autologging",
+          "correct": true,
+          "explanation": "Correct. You can use autologging with scikit-learn. Enabling autologging minimizes the effort needed to log the model's results."
+        },
+        {
+          "text": "Custom logging",
+          "correct": false,
+          "explanation": "Incorrect. With custom logging you have to manually log parameters, metrics, and artifacts."
+        },
+        {
+          "text": "A combination of autologging and custom logging.",
+          "correct": false,
+          "explanation": "Incorrect. Custom logging won't minimize the effort."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.run-training-scripts-track-models-mlflow#1",
+      "module": "learn.wwl.run-training-scripts-track-models-mlflow",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A data scientist wants to run a script as a command job to train a PyTorch model, setting the batch size and learning rate hyperparameters to specified values each time the job runs. What should be done by the data scientist?",
+      "choices": [
+        {
+          "text": "Create multiple script files – one for each batch size and learning rate combination you want to use.",
+          "correct": false,
+          "explanation": "Incorrect. To use different values each time, define arguments in the script and pass them using the arguments parameter of the command job."
+        },
+        {
+          "text": "Set the batch size and learning rate properties of the command job before submitting the job.",
+          "correct": false,
+          "explanation": "Incorrect. To use different values each time, define arguments in the script and pass them using the arguments parameter of the command job."
+        },
+        {
+          "text": "Add arguments for batch size and learning rate to the script, and set them in the command property of the command job.",
+          "correct": true,
+          "explanation": "Correct. To use different values each time, define arguments in the script and pass them using the arguments parameter of the command job."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.run-training-scripts-track-models-mlflow#2",
+      "module": "learn.wwl.run-training-scripts-track-models-mlflow",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A data scientist has trained a model in a notebook. The model should be retrained every week on new data. What should the data scientist do to make the code production-ready?",
+      "choices": [
+        {
+          "text": "Copy and paste the code from each cell to a script.",
+          "correct": false,
+          "explanation": "Incorrect. The code in a notebook is likely to contain nonessential exploratory code that should be omitted in a script."
+        },
+        {
+          "text": "Convert the code to one function in a script that reads the data and trains the model.",
+          "correct": false,
+          "explanation": "Incorrect. A script will be easier to test and maintain by others when it exists of multiple functions."
+        },
+        {
+          "text": "Convert the code to multiple functions in a script that read the data and train the model.",
+          "correct": true,
+          "explanation": "Correct. A script consisting of multiple functions is best to use for production workloads."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.run-training-scripts-track-models-mlflow#3",
+      "module": "learn.wwl.run-training-scripts-track-models-mlflow",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A data scientist trains a regression model and wants to track the model's performance by storing the Root Mean Squared Error (RMSE) with the experiment run. Which method can be used to log the RMSE?",
+      "choices": [
+        {
+          "text": "`mlflow.log_param()`",
+          "correct": false,
+          "explanation": "Incorrect. Use `mlflow.log_param()` to log an input parameter."
+        },
+        {
+          "text": "`mlflow.log_artifact()`",
+          "correct": false,
+          "explanation": "Incorrect. Use `mlflow.artifact()` to log plots and images."
+        },
+        {
+          "text": "`mlflow.log_metric()`",
+          "correct": true,
+          "explanation": "Correct. Use `mlflow.log_metric()` to log a metric like the RMSE."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.run-training-scripts-track-models-mlflow#4",
+      "module": "learn.wwl.run-training-scripts-track-models-mlflow",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "When a data scientist enables MLflow autologging, where can all model assets be found?",
+      "choices": [
+        {
+          "text": "In the model folder under **Outputs + logs**.",
+          "correct": true,
+          "explanation": "Correct. Model assets like the model pickle file will be stored in the model folder under Outputs + logs."
+        },
+        {
+          "text": "In the outputs folder under **Outputs + logs**.",
+          "correct": false,
+          "explanation": "Incorrect. When the data scientist enables autologging, the model assets won't be stored in the outputs folder."
+        },
+        {
+          "text": "In the model folder under **Metrics**.",
+          "correct": false,
+          "explanation": "Incorrect. Artifacts like the model assets aren't stored under Metrics."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.perform-hyperparameter-tuning-azure-machine-learning-pipelines#1",
+      "module": "learn.wwl.perform-hyperparameter-tuning-azure-machine-learning-pipelines",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "You plan to use hyperparameter tuning to find optimal discrete values for a set of hyperparameters. You want to try every possible combination of a set of specified discrete values. Which kind of sampling should you use?",
+      "choices": [
+        {
+          "text": "Random sampling",
+          "correct": false,
+          "explanation": "Incorrect. You should use grid sampling to try every combination of discrete hyperparameter values."
+        },
+        {
+          "text": "Grid sampling",
+          "correct": true,
+          "explanation": "Correct. You should use grid sampling to try every combination of discrete hyperparameter values."
+        },
+        {
+          "text": "Bayesian sampling",
+          "correct": false,
+          "explanation": "Incorrect. You should use grid sampling to try every combination of discrete hyperparameter values."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.perform-hyperparameter-tuning-azure-machine-learning-pipelines#2",
+      "module": "learn.wwl.perform-hyperparameter-tuning-azure-machine-learning-pipelines",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "You're using hyperparameter tuning to train an optimal model based on a target metric named \"AUC\". What should you do in your training script?",
+      "choices": [
+        {
+          "text": "Import the logging package and use a logging.info() statement to log the AUC.",
+          "correct": false,
+          "explanation": "Incorrect. Your script needs to use MLflow to log the primary metric to the run using the same name as specified in the sweep job."
+        },
+        {
+          "text": "Include a print() statement to write the AUC value to the standard output stream.",
+          "correct": false,
+          "explanation": "Incorrect. Your script needs to use MLflow to log the primary metric to the run using the same name as specified in the sweep job."
+        },
+        {
+          "text": "Use a mlflow.log_metric() statement to log the AUC value.",
+          "correct": true,
+          "explanation": "Correct. Your script needs to use MLflow to log the primary metric to the run using the same name as specified in the sweep job."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.run-pipelines-azure-machine-learning#1",
+      "module": "learn.wwl.run-pipelines-azure-machine-learning",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "You're creating a pipeline that includes two steps. Step 1 prepares some data, and step 2 uses the preprocessed data to train a model. Which option should you use as input to the second step to train the model?",
+      "choices": [
+        {
+          "text": "`pipeline_job_input`",
+          "correct": false,
+          "explanation": "Incorrect. `pipeline_job_input` represents the input of the pipeline job."
+        },
+        {
+          "text": "`prep_data.outputs.output_data`",
+          "correct": true,
+          "explanation": "Correct. `prep_data.outputs.output_data` is the output of the step that prepares the data."
+        },
+        {
+          "text": "`train_model.outputs.model_output`",
+          "correct": false,
+          "explanation": "Incorrect. `train_model.outputs.model_output` is the output of the step that trains the model."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.run-pipelines-azure-machine-learning#2",
+      "module": "learn.wwl.run-pipelines-azure-machine-learning",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "You've built a pipeline that you want to run every week. You want to take a simple approach to creating a schedule. Which class can you use to create the schedule that runs once per week?",
+      "choices": [
+        {
+          "text": "RecurrencePattern",
+          "correct": false,
+          "explanation": "Incorrect. You need the RecurrenceTrigger class to create a schedule that runs at a regular interval."
+        },
+        {
+          "text": "JobSchedule",
+          "correct": false,
+          "explanation": "Incorrect. You need the RecurrenceTrigger class to create a schedule that runs at a regular interval."
+        },
+        {
+          "text": "RecurrenceTrigger",
+          "correct": true,
+          "explanation": "Correct. You need the RecurrenceTrigger class to create a schedule that runs at a regular interval."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions#1",
+      "module": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A team stores its training scripts, pipeline component YAML files, and a trained model binary in the same GitHub repository. Which item is misplaced?",
+      "choices": [
+        {
+          "text": "The trained model binary.",
+          "correct": true,
+          "explanation": "Correct. Register the binary as a named and versioned model asset in Azure Machine Learning. Git is better suited to the text-based assets that define how the model is produced."
+        },
+        {
+          "text": "The pipeline component YAML files.",
+          "correct": false,
+          "explanation": "Incorrect. Component YAML files define reusable pipeline steps and belong in the repository alongside the scripts they reference. They're text-based and change alongside code."
+        },
+        {
+          "text": "The training scripts.",
+          "correct": false,
+          "explanation": "Incorrect. Training scripts are the core code asset that defines how a model is produced. They belong in the repository so they can be versioned, reviewed, and traced to model outputs."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions#2",
+      "module": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A data scientist directly pushes a change to the `main` branch that breaks the training script. Which practice would have prevented this?",
+      "choices": [
+        {
+          "text": "A branch protection rule blocking direct pushes to `main`, combined with a pull request process.",
+          "correct": true,
+          "explanation": "Correct. A branch protection rule can restrict direct pushes to `main`. The pull request process then provides review and validation checkpoints before a change merges."
+        },
+        {
+          "text": "A scheduled workflow that tests `main` nightly.",
+          "correct": false,
+          "explanation": "Incorrect. A nightly test would detect the break after it happened, not before. It doesn't prevent the direct push."
+        },
+        {
+          "text": "A repository secret that stores Azure credentials for the main branch only.",
+          "correct": false,
+          "explanation": "Incorrect. Repository secrets store credentials for workflows, not access controls. They don't restrict who can push to a branch."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions#3",
+      "module": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A team wants linting to run automatically whenever someone opens a pull request, and the merge must be blocked if linting fails. Which two GitHub features work together to enforce this?",
+      "choices": [
+        {
+          "text": "A workflow with a `pull_request` trigger, and a branch protection rule that requires that workflow's status check.",
+          "correct": true,
+          "explanation": "Correct. The `pull_request` trigger starts the workflow on every pull request. The branch protection rule then makes the linting status check mandatory, so the merge button stays disabled until the check passes."
+        },
+        {
+          "text": "A workflow with a `push` trigger on `main`, and a required reviewer approval.",
+          "correct": false,
+          "explanation": "Incorrect. A `push` trigger on `main` fires after a change has already merged — it can't block a failing change before it reaches `main`."
+        },
+        {
+          "text": "A scheduled workflow and a GitHub environment with required reviewers.",
+          "correct": false,
+          "explanation": "Incorrect. A scheduled workflow runs on a timer, not in response to pull requests. It wouldn't validate a specific proposed change at the time it's opened."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions#4",
+      "module": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A team uses a service principal with client secrets stored in GitHub secrets to authenticate their training workflow to Azure. A security review recommends switching to workload identity federation with OIDC. What is the primary security benefit?",
+      "choices": [
+        {
+          "text": "Workload identity federation issues short-lived tokens at runtime instead of storing long-lived credentials, so a compromised token has a limited window of validity.",
+          "correct": true,
+          "explanation": "Correct. With OIDC, no persistent credential is stored. GitHub issues a token only for that workflow run, and Azure validates it directly. There's no secret to rotate or leak."
+        },
+        {
+          "text": "Workload identity federation automatically assigns the service principal the minimum required Azure role.",
+          "correct": false,
+          "explanation": "Incorrect. Workload identity federation changes how authentication works, not which Azure role is assigned. Role assignment is a separate configuration step regardless of the authentication method."
+        },
+        {
+          "text": "Workload identity federation stores credentials encrypted in Azure Key Vault instead of GitHub secrets.",
+          "correct": false,
+          "explanation": "Incorrect. Workload identity federation eliminates the need to store credentials at all. It doesn't move them to Key Vault — it replaces them with short-lived OIDC tokens."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions#5",
+      "module": "learn.wwl.trigger-azure-machine-learn-jobs-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "Azure Event Grid reports that new training data arrived in storage. The team wants this event to start a GitHub Actions retraining workflow. Why does the design use an intermediary?",
+      "choices": [
+        {
+          "text": "GitHub Actions doesn't natively subscribe to Event Grid events, so an intermediary can receive the event, authenticate to GitHub, and send a `repository_dispatch` call.",
+          "correct": true,
+          "explanation": "Correct. The intermediary translates the Azure event into an authenticated GitHub event that the workflow can receive."
+        },
+        {
+          "text": "Event Grid can send events only to services in the same Azure subscription.",
+          "correct": false,
+          "explanation": "Incorrect. Event Grid supports several event handlers. The intermediary is needed here because GitHub Actions doesn't natively subscribe to Event Grid events."
+        },
+        {
+          "text": "A `repository_dispatch` event requires a pull request to exist before it can be sent.",
+          "correct": false,
+          "explanation": "Incorrect. A `repository_dispatch` event is an API-level event with no dependency on pull requests. It can be sent by any authorized caller at any time."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.deploy-model-github-actions#1",
+      "module": "learn.wwl.deploy-model-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A clinic's scheduling system needs an immediate no-show risk score the moment staff book an appointment. Which endpoint type should the team deploy the model to?",
+      "choices": [
+        {
+          "text": "Batch endpoint",
+          "correct": false,
+          "explanation": "Incorrect. A batch endpoint generates predictions for a set of records on a schedule, which doesn't meet the need for an immediate response."
+        },
+        {
+          "text": "Online endpoint",
+          "correct": true,
+          "explanation": "Correct. An online endpoint returns a synchronous, low-latency prediction the moment it receives a request, which matches the real-time requirement."
+        },
+        {
+          "text": "Private endpoint",
+          "correct": false,
+          "explanation": "Incorrect. A private endpoint is a networking feature that controls connectivity to a resource; it isn't a model deployment target."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.deploy-model-github-actions#2",
+      "module": "learn.wwl.deploy-model-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "Why can Azure Machine Learning generate the scoring script and environment automatically when a data science team logs a model with MLflow?",
+      "choices": [
+        {
+          "text": "Because the MLflow model format stores metadata that Azure Machine Learning uses to build them during deployment",
+          "correct": true,
+          "explanation": "Correct. MLflow packages the model with metadata that Azure Machine Learning reads to generate the scoring script and environment, enabling no-code deployment."
+        },
+        {
+          "text": "Because registering the model converts it to a pickle file that requires no additional configuration",
+          "correct": false,
+          "explanation": "Incorrect. Registration doesn't convert the model format. No-code deployment depends on the model being packaged as an MLflow model, not a pickle file."
+        },
+        {
+          "text": "Because Azure Machine Learning only supports deploying MLflow models",
+          "correct": false,
+          "explanation": "Incorrect. Azure Machine Learning also supports custom models, but those require a hand-written scoring script and environment."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.deploy-model-github-actions#3",
+      "module": "learn.wwl.deploy-model-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A team shifts 25% of endpoint traffic to a new model deployment. Its error rate rises sharply, while the previous deployment remains healthy. What should the team do first?",
+      "choices": [
+        {
+          "text": "Delete the previous deployment and recreate the endpoint",
+          "correct": false,
+          "explanation": "Incorrect. Deleting the healthy deployment removes the fastest recovery option, and recreating the endpoint is unnecessary."
+        },
+        {
+          "text": "Route all traffic back to the previous deployment, then investigate the new version",
+          "correct": true,
+          "explanation": "Correct. Reassigning traffic rolls back the release without changing the endpoint URL. The team can investigate the new deployment while users continue using the healthy model."
+        },
+        {
+          "text": "Continue increasing traffic to determine whether the error rate stabilizes",
+          "correct": false,
+          "explanation": "Incorrect. Increasing traffic exposes more users to a known regression. Roll back first and investigate without production traffic."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.deploy-model-github-actions#4",
+      "module": "learn.wwl.deploy-model-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A team deploys and tests a model automatically, but wants a reviewer to approve it before the workflow shifts production traffic. What should the team configure?",
+      "choices": [
+        {
+          "text": "A protected GitHub production environment with a required reviewer",
+          "correct": true,
+          "explanation": "Correct. The promotion job can reference the protected environment and wait for approval before it accesses environment configuration or changes production traffic."
+        },
+        {
+          "text": "A branch protection rule that runs after every deployment",
+          "correct": false,
+          "explanation": "Incorrect. Branch protection controls changes merged into a branch. A GitHub environment protection rule controls whether a deployment job can proceed."
+        },
+        {
+          "text": "A repository variable that records whether the deployment was approved",
+          "correct": false,
+          "explanation": "Incorrect. A variable stores configuration but doesn't enforce approval. An environment protection rule provides the deployment gate."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.deploy-model-github-actions#5",
+      "module": "learn.wwl.deploy-model-github-actions",
+      "learningPath": "learn.wwl.build-first-machine-operations-workflow",
+      "text": "A model monitor reports a sustained prediction drift signal, and clinic staff confirm the flagged patients aren't actually high-risk. What's the most appropriate next step for the data science team?",
+      "choices": [
+        {
+          "text": "Ignore the signal, since the endpoint's operational metrics show a normal error rate",
+          "correct": false,
+          "explanation": "Incorrect. A healthy error rate only confirms the endpoint is responding; it says nothing about whether the model's predictions still match reality."
+        },
+        {
+          "text": "Investigate the signal and consider retraining the model on more recent data",
+          "correct": true,
+          "explanation": "Correct. A sustained drift signal combined with confirmed prediction errors is a strong case for investigating the root cause and retraining the model."
+        },
+        {
+          "text": "Delete the endpoint so it stops serving predictions",
+          "correct": false,
+          "explanation": "Incorrect. Removing the endpoint stops the clinic from getting any predictions at all, which is a disproportionate response to a signal that calls for investigation and likely retraining."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-prepare-genaiops#1",
+      "module": "learn.wwl.plan-prepare-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "The Adventure Works team writes an agent specification before building. In it, they state that the agent must never invent discounts or give safety advice it can't ground in real data. Which part of the specification captures these rules?",
+      "choices": [
+        {
+          "text": "The restrictions within the agent's capabilities.",
+          "correct": true,
+          "explanation": "Correct. Restrictions are part of the capabilities section, defining what the agent must not do alongside its primary functions and data access."
+        },
+        {
+          "text": "The display prompt within the suggested prompts.",
+          "correct": false,
+          "explanation": "Incorrect. The display prompt is the example question a user sees and clicks; it doesn't define behavioral limits."
+        },
+        {
+          "text": "The coverage mix within the test data.",
+          "correct": false,
+          "explanation": "Incorrect. The coverage mix ensures the test dataset includes common and edge cases; it doesn't define what the agent is forbidden to do."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-prepare-genaiops#2",
+      "module": "learn.wwl.plan-prepare-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "The Adventure Works product catalog changes constantly as items come and go, and the agent must always recommend products that are currently in stock. Which approach best fits this requirement?",
+      "choices": [
+        {
+          "text": "Retrieval Augmented Generation (RAG), so the agent searches the latest catalog data when answering.",
+          "correct": true,
+          "explanation": "Correct. RAG retrieves up-to-date data at request time, which suits data that changes frequently."
+        },
+        {
+          "text": "Fine-tuning the model on the current catalog.",
+          "correct": false,
+          "explanation": "Incorrect. A fine-tuned model would need retraining every time inventory changes, making it a poor fit for constantly changing data."
+        },
+        {
+          "text": "Using a larger reasoning model instead of a chat completion model.",
+          "correct": false,
+          "explanation": "Incorrect. Model size and type don't solve the problem of grounding the agent in current, changing data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-prepare-genaiops#3",
+      "module": "learn.wwl.plan-prepare-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "In the GenAIOps lifecycle, which loop is where the Adventure Works team defines the business need and designs the agent's architecture, including prompts and models?",
+      "choices": [
+        {
+          "text": "The Explore loop.",
+          "correct": true,
+          "explanation": "Correct. The Explore loop is where you define the use case and design the architecture, including prompts and models."
+        },
+        {
+          "text": "The Operationalize loop.",
+          "correct": false,
+          "explanation": "Incorrect. The Operationalize loop is where you deploy the application for real-world use and deliver reliable service."
+        },
+        {
+          "text": "The Manage loop.",
+          "correct": false,
+          "explanation": "Incorrect. The Manage loop is the overarching loop focused on governance, security, and compliance, not initial design."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.prompt-versioning-genaiops#1",
+      "module": "learn.wwl.prompt-versioning-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What happens when you create or update an agent in Microsoft Foundry?",
+      "choices": [
+        {
+          "text": "The existing agent version is overwritten with no history.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Foundry preserves agent version history."
+        },
+        {
+          "text": "A new agent version is created automatically, whether you use the portal or the Python SDK.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Foundry creates a new version whenever you create or update an agent, maintaining version history."
+        },
+        {
+          "text": "Version numbers must be manually assigned in your code.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Foundry automatically assigns incremental version numbers."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.prompt-versioning-genaiops#2",
+      "module": "learn.wwl.prompt-versioning-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "In a proper prompt workflow, what should happen before a prompt change reaches production?",
+      "choices": [
+        {
+          "text": "Changes should be deployed immediately to get real user feedback.",
+          "correct": false,
+          "explanation": "Incorrect. Deploying directly to production skips critical validation steps."
+        },
+        {
+          "text": "Changes should be tested in development, validated in staging, reviewed by the team, and then deployed with monitoring.",
+          "correct": true,
+          "explanation": "Correct. This systematic approach ensures changes are validated at each stage before impacting users."
+        },
+        {
+          "text": "Only the person who wrote the prompt needs to approve it.",
+          "correct": false,
+          "explanation": "Incorrect. Team review provides valuable perspective and catches issues the author might miss."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.prompt-versioning-genaiops#3",
+      "module": "learn.wwl.prompt-versioning-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What do Git tags provide for agent deployments?",
+      "choices": [
+        {
+          "text": "They automatically deploy agents to production.",
+          "correct": false,
+          "explanation": "Incorrect. Git tags mark versions but don't trigger deployments by themselves."
+        },
+        {
+          "text": "They create a traceable relationship between repository versions and deployed agents, simplifying debugging and rollback.",
+          "correct": true,
+          "explanation": "Correct. Git tags enable you to quickly identify which repository state corresponds to any deployed agent version."
+        },
+        {
+          "text": "They replace the need for commit messages.",
+          "correct": false,
+          "explanation": "Incorrect. Tags complement commit messages by marking specific deployment milestones."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.evaluate-optimize-agents#1",
+      "module": "learn.wwl.evaluate-optimize-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What is the primary reason for organizing agent optimization experiments into separate Git branches?",
+      "choices": [
+        {
+          "text": "To enable parallel development by multiple team members simultaneously",
+          "correct": false,
+          "explanation": "Incorrect: While Git supports parallel development, the primary reason for separate experiment branches is controlled comparison, not collaboration."
+        },
+        {
+          "text": "To isolate specific changes and attribute performance differences to individual modifications",
+          "correct": true,
+          "explanation": "Correct: Separate branches enable controlled comparison by testing one change at a time, making it clear which modification caused observed performance differences."
+        },
+        {
+          "text": "To comply with regulatory requirements for version control",
+          "correct": false,
+          "explanation": "Incorrect: Regulatory compliance may require version control, but the primary reason for experiment branches is systematic testing and comparison."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.evaluate-optimize-agents#2",
+      "module": "learn.wwl.evaluate-optimize-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "Adventure Works evaluates their Trail Guide Agent using Intent Resolution scores. Three evaluators score the same response as 5, 3, and 2. What does this indicate?",
+      "choices": [
+        {
+          "text": "The response quality is inconsistent and needs improvement",
+          "correct": false,
+          "explanation": "Incorrect: The divergent scores reveal inconsistent evaluation between human evaluators, not necessarily poor response quality."
+        },
+        {
+          "text": "The evaluation rubric lacks sufficient detail and evaluators need calibration training",
+          "correct": true,
+          "explanation": "Correct: Divergent scores (differing by 2+ points) indicate evaluators interpret scoring criteria differently, requiring more detailed rubrics and calibration exercises."
+        },
+        {
+          "text": "The average score of 3.3 indicates the response meets the minimum quality threshold",
+          "correct": false,
+          "explanation": "Incorrect: While averaging scores is one approach, the divergence reveals an evaluation consistency problem that must be addressed first."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.evaluate-optimize-agents#3",
+      "module": "learn.wwl.evaluate-optimize-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "Your experiment shows GPT-4 mini reduces costs by 75% while maintaining an average quality score of 4.1 (threshold: 4.2) and improving response time from 32 to 18 seconds. What should you do?",
+      "choices": [
+        {
+          "text": "Immediately deploy GPT-4 mini to production since it meets two of three success criteria",
+          "correct": false,
+          "explanation": "Incorrect: The variant fails to meet the quality threshold (4.1 vs 4.2 required), which could erode customer trust despite cost and performance benefits."
+        },
+        {
+          "text": "Document the trade-offs and seek business stakeholder input on whether cost savings justify the quality reduction",
+          "correct": true,
+          "explanation": "Correct: Evidence-based optimization requires balancing multiple dimensions. When a variant improves some metrics but fails others, business judgment determines acceptable trade-offs."
+        },
+        {
+          "text": "Reject GPT-4 mini and continue using GPT-4 without further testing",
+          "correct": false,
+          "explanation": "Incorrect: While the variant didn't meet all criteria, rejecting it without exploring prompt optimizations or other improvements that might close the quality gap wastes valuable data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.optimize-finetune-agents#1",
+      "module": "learn.wwl.optimize-finetune-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "Your team wants Foundry to run a predefined fine-tuning workflow from uploaded data and supported job settings, without writing a Python training loop. Which training approach should you choose?",
+      "choices": [
+        {
+          "text": "Managed Training",
+          "correct": true,
+          "explanation": "Correct. Managed Training runs a job from your data and settings. You select a method supported by your model, such as SFT, DPO, or RFT; the method is separate from the training approach."
+        },
+        {
+          "text": "Programmed Training (preview)",
+          "correct": false,
+          "explanation": "Incorrect. Programmed Training is for controlling training operations in a Python loop. It requires explicit preview access approval and isn't recommended for production workloads."
+        },
+        {
+          "text": "Changing the agent's instructions and tools",
+          "correct": false,
+          "explanation": "Incorrect. Agent configuration can improve behavior, but it doesn't run a training job or update the model's weights."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.optimize-finetune-agents#2",
+      "module": "learn.wwl.optimize-finetune-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "An AI agent generates trip plans that fail to consider how customer constraints like fitness level, experience, budget, and weather conditions interact with each other. Which fine-tuning method best addresses this problem?",
+      "choices": [
+        {
+          "text": "Supervised Fine-Tuning (SFT)",
+          "correct": false,
+          "explanation": "Incorrect. SFT excels at format consistency and style adherence, but doesn't develop the multi-step reasoning needed to balance interacting constraints."
+        },
+        {
+          "text": "Reinforcement Fine-Tuning (RFT)",
+          "correct": true,
+          "explanation": "Correct. RFT develops complex reasoning capabilities by using a grader function to reward outputs that appropriately balance interacting constraints, making it the right choice for multi-step planning problems."
+        },
+        {
+          "text": "Direct Preference Optimization (DPO)",
+          "correct": false,
+          "explanation": "Incorrect. DPO specializes in subjective preferences and tone alignment, not in developing reasoning logic for multi-step constraint balancing."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.optimize-finetune-agents#3",
+      "module": "learn.wwl.optimize-finetune-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "Which fine-tuning method requires training data structured as preference pairs, each containing a prompt alongside both a preferred and a non-preferred response?",
+      "choices": [
+        {
+          "text": "Supervised Fine-Tuning (SFT)",
+          "correct": false,
+          "explanation": "Incorrect. SFT requires labeled examples, where each example pairs a prompt with the single ideal response you want the model to produce."
+        },
+        {
+          "text": "Reinforcement Fine-Tuning (RFT)",
+          "correct": false,
+          "explanation": "Incorrect. RFT requires prompts combined with a separate grader function that scores the model's generated responses during training."
+        },
+        {
+          "text": "Direct Preference Optimization (DPO)",
+          "correct": true,
+          "explanation": "Correct. DPO uses preference pairs to teach the model which response better reflects your values. Each example includes a prompt, a preferred response, and a non-preferred response."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.optimize-finetune-agents#4",
+      "module": "learn.wwl.optimize-finetune-agents",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What is the purpose of evaluating the base model before submitting a fine-tuning job?",
+      "choices": [
+        {
+          "text": "To establish a baseline so you can measure whether fine-tuning improved performance.",
+          "correct": true,
+          "explanation": "Correct. Running your evaluation dataset through the unmodified base model and recording metric scores gives you a reference point for comparing fine-tuned results."
+        },
+        {
+          "text": "To automatically generate labeled training examples from the base model's outputs.",
+          "correct": false,
+          "explanation": "Incorrect. Evaluating the base model measures its current performance—it doesn't produce training data. Training data must be prepared separately before fine-tuning begins."
+        },
+        {
+          "text": "To determine the correct number of epochs to use during training.",
+          "correct": false,
+          "explanation": "Incorrect. Baseline evaluation measures current model quality against your metrics. Epoch count is a hyperparameter you set based on training results, adjusted one at a time after evaluating each run."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.automated-evaluation-genaiops#1",
+      "module": "learn.wwl.automated-evaluation-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What is the primary benefit of using shadow ratings during the transition from human to automated evaluations?",
+      "choices": [
+        {
+          "text": "Shadow ratings eliminate the need for human evaluators completely.",
+          "correct": false,
+          "explanation": "Incorrect. Shadow ratings don't eliminate human evaluators; they run alongside them to validate automated evaluators."
+        },
+        {
+          "text": "Shadow ratings allow you to compare automated evaluator scores with human ratings to measure alignment before fully trusting automation.",
+          "correct": true,
+          "explanation": "Correct. Shadow ratings run automated evaluations alongside human evaluations to validate that automated scores align with human judgment before relying on them exclusively."
+        },
+        {
+          "text": "Shadow ratings reduce the cost of evaluations by replacing expensive cloud computing with local processing.",
+          "correct": false,
+          "explanation": "Incorrect. Shadow ratings don't focus on cost reduction; they focus on validating automated evaluators against human judgment."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.automated-evaluation-genaiops#2",
+      "module": "learn.wwl.automated-evaluation-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "When creating a synthetic test dataset, what percentage should typically represent edge cases?",
+      "choices": [
+        {
+          "text": "5-10% to ensure the system handles unusual scenarios without over-optimizing for rare cases.",
+          "correct": true,
+          "explanation": "Correct. Edge cases should represent 5-10% of your test dataset to validate handling of unusual scenarios while maintaining focus on common use cases."
+        },
+        {
+          "text": "50% to ensure comprehensive coverage of all possible scenarios.",
+          "correct": false,
+          "explanation": "Incorrect. 50% edge cases would over-represent unusual scenarios and lead to systems over-optimized for rare situations."
+        },
+        {
+          "text": "Less than 1% since edge cases rarely occur in production.",
+          "correct": false,
+          "explanation": "Incorrect. While edge cases are rare, less than 1% provides insufficient coverage to validate system behavior in unusual scenarios."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.automated-evaluation-genaiops#3",
+      "module": "learn.wwl.automated-evaluation-genaiops",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What triggers a GitHub Actions workflow for automated evaluation in a pull request-based workflow?",
+      "choices": [
+        {
+          "text": "Manual approval from a senior team member after code review.",
+          "correct": false,
+          "explanation": "Incorrect. GitHub Actions workflows are triggered automatically by events like pull request creation, not manual approval."
+        },
+        {
+          "text": "Creating or updating a pull request that modifies prompt files.",
+          "correct": true,
+          "explanation": "Correct. GitHub Actions workflows use triggers like 'pull_request' events on specific paths to automatically run evaluations when prompt changes are proposed."
+        },
+        {
+          "text": "Deploying code to production after merging to the main branch.",
+          "correct": false,
+          "explanation": "Incorrect. While you can trigger workflows on merge, the primary evaluation workflow runs before merge during the pull request phase to catch issues early."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-generative-ai-app#1",
+      "module": "learn.wwl.monitor-generative-ai-app",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What serves as the foundation of continuous monitoring for generative AI applications?",
+      "choices": [
+        {
+          "text": "Online Evaluation",
+          "correct": false,
+          "explanation": "Incorrect. Online Evaluations is an extension of tracing."
+        },
+        {
+          "text": "Tracing",
+          "correct": true,
+          "explanation": "Correct. Tracing captures the core telemetry data that enables all other monitoring and evaluation."
+        },
+        {
+          "text": "Application Insights",
+          "correct": false,
+          "explanation": "Incorrect. Application Insights displays trace data but does not generate it."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-generative-ai-app#2",
+      "module": "learn.wwl.monitor-generative-ai-app",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What does Azure AI Online Evaluation help assess in real time?",
+      "choices": [
+        {
+          "text": "The latency of AI responses.",
+          "correct": false,
+          "explanation": "Incorrect. Latency is measured through tracing, not online evaluation."
+        },
+        {
+          "text": "The quality of AI-generated outputs.",
+          "correct": true,
+          "explanation": "Correct. Online evaluation assesses response quality, safety, and relevance in real-time."
+        },
+        {
+          "text": "The token cost of model deployments.",
+          "correct": false,
+          "explanation": "Incorrect. Token usage is tracked via tracing, not part of Online Evaluations."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-generative-ai-app#3",
+      "module": "learn.wwl.monitor-generative-ai-app",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "Which component provides advanced observability tools including custom dashboards and configurable alerting mechanisms?",
+      "choices": [
+        {
+          "text": "Azure Monitor",
+          "correct": true,
+          "explanation": "Correct. Azure Monitor provides dashboards, alerts, and analytics for end-to-end observability."
+        },
+        {
+          "text": "Azure AI Inference SDK",
+          "correct": false,
+          "explanation": "Incorrect. The Inference SDK is used to run model operations, not for monitoring or observability."
+        },
+        {
+          "text": "Microsoft Foundry SDK",
+          "correct": false,
+          "explanation": "Incorrect. The Microsoft Foundry SDK manages projects and deployments but doesn’t offer observability tools."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.tracing-generative-ai-app#1",
+      "module": "learn.wwl.tracing-generative-ai-app",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "What is the main difference between monitoring and tracing in generative AI applications?",
+      "choices": [
+        {
+          "text": "Monitoring alerts you when something goes wrong, while tracing helps you understand what happened and where it happened.",
+          "correct": true,
+          "explanation": "Correct. Monitoring tells you that issues exist, but tracing provides the detailed flow of execution to help you understand the root cause."
+        },
+        {
+          "text": "Monitoring is for production environments, while tracing is only for development.",
+          "correct": false,
+          "explanation": "Incorrect. Both monitoring and tracing are valuable throughout the entire lifecycle: development, deployment, and post-deployment."
+        },
+        {
+          "text": "Monitoring tracks performance metrics, while tracing only captures errors.",
+          "correct": false,
+          "explanation": "Incorrect. Tracing captures both successful operations and errors, providing insights into the complete flow of execution."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.tracing-generative-ai-app#2",
+      "module": "learn.wwl.tracing-generative-ai-app",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "In OpenTelemetry tracing, what represents a specific unit of work or operation within a trace?",
+      "choices": [
+        {
+          "text": "Attribute",
+          "correct": false,
+          "explanation": "Incorrect. Attributes are metadata associated with spans that provide extra details about operations."
+        },
+        {
+          "text": "Span",
+          "correct": true,
+          "explanation": "Correct. A span represents a single operation within a trace, such as an HTTP request or model inference call, and includes timing information."
+        },
+        {
+          "text": "Trace",
+          "correct": false,
+          "explanation": "Incorrect. A trace represents the entire journey of a request from start to finish and encompasses multiple spans."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.tracing-generative-ai-app#3",
+      "module": "learn.wwl.tracing-generative-ai-app",
+      "learningPath": "learn.wwl.operationalize-gen-ai-apps",
+      "text": "Which Python packages are required to implement tracing in Microsoft Foundry applications?",
+      "choices": [
+        {
+          "text": "`azure-ai-projects`, `azure-monitor-opentelemetry`, and `opentelemetry-instrumentation-openai-v2`",
+          "correct": true,
+          "explanation": "Correct. These packages provide project connectivity, Azure Application Insights integration, and automatic OpenAI SDK tracing."
+        },
+        {
+          "text": "`azure-ai-inference`, `azure-monitor`, and `opentelemetry-sdk`",
+          "correct": false,
+          "explanation": "Incorrect. While these packages are valid Azure packages, they don't provide the specific tracing capabilities needed for AI applications."
+        },
+        {
+          "text": "`azure-openai`, `azure-monitor-opentelemetry`, and `opentelemetry-api`",
+          "correct": false,
+          "explanation": "Incorrect. This combination lacks the `azure-ai-projects` package needed for Microsoft Foundry integration."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": []
+}

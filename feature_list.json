@@ -61,8 +61,8 @@
       "id": "F09",
       "behavior": "`npm run import` covers every exam-prep course in the Learn catalog (course code like AZ-104T00) or only the exams passed as arguments; modules shared between exams are fetched once; a failing module is recorded in the exam's skipped list instead of aborting; an exam that would lose >25% of its questions is not overwritten.",
       "verification": "node --test tests/unit/import-all.test.mjs",
-      "state": "not_started",
-      "evidence": null
+      "state": "passing",
+      "evidence": "`node --test tests/unit/import-all.test.mjs` exited 0 on 2026-11-30T10:19:33.002Z (base commit 9293e62)"
     },
     {
       "id": "F10",

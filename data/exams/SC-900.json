@@ -1,0 +1,1786 @@
+{
+  "exam": "SC-900",
+  "course": "SC-900T00",
+  "title": "Introduction to Microsoft Security, Compliance, and Identity",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "title": "Introduction to security, compliance, and identity concepts",
+      "url": "https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/"
+    },
+    {
+      "uid": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "title": "Introduction to Microsoft Entra",
+      "url": "https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-identity-access/"
+    },
+    {
+      "uid": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "title": "Introduction to Microsoft security solutions",
+      "url": "https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-security-solutions/"
+    },
+    {
+      "uid": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "title": "Introduction to Microsoft Purview and Microsoft's privacy principles",
+      "url": "https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-compliance-solutions/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.wwl.describe-security-concepts-methodologies",
+      "title": "Describe security and compliance concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-security-concepts-methodologies/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-identity-principles-concepts",
+      "title": "Describe identity concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-identity-principles-concepts/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-identity-principles-concepts/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
+      "title": "Describe the function and identity types of Microsoft Entra ID",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-basic-services-identity-types/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/explore-basic-services-identity-types/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/explore-basic-services-identity-types/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.explore-authentication-capabilities-of-azure-ad",
+      "title": "Describe the authentication capabilities of Microsoft Entra ID",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-authentication-capabilities/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/explore-authentication-capabilities/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/explore-authentication-capabilities/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.explore-access-management-capabilities-of-azure-ad",
+      "title": "Describe access management capabilities of Microsoft Entra",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-access-management-capabilities/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/explore-access-management-capabilities/4-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/explore-access-management-capabilities/4-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad",
+      "title": "Describe the identity protection and governance capabilities of Microsoft Entra",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-identity-protection-governance-capabilities/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-identity-protection-governance-capabilities/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-identity-protection-governance-capabilities/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn-wwl.security-copilot-getting-started",
+      "title": "Describe Microsoft Security Copilot",
+      "url": "https://learn.microsoft.com/en-us/training/modules/security-copilot-getting-started/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/security-copilot-getting-started/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/security-copilot-getting-started/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-basic-security-capabilities-azure",
+      "title": "Describe core infrastructure security services in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-basic-security-capabilities-azure/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-basic-security-capabilities-azure/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-basic-security-capabilities-azure/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-security-management-capabilities-of-azure",
+      "title": "Describe the security management capabilities in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-management-capabilities-of-azure/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-security-management-capabilities-of-azure/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-security-management-capabilities-of-azure/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-security-capabilities-of-azure-sentinel",
+      "title": "Describe security capabilities of Microsoft Sentinel",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-capabilities-of-azure-sentinel/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-security-capabilities-of-azure-sentinel/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-security-capabilities-of-azure-sentinel/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-threat-protection-with-microsoft-365-defender",
+      "title": "Describe threat protection with Microsoft Defender XDR",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-threat-protection-with-microsoft-365-defender/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-threat-protection-with-microsoft-365-defender/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-threat-protection-with-microsoft-365-defender/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-compliance-management-capabilities-microsoft",
+      "title": "Describe Microsoft’s Service Trust portal and privacy principles",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-compliance-management-capabilities-microsoft/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-compliance-management-capabilities-microsoft/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-compliance-management-capabilities-microsoft/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.describe-purview-data-solutions",
+      "title": "Describe the data security solutions of Microsoft Purview",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-purview-data-solutions/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-purview-data-solutions/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-purview-data-solutions/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.describe-purview-risk-compliance-governance",
+      "title": "Describe the data compliance solutions of Microsoft Purview",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-purview-risk-compliance-governance/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-purview-risk-compliance-governance/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-purview-risk-compliance-governance/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.describe-purview-data-governance",
+      "title": "Describe the data governance solutions of Microsoft Purview",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-purview-data-governance/",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-purview-data-governance/4-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/describe-purview-data-governance/4-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.wwl.describe-security-concepts-methodologies#1",
+      "module": "learn.wwl.describe-security-concepts-methodologies",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "An organization has deployed Microsoft 365 applications to all employees. Considering the shared responsibility model, who is responsible for the accounts and identities relating to these employees?",
+      "choices": [
+        {
+          "text": "The organization.",
+          "correct": true,
+          "explanation": "Correct. In the shared responsibility model, the customer organization always has responsibility for their data, including information and data relating to employees, devices, and accounts and identities."
+        },
+        {
+          "text": "Microsoft, the SaaS provider.",
+          "correct": false,
+          "explanation": "Incorrect. The shared responsibility model shows that Microsoft as the cloud provider is responsible for hardware the applications run on. The cloud customer is responsible for data, including personal data."
+        },
+        {
+          "text": "There's shared responsibility between an organization and Microsoft.",
+          "correct": false,
+          "explanation": "Incorrect. The shared responsibility model shows that the cloud customer retains responsibility for accounts and identities."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-concepts-methodologies#2",
+      "module": "learn.wwl.describe-security-concepts-methodologies",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "Which of the following measures might an organization implement as part of the defense in-depth security methodology?",
+      "choices": [
+        {
+          "text": "Locating all its servers in a single physical location.",
+          "correct": false,
+          "explanation": "Incorrect. Distributing the physical location of servers provides added security at the physical layer by mitigating the risk that may come from outages caused by fire, hurricanes, and other disasters."
+        },
+        {
+          "text": "Multifactor authentication for all users.",
+          "correct": true,
+          "explanation": "Correct. Multifactor authentication is an example of defense in-depth at the identity and access layer."
+        },
+        {
+          "text": "Ensuring there's no segmentation of your corporate network.",
+          "correct": false,
+          "explanation": "Incorrect. Splitting a network up into multiple subnetworks provides better layered security and is an example of defense in depth at the network layer."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-concepts-methodologies#3",
+      "module": "learn.wwl.describe-security-concepts-methodologies",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "The human resources organization wants to ensure that stored employee data is encrypted. Which security mechanism would they use?",
+      "choices": [
+        {
+          "text": "Hashing.",
+          "correct": false,
+          "explanation": "Incorrect. Hashing uses an algorithm to convert the original text to a *unique* fixed-length hash value but it's different to encryption in that it doesn't use keys, and the hashed value isn't  decrypted back to the original."
+        },
+        {
+          "text": "Encryption in transit.",
+          "correct": false,
+          "explanation": "Incorrect. Encryption in transit is used for encrypting data that's moving from one location to another, not for data that is stored or at rest."
+        },
+        {
+          "text": "Encryption at rest.",
+          "correct": true,
+          "explanation": "Correct. Encryption at rest could be part of a security strategy to protect stored employee  data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-concepts-methodologies#4",
+      "module": "learn.wwl.describe-security-concepts-methodologies",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "Which of the following best describes the concept of data sovereignty?",
+      "choices": [
+        {
+          "text": "There are regulations that govern the physical locations where data can be stored and how and when it can be transferred, processed, or accessed internationally.",
+          "correct": false,
+          "explanation": "​​​Incorrect. Regulations that govern the physical locations where data can be stored and how and when it can be transferred, processed, or accessed internationally relates to data residency. Data sovereignty, is the concept that data is subject to the laws and regulations of the country/region in which it's physically collected, held, or processed."
+        },
+        {
+          "text": "Data is subject to the laws and regulations of the country/region in which it's physically collected, held, or processed.",
+          "correct": true,
+          "explanation": "Correct. Data sovereignty is the concept that data is subject to the laws and regulations of the country/region in which it's physically collected, held, or processed."
+        },
+        {
+          "text": "Trust no one, verify everything.",
+          "correct": false,
+          "explanation": "Incorrect. Trust no one, verify everything describes the Zero Trust model. Data sovereignty is the concept that data is subject to the laws and regulations of the country/region in which it's physically collected, held, or processed."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-principles-concepts#1",
+      "module": "learn.wwl.describe-identity-principles-concepts",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "What is a benefit of single sign-on?",
+      "choices": [
+        {
+          "text": "A central identity provider can be used.",
+          "correct": false,
+          "explanation": "Incorrect. Although a central identity provider can be used by an organization, it isn't a benefit of single sign-on."
+        },
+        {
+          "text": "The user signs in once and can then access many applications or resources.",
+          "correct": true,
+          "explanation": "Correct. With single sign-on, a user signs in once and can then access a number of applications or resources."
+        },
+        {
+          "text": "Passwords always expire after 72 days.",
+          "correct": false,
+          "explanation": "Incorrect. The expiration of a password isn't a benefit of single sign-on."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-principles-concepts#2",
+      "module": "learn.wwl.describe-identity-principles-concepts",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "Which relationship allows federated services to access resources?",
+      "choices": [
+        {
+          "text": "Claim relationship.",
+          "correct": false,
+          "explanation": "Incorrect. A claim relationship isn't used to gain access to resources with federated services."
+        },
+        {
+          "text": "Shared access relationship.",
+          "correct": false,
+          "explanation": "Incorrect. A shared relationship isn't used to allow access to resources with federated services."
+        },
+        {
+          "text": "Trust relationship.",
+          "correct": true,
+          "explanation": "Correct. Federated services use a trust relationship to allow access to resources."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-principles-concepts#3",
+      "module": "learn.wwl.describe-identity-principles-concepts",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "Authentication is the process of doing what?",
+      "choices": [
+        {
+          "text": "Verifying that a user or device is who they say they are.",
+          "correct": true,
+          "explanation": "Correct. Authentication is the process of verifying that a user or device is who they say they are."
+        },
+        {
+          "text": "The process of tracking user behavior.",
+          "correct": false,
+          "explanation": "Incorrect. The process of tracking who does what, where, when, and how is auditing, not authentication."
+        },
+        {
+          "text": "Enabling federated services.",
+          "correct": false,
+          "explanation": "Incorrect. Authentication doesn't enable federated services."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-principles-concepts#4",
+      "module": "learn.wwl.describe-identity-principles-concepts",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "Why is identity described as the new security perimeter?",
+      "choices": [
+        {
+          "text": "Because users can only access resources from within the corporate network.",
+          "correct": false,
+          "explanation": "Incorrect. Users now access resources from many locations outside the corporate network, which is why the network perimeter alone is no longer sufficient."
+        },
+        {
+          "text": "Because verifying who or what is requesting access—regardless of network location—has become the primary way organizations control access to resources.",
+          "correct": true,
+          "explanation": "Correct. As work happens from anywhere on any device, identity verification has replaced the network perimeter as the central security boundary."
+        },
+        {
+          "text": "Because firewalls and VPNs have been replaced entirely by biometric authentication.",
+          "correct": false,
+          "explanation": "Incorrect. While strong authentication is important, the concept of identity as the security perimeter reflects a broader shift in how access decisions are made—not the replacement of all network controls."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-principles-concepts#5",
+      "module": "learn.wwl.describe-identity-principles-concepts",
+      "learningPath": "learn.wwl.describe-concepts-of-security-compliance-identity",
+      "text": "An organization needs to manage identities for employees who use both on-premises applications and cloud-based SaaS services. Which solution is designed to support both scenarios?",
+      "choices": [
+        {
+          "text": "Active Directory Domain Services (AD DS)",
+          "correct": false,
+          "explanation": "Incorrect. AD DS was designed for on-premises networks and doesn't natively support cloud-based SaaS applications or modern authentication protocols."
+        },
+        {
+          "text": "A domain controller (DC)",
+          "correct": false,
+          "explanation": "Incorrect. A domain controller is a server that runs AD DS. It doesn't natively support cloud-based SaaS services or modern authentication."
+        },
+        {
+          "text": "Microsoft Entra ID",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra ID is a cloud-based identity and access management service that supports both cloud and on-premises scenarios, including hybrid identity configurations where identities are synchronized between AD DS and the cloud."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad#1",
+      "module": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "A project manager is setting up a new project that includes members from different departments. The project manager wants to ensure that project team members can collaborate and have shared access to a mailbox, calendar, files, and the project’s SharePoint site. Which Microsoft Entra feature can the project manager use to accommodate this requirement, without having to involve an administrator?",
+      "choices": [
+        {
+          "text": "A managed identity",
+          "correct": false,
+          "explanation": "Incorrect. Managed identities provide an identity for applications to use when connecting to Azure resources and are not designed for collaboration scenarios."
+        },
+        {
+          "text": "A Microsoft 365 group",
+          "correct": true,
+          "explanation": "Correct. A Microsoft 365 group is used for grouping users according to collaboration needs. You can give members of the group access to a shared mailbox, calendar, files SharePoint sites, and more. Because Microsoft 365 groups are intended for collaboration, the default is to allow users to create Microsoft 365 groups, so you don’t need an administrator role."
+        },
+        {
+          "text": "A security group",
+          "correct": false,
+          "explanation": "Incorrect. Although a security group is the most common type of group and is used to manage user and device access to shared resources, it's best suited to create a security group for a security policy and requires an administrator role to configure."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad#2",
+      "module": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "A developer wants an application to connect to Azure resources that support Microsoft Entra authentication, without having to manage any credentials and without incurring any extra cost. Which option best describes the identity type of the application?",
+      "choices": [
+        {
+          "text": "Service principal",
+          "correct": false,
+          "explanation": "Incorrect. Service principals are used by applications or services to access Azure resources but application developers must manage and protect the credentials."
+        },
+        {
+          "text": "Managed identity",
+          "correct": true,
+          "explanation": "Correct. Managed identities are a type of service principal that are automatically managed in Microsoft Entra ID and eliminate the need for developers to manage credentials."
+        },
+        {
+          "text": "Hybrid identity",
+          "correct": false,
+          "explanation": "Incorrect. A hybrid identity refers to a common user identity for authentication and authorization to all resources, regardless of location."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad#3",
+      "module": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "An organization needs to synchronize identities between its on-premises Active Directory and Microsoft Entra ID. Which synchronization tool does Microsoft recommend for new deployments?",
+      "choices": [
+        {
+          "text": "Microsoft Entra Connect Sync",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Entra Connect Sync is an earlier on-premises synchronization tool that's being replaced by Cloud Sync. New identity and synchronization features are being developed primarily on the Cloud Sync platform."
+        },
+        {
+          "text": "Microsoft Entra Cloud Sync",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra Cloud Sync is Microsoft's recommended synchronization tool for hybrid identity. It uses a lightweight cloud provisioning agent, offers simplified deployment, high availability through multiple agents, and support for disconnected multi-forest environments."
+        },
+        {
+          "text": "Active Directory Federation Services (AD FS)",
+          "correct": false,
+          "explanation": "Incorrect. AD FS is a federation service, not a synchronization tool. Microsoft Entra Cloud Sync is the recommended tool for synchronizing identities between on-premises Active Directory and Microsoft Entra ID."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad#4",
+      "module": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "A company wants to collaborate with a partner organization and give partner employees access to specific applications. Partner employees should authenticate using their own organization's credentials. Which Microsoft Entra External ID feature should the company use?",
+      "choices": [
+        {
+          "text": "B2B collaboration",
+          "correct": true,
+          "explanation": "Correct. External ID B2B collaboration allows your workforce to collaborate with external business partners. You can invite anyone to sign in to your Microsoft Entra organization using their own credentials so they can access the apps and resources you want to share with them."
+        },
+        {
+          "text": "Customer identity and access management (CIAM)",
+          "correct": false,
+          "explanation": "Incorrect. CIAM is used when an organization or developer creates consumer-facing apps and needs to add authentication and customer identity management. It's not designed for business partner collaboration."
+        },
+        {
+          "text": "B2B direct connect",
+          "correct": false,
+          "explanation": "Incorrect. B2B direct connect creates a mutual trust relationship between two Microsoft Entra organizations and currently enables only the Teams Connect shared channels feature, not broad application access."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad#5",
+      "module": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "An organization is deploying AI agents that need to securely authenticate and access resources in Microsoft Entra ID. The organization wants to enforce conditional access policies based on agent risk and govern agent lifecycles. Which Microsoft Entra capability should the organization use?",
+      "choices": [
+        {
+          "text": "Microsoft Entra Workload ID",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Entra Workload ID is designed for software workloads such as applications, service principals, and managed identities. It does not provide the purpose-built agent identity capabilities needed for AI agents."
+        },
+        {
+          "text": "Managed identities",
+          "correct": false,
+          "explanation": "Incorrect. Managed identities eliminate the need for developers to manage credentials for applications connecting to Azure resources, but are not designed for AI agent identity management, lifecycle governance, or agent-specific conditional access."
+        },
+        {
+          "text": "Microsoft Entra Agent ID",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra Agent ID extends identity and access management capabilities to AI agents by providing purpose-built agent identities. It enables organizations to enforce conditional access policies based on agent risk and govern agent lifecycles with designated owners and sponsors."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-authentication-capabilities-of-azure-ad#1",
+      "module": "learn.wwl.explore-authentication-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "Which of the following is classified as a phishing-resistant authentication method in Microsoft Entra ID?",
+      "choices": [
+        {
+          "text": "Passkeys (FIDO2)",
+          "correct": true,
+          "explanation": "Correct. Passkeys (FIDO2) use origin-bound public key cryptography, making them phishing resistant. Credentials can't be replayed or shared with malicious actors."
+        },
+        {
+          "text": "SMS-based authentication",
+          "correct": false,
+          "explanation": "Incorrect. SMS-based authentication is vulnerable to remote phishing attacks where attackers can intercept verification codes."
+        },
+        {
+          "text": "Voice call verification",
+          "correct": false,
+          "explanation": "Incorrect. Voice call verification is not considered a phishing-resistant authentication method."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-authentication-capabilities-of-azure-ad#2",
+      "module": "learn.wwl.explore-authentication-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "Which of the following forms of verification can be used with Microsoft Entra multifactor authentication?",
+      "choices": [
+        {
+          "text": "Microsoft Authenticator, SMS, Voice call, passkey (FIDO2), and Windows Hello for Business",
+          "correct": true,
+          "explanation": "Correct. These are all valid forms of verification with Microsoft Entra multifactor authentication."
+        },
+        {
+          "text": "Security questions, SMS, Voice call, passkey (FIDO2), and Windows Hello for Business",
+          "correct": false,
+          "explanation": "Incorrect. Security questions aren't a valid form of verification with multifactor authentication."
+        },
+        {
+          "text": "Password spray, SMS, Voice call, passkey (FIDO2), and Windows Hello for Business",
+          "correct": false,
+          "explanation": "Incorrect. Password spray isn't a form of verification, it's an identity-based attack."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-authentication-capabilities-of-azure-ad#3",
+      "module": "learn.wwl.explore-authentication-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "A company's IT organization is asked to find ways to reduce IT costs, without compromising security. Which feature should they consider implementing?",
+      "choices": [
+        {
+          "text": "Self-service password reset",
+          "correct": true,
+          "explanation": "Correct. Self-service password reset allows users to change or reset their own passwords, reducing help desk calls, and the associated IT costs."
+        },
+        {
+          "text": "Biometric sign-in on all devices",
+          "correct": false,
+          "explanation": "Incorrect. Biometric sign-in is secure but may involve upgrading hardware, which could increase costs."
+        },
+        {
+          "text": "FIDO2 security keys",
+          "correct": false,
+          "explanation": "Incorrect. FIDO2 security keys may require purchasing physical hardware such as USB devices, which could involve extra expense."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-authentication-capabilities-of-azure-ad#4",
+      "module": "learn.wwl.explore-authentication-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "What technique does Microsoft Entra password protection use to detect variations of banned passwords?",
+      "choices": [
+        {
+          "text": "Normalization and fuzzy matching",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra password protection normalizes passwords by converting to lowercase and applying character substitutions, then uses fuzzy matching to detect passwords within an edit distance of one from banned passwords."
+        },
+        {
+          "text": "Exact string comparison only",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Entra password protection goes beyond exact matching. It uses normalization and fuzzy matching to detect variations of banned passwords."
+        },
+        {
+          "text": "User-reported weak passwords",
+          "correct": false,
+          "explanation": "Incorrect. The banned password list is maintained by analyzing security telemetry data, not user reports."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-authentication-capabilities-of-azure-ad#5",
+      "module": "learn.wwl.explore-authentication-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "What does Microsoft Entra ID account recovery use to verify a user's identity when they've lost access to all authentication methods?",
+      "choices": [
+        {
+          "text": "AI-powered identity verification with government-issued ID",
+          "correct": true,
+          "explanation": "Correct. Account recovery uses Microsoft Entra Verified ID with Face Check, powered by Azure AI services, to match a user's real-time selfie to the photo on their government-issued ID."
+        },
+        {
+          "text": "Security questions",
+          "correct": false,
+          "explanation": "Incorrect. Account recovery is designed for total lockout scenarios where traditional methods are unavailable. It uses AI-powered identity verification, not security questions."
+        },
+        {
+          "text": "An email sent to the user's personal address",
+          "correct": false,
+          "explanation": "Incorrect. Account recovery uses robust identity verification through trusted identity verification providers and AI-powered biometric matching, not email."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-access-management-capabilities-of-azure-ad#1",
+      "module": "learn.wwl.explore-access-management-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "An organization plans to implement Conditional Access. What do admins need to do?",
+      "choices": [
+        {
+          "text": "Create policies that enforce organizational rules.",
+          "correct": true,
+          "explanation": "Correct. Conditional Access is implemented using policies that enforce organizational rules."
+        },
+        {
+          "text": "Check that all users have multifactor authentication enabled.",
+          "correct": false,
+          "explanation": "Incorrect. Conditional Access policies may require a user to sign in with multifactor authentication, but it isn't part of their implementation."
+        },
+        {
+          "text": "Amend your apps to allow Conditional Access.",
+          "correct": false,
+          "explanation": "Incorrect. Conditional Access doesn't require apps to be changed in any way."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-access-management-capabilities-of-azure-ad#2",
+      "module": "learn.wwl.explore-access-management-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "Sign-in risk is a signal used by Conditional Access policies to decide whether to grant or deny access. What is sign-in risk?",
+      "choices": [
+        {
+          "text": "The probability that the device is owned by the identity owner.",
+          "correct": false,
+          "explanation": "Incorrect. Sign-in risk doesn't calculate any probability relating to users’ devices."
+        },
+        {
+          "text": "The probability that the authentication request isn't authorized by the identity owner.",
+          "correct": true,
+          "explanation": "Correct. Sign-in risk is the real-time calculation that a given authentication request isn't authorized by the identity owner."
+        },
+        {
+          "text": "The probability that the user is authorized to view data from a particular application.",
+          "correct": false,
+          "explanation": "Incorrect. Sign-in risk doesn't calculate the probability that a user is authorized to view data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-access-management-capabilities-of-azure-ad#3",
+      "module": "learn.wwl.explore-access-management-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "IT admins have been asked to review Microsoft Entra roles assigned to users, to improve organizational security. Which of the following should they implement?",
+      "choices": [
+        {
+          "text": "Remove all global admin roles assigned to users.",
+          "correct": false,
+          "explanation": "That's incorrect. There should be the least number of global admin roles required for the organization, and a minimum of two."
+        },
+        {
+          "text": "Create custom roles.",
+          "correct": false,
+          "explanation": "That's incorrect. Custom roles give flexibility when granting access but aren't necessarily more secure than built-in roles."
+        },
+        {
+          "text": "Replace global admin roles with specific Microsoft Entra roles.",
+          "correct": true,
+          "explanation": "That's correct. By following the least privilege security model and assigning specific admin roles, such as billing administrator or user administrator, to more users, instead of global admin roles, organizational security is improved."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-access-management-capabilities-of-azure-ad#4",
+      "module": "learn.wwl.explore-access-management-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "A network administrator is tasked with securing private resources in their organization. They decide to use Microsoft Entra Private Access and want to set up different access policies based on how resources are accessed or for a specific time frame. Which method should they use?",
+      "choices": [
+        {
+          "text": "Quick Access",
+          "correct": false,
+          "explanation": "That's incorrect. Quick Access doesn't provide the granularity needed for setting different access policies based on how resources are accessed or for a specific time frame."
+        },
+        {
+          "text": "VPN",
+          "correct": false,
+          "explanation": "That's incorrect. VPN is a method of network access, not a feature of Microsoft Entra Private Access that allows for granular control of access policies."
+        },
+        {
+          "text": "Global Secure Access app",
+          "correct": true,
+          "explanation": "That's correct. The Global Secure Access app, also referred to as Per-app Access, provides a more granular approach. The admin can create multiple enterprise apps and for each of these apps, assign users, and groups and assign specific Conditional Access policies."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-access-management-capabilities-of-azure-ad#5",
+      "module": "learn.wwl.explore-access-management-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "An organization wants to ensure that only phishing-resistant authentication methods are used to access a highly sensitive application. Which Conditional Access grant control should they use?",
+      "choices": [
+        {
+          "text": "Require authentication strength",
+          "correct": true,
+          "explanation": "Correct. Authentication strength is a Conditional Access grant control that specifies which combinations of authentication methods can be used. The built-in phishing-resistant MFA strength restricts access to methods like Windows Hello for Business, FIDO2 security keys, and certificate-based authentication."
+        },
+        {
+          "text": "Require multifactor authentication",
+          "correct": false,
+          "explanation": "Incorrect. The required multifactor authentication control accepts any MFA method, including less secure methods like Short Message Service (SMS). Authentication strength provides the granular control needed to restrict to phishing-resistant methods only."
+        },
+        {
+          "text": "Session controls",
+          "correct": false,
+          "explanation": "Incorrect. Session controls limit the user experience within cloud applications, such as blocking downloads. They don't control which authentication methods are used."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad#1",
+      "module": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "Your organization implemented important changes in their customer facing web-based applications. You want to ensure that any user who wishes to access these applications agrees to the legal disclaimers. Which Microsoft Entra feature should you implement?",
+      "choices": [
+        {
+          "text": "Entitlement management.",
+          "correct": false,
+          "explanation": "Incorrect. Entitlement management automates access request workflows, access assignments, reviews, and expiration but doesn't address the business requirement for users to agree to terms of use."
+        },
+        {
+          "text": "Microsoft Entra terms of use.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra terms of use presents information to users before they access data and can be configured to require users to accept the terms of use."
+        },
+        {
+          "text": "Identity Protection.",
+          "correct": false,
+          "explanation": "Incorrect. Identity Protection is a tool that allows organizations to detect, investigate, and remediate identity-based risks."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad#2",
+      "module": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "An organization recently conducted a security audit and found that four people who left the organization were still active and assigned global admin roles. The users are now deleted but the IT organization needs to recommend a solution to prevent a similar security lapse happening in future. Which solution should they recommend?",
+      "choices": [
+        {
+          "text": "Entitlement management.",
+          "correct": false,
+          "explanation": "Incorrect. Entitlement management automates access request workflows, access assignments, reviews, and expiration but doesn't specifically address the risk of excessive privileged access."
+        },
+        {
+          "text": "Privileged Identity Management.",
+          "correct": true,
+          "explanation": "Correct. Privileged Identity Management provides just-in-time and time-bound privileged access, mitigating the risks of excessive, unnecessary, or misused access permissions."
+        },
+        {
+          "text": "Identity Protection.",
+          "correct": false,
+          "explanation": "Incorrect. Identity Protection helps detect identity-based risks but doesn't directly manage the assignment of privileged roles."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad#3",
+      "module": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "Your IT organization recently discovered that several user accounts in the finance department are compromised. The CTO wants a solution to reduce the impact of compromised user accounts. Which Microsoft Entra feature should they recommend?",
+      "choices": [
+        {
+          "text": "Microsoft Entra ID Protection.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra ID Protection helps organizations detect, investigate, and remediate identity-based risks, including user risk and sign-in risk."
+        },
+        {
+          "text": "Conditional Access.",
+          "correct": false,
+          "explanation": "Incorrect. Conditional Access policies are used to enforce organizational rules for access but don't provide the risk detection and investigation capabilities that Identity Protection does."
+        },
+        {
+          "text": "Entitlement management.",
+          "correct": false,
+          "explanation": "Incorrect. Entitlement management automates access to the applications and data needed for someone to be productive in a particular project or role."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad#4",
+      "module": "learn.wwl.describe-identity-protection-governance-capabilities-of-azure-ad",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-identity-access-management-solutions",
+      "text": "An organization is project-oriented with employees often working on more than one project at a time. Each project requires access to different sets of applications and resources. Which Microsoft Entra feature is best suited to managing user access in this scenario?",
+      "choices": [
+        {
+          "text": "Microsoft Entra terms of use.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Entra terms of use presents information to users before they access data but doesn't manage access rights to resources."
+        },
+        {
+          "text": "Identity Protection.",
+          "correct": false,
+          "explanation": "Incorrect. Identity Protection detects, investigates, and remediates identity-based risks but doesn't manage access assignments."
+        },
+        {
+          "text": "Entitlement management.",
+          "correct": true,
+          "explanation": "Correct. Entitlement management is well suited to handling project-based access needs. It uses access packages to bundle resources for a project and automates access requests, assignments, reviews, and expiration."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn-wwl.security-copilot-getting-started#1",
+      "module": "learn-wwl.security-copilot-getting-started",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "What are the steps required to onboard organizations and users to Microsoft Security Copilot?",
+      "choices": [
+        {
+          "text": "Enable Copilot plugins, and procure Microsoft Entra Premium 1 licensing.",
+          "correct": false,
+          "explanation": "Incorrect. To onboard the organization and users, an admin must Provision SCUs, set up the default environment, and assign role permission."
+        },
+        {
+          "text": "Procure Microsoft Entra Premium 1 licensing.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Entra Premium 1 licensing isn't required. To onboard the organization and users to Copilot, the admin must provision and allocate security compute units (SCUs), set up the default environment, and assign role permissions to user."
+        },
+        {
+          "text": "Provision SCUs, set up the default environment, and assign role permission.",
+          "correct": true,
+          "explanation": "Correct. The admin must provision and allocate security compute units (SCUs), set up the default environment, and assign role permissions to user."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn-wwl.security-copilot-getting-started#2",
+      "module": "learn-wwl.security-copilot-getting-started",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "A security analyst is crafting a prompt to investigate an incident involving the Pearl Sleet actor. Which prompt yields the most comprehensive results?",
+      "choices": [
+        {
+          "text": "Can you give me information about Pearl Sleet activity, including a list of known indicators of compromise and tools, tactics, and procedures (TTPs)?",
+          "correct": true,
+          "explanation": "Correct. This prompt is clear, specific, and includes elements such as goal and expectations for a detailed response."
+        },
+        {
+          "text": "Describe Pearl Sleet.",
+          "correct": false,
+          "explanation": "Incorrect. This prompt lacks specificity in goal, context, and the format of the expected response."
+        },
+        {
+          "text": "List Pearl Sleet activities.",
+          "correct": false,
+          "explanation": "Incorrect. This prompt is too vague and doesn't provide specific elements like context or expectations."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn-wwl.security-copilot-getting-started#3",
+      "module": "learn-wwl.security-copilot-getting-started",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "An admin is tasked with setting up Microsoft Security Copilot and needs to provision capacity. After reviewing the options, which method should the admin choose to provision capacity for their organization?",
+      "choices": [
+        {
+          "text": "Provision capacity through a non-Microsoft vendor",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Security Copilot capacity must be provisioned either within Copilot itself or through Azure, not via non-Microsoft vendors."
+        },
+        {
+          "text": "Provision capacity within Security Copilot",
+          "correct": true,
+          "explanation": "Correct. Provisioning capacity within Security Copilot is recommended and guided by a wizard for ease of setup."
+        },
+        {
+          "text": "Provision capacity by directly purchasing SCUs from a software retailer",
+          "correct": false,
+          "explanation": "Incorrect. SCUs for Microsoft Security Copilot are provisioned through Azure or within the Copilot service, not through software retailers."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-basic-security-capabilities-azure#1",
+      "module": "learn.wwl.describe-basic-security-capabilities-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "The security admin has created an Azure Network Security Group (NSG) to filter network traffic to a virtual machine. The admin wants to allow inbound traffic using the Remote Desktop Protocol (RDP), but the default NSG rules are currently blocking all inbound traffic that is not from another virtual network or an Azure load balancer. What does the security admin have to do to allow inbound traffic using RDP?",
+      "choices": [
+        {
+          "text": "Delete the default rule.",
+          "correct": false,
+          "explanation": "Incorrect. The default rules can't be deleted."
+        },
+        {
+          "text": "Create a new network security rule that allows RDP traffic and that has a higher priority than the default rule.",
+          "correct": true,
+          "explanation": "Correct. You can create a new rule to allow RDP that has a higher priority than the default rule"
+        },
+        {
+          "text": "There's nothing the admin can do, RDP traffic isn't supported with NSGs.",
+          "correct": false,
+          "explanation": "Incorrect. NSG rules can be set allow RDP traffic"
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-basic-security-capabilities-azure#2",
+      "module": "learn.wwl.describe-basic-security-capabilities-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "The security admin wants to protect Azure resources from DDoS attacks and needs logging, alerting, and telemetry capabilities. Which Azure service can provide these capabilities?",
+      "choices": [
+        {
+          "text": "Default DDoS infrastructure protection.",
+          "correct": false,
+          "explanation": "Incorrect. The default DDoS infrastructure-level protection service doesn't provide logging, alerting, or telemetry."
+        },
+        {
+          "text": "DDoS Network Protection.",
+          "correct": true,
+          "explanation": "Correct. DDoS Network Protection provides the default DDoS infrastructure-level protection plus advanced capabilities, including logging, alerting, and telemetry."
+        },
+        {
+          "text": "Azure Bastion.",
+          "correct": false,
+          "explanation": "Incorrect. Azure Bastion is a service you deploy that lets you connect to a virtual machine using your browser and the Azure portal. Azure Bastion doesn't provide DDoS protection."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-basic-security-capabilities-azure#3",
+      "module": "learn.wwl.describe-basic-security-capabilities-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "An organization has several virtual machines in Azure. The security admin wants to deploy Azure Bastion to get secure access to those VMs. What should the admin keep in mind?",
+      "choices": [
+        {
+          "text": "Azure Bastion is deployed per virtual network, with support for virtual network peering.",
+          "correct": true,
+          "explanation": "Correct. Azure Bastion deployment is per virtual network with support for virtual network peering, not per subscription/account or virtual machine."
+        },
+        {
+          "text": "Azure Bastion is deployed per subscription.",
+          "correct": false,
+          "explanation": "Incorrect. Azure Bastion deployment isn't per subscription/account."
+        },
+        {
+          "text": "Azure Bastion is deployed per virtual machine.",
+          "correct": false,
+          "explanation": "Incorrect. Azure Bastion deployment isn't per virtual machine. Bastion provides secure RDP and SSH connectivity to all of the VMs in the virtual network in which it's provisioned."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-basic-security-capabilities-azure#4",
+      "module": "learn.wwl.describe-basic-security-capabilities-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "How can application developers benefit from using Azure Key Vault?",
+      "choices": [
+        {
+          "text": "To test and debug their application code.",
+          "correct": false,
+          "explanation": "Incorrect. Application developers can use Azure Key Vault to securely store and retrieve application secrets, such as database connection strings, without having to include it in the application code."
+        },
+        {
+          "text": "To register their application with Azure",
+          "correct": false,
+          "explanation": "Incorrect. Application developers can use Azure Key Vault to securely store and retrieve application secrets, such as database connection strings, without having to include it in the application code."
+        },
+        {
+          "text": "To securely store and retrieve application secrets",
+          "correct": true,
+          "explanation": "Correct. Application developers can use Azure Key Vault to securely store and retrieve application secrets, such as database connection strings, without having to include it in the application code."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-basic-security-capabilities-azure#5",
+      "module": "learn.wwl.describe-basic-security-capabilities-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "An organization wants to protect its customer-facing web application from SQL injection and cross-site scripting (XSS) attacks. Which Azure service is best suited for this purpose?",
+      "choices": [
+        {
+          "text": "Azure DDoS Protection",
+          "correct": false,
+          "explanation": "Incorrect. Azure DDoS Protection protects against volumetric, protocol, and application-layer DDoS attacks at the network and transport layers. It doesn't inspect web application traffic for SQL injection or XSS patterns."
+        },
+        {
+          "text": "Azure Web Application Firewall (WAF)",
+          "correct": true,
+          "explanation": "Correct. Azure Web Application Firewall provides centralized protection for web applications against common exploits including SQL injection and cross-site scripting, based on OWASP core rule set rules."
+        },
+        {
+          "text": "Azure Network Security Groups",
+          "correct": false,
+          "explanation": "Incorrect. NSGs filter network traffic based on IP addresses, ports, and protocols. They don't inspect HTTP request content for SQL injection or XSS attack patterns."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-management-capabilities-of-azure#1",
+      "module": "learn.wwl.describe-security-management-capabilities-of-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "Microsoft Defender for Cloud covers three pillars of cloud security. Which pillar provides visibility to help you understand your current security situation and provides hardening recommendations?",
+      "choices": [
+        {
+          "text": "Cloud security posture management (CSPM)",
+          "correct": true,
+          "explanation": "Correct. The CSPM pillar of Microsoft Defender for Cloud provides visibility and to help you understand your current security situation and provides hardening recommendations."
+        },
+        {
+          "text": "Cloud workload protection (CWP)",
+          "correct": false,
+          "explanation": "Incorrect. Although CWP is an important pillar of cloud security for Microsoft Defender for Cloud, it's focused on detecting and resolving threats for resources, workload, and services. It works with the CSPM pillar."
+        },
+        {
+          "text": "Microsoft Cloud security benchmark",
+          "correct": false,
+          "explanation": "Incorrect. The Microsoft cloud security benchmark (MCSB) provides prescriptive best practices and recommendations to help improve the security of workloads, data, and services on Azure and your multicloud environment."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-management-capabilities-of-azure#2",
+      "module": "learn.wwl.describe-security-management-capabilities-of-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "An organization wants to add vulnerability scanning for its Azure resources to view, investigate, and remediate the findings directly within Microsoft Defender for Cloud. What functionality of Microsoft Defender for Cloud would they need to consider?",
+      "choices": [
+        {
+          "text": "Secure score and recommendations functionality that are part of the CSPM pillar of Microsoft Defender for Cloud.",
+          "correct": false,
+          "explanation": "Incorrect. Secure score and recommendations functionality doesn't include vulnerability scanning."
+        },
+        {
+          "text": "The enhanced functionality that is provided through the Microsoft Defender plans and is part of the cloud workload protection platform (CWPP) pillar of Microsoft Defender for Cloud.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Defender plans provide enhanced security features for your workloads, including vulnerability scanning."
+        },
+        {
+          "text": "Security Benchmarks",
+          "correct": false,
+          "explanation": "Incorrect. The Microsoft cloud security benchmark (MCSB) provides prescriptive best practices and recommendations to help improve the security of workloads, data, and services on Azure, it doesn't provide vulnerability scanning."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-management-capabilities-of-azure#3",
+      "module": "learn.wwl.describe-security-management-capabilities-of-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "Which framework does Microsoft Defender for Cloud apply as a default initiative for security and compliance and provides best practices and recommendations to help improve the security of workloads, data, and services on Azure and your multicloud environment?",
+      "choices": [
+        {
+          "text": "Microsoft Cloud security benchmark",
+          "correct": true,
+          "explanation": "Correct. The Microsoft cloud security benchmark that is automatically assigned to every subscription in Microsoft Defender for Cloud."
+        },
+        {
+          "text": "The Center for Internet Security (CIS) framework",
+          "correct": false,
+          "explanation": "Incorrect. Although the MCSB builds on the controls from the Center for Internet Security (CIS) and the National Institute of Standards and Technology (NIST) with a focus on cloud-centric security, it's the MCSB that is automatically applied as a default initiative."
+        },
+        {
+          "text": "The National Institute of Standards and Technology (NIST) framework",
+          "correct": false,
+          "explanation": "Incorrect. Although the MCSB builds on the controls from the Center for Internet Security (CIS) and the National Institute of Standards and Technology (NIST) with a focus on cloud-centric security, it's the MCSB that is automatically applied as a default initiative."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-management-capabilities-of-azure#4",
+      "module": "learn.wwl.describe-security-management-capabilities-of-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "Which capability allows you to manage your connected DevOps environments and provides your security teams with visibility to discovered issues within those environments?",
+      "choices": [
+        {
+          "text": "The Defender for DevOps console",
+          "correct": true,
+          "explanation": "Correct. The Defender for DevOps console allows you to manage your connected DevOps environments and provides your security teams with a high level overview of discovered issues that may exist within them."
+        },
+        {
+          "text": "Secure score",
+          "correct": false,
+          "explanation": "Incorrect. Although secure score in Microsoft Defender for Cloud provides single score so that you can tell, at a glance, your current security situation, it doesn't provide specific visibility to your DevOps environments."
+        },
+        {
+          "text": "The Microsoft cloud security benchmark (MCSB)",
+          "correct": false,
+          "explanation": "Incorrect. The Microsoft cloud security benchmark (MCSB) provides prescriptive best practices and recommendations to help improve the security of workloads, data, and services on Azure and your multicloud environment."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-management-capabilities-of-azure#5",
+      "module": "learn.wwl.describe-security-management-capabilities-of-azure",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "An organization wants to understand what generative AI applications and models are running in their cloud environment and whether they're securely configured. Which capability in Microsoft Defender for Cloud addresses this need?",
+      "choices": [
+        {
+          "text": "AI security posture management (AI SPM)",
+          "correct": true,
+          "explanation": "Correct. AI SPM maintains an AI Bill of Materials (AI BOM) that catalogs your organization's generative AI workloads and assesses their security posture, surfacing recommendations and attack path analysis specific to AI."
+        },
+        {
+          "text": "AI threat protection",
+          "correct": false,
+          "explanation": "Incorrect. AI threat protection detects active threats targeting generative AI workloads in real time, such as prompt injection attacks and data leakage. Discovering and assessing the security posture of AI workloads is the role of AI security posture management (AI SPM)."
+        },
+        {
+          "text": "Cloud security explorer",
+          "correct": false,
+          "explanation": "Incorrect. The cloud security explorer lets security teams run graph-based queries to investigate security risks across cloud resources. It is not specifically focused on discovering and assessing the security posture of AI workloads."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-capabilities-of-azure-sentinel#1",
+      "module": "learn.wwl.describe-security-capabilities-of-azure-sentinel",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "As the lead admin, it's important to convince your team to start using Microsoft Sentinel. You’ve put together a presentation. What are the four security operation areas of Microsoft Sentinel?",
+      "choices": [
+        {
+          "text": "Collect, Detect, Investigate, and Redirect.",
+          "correct": false,
+          "explanation": "Incorrect. Redirect isn't one of the four key aspects of a SIEM/SOAR solution."
+        },
+        {
+          "text": "Collect, Detect, Investigate, and Respond.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Sentinel uses these four areas to help security teams identify and respond to threats across the entire enterprise."
+        },
+        {
+          "text": "Collect, Detect, Investigate, and Repair.",
+          "correct": false,
+          "explanation": "Incorrect. Repair isn't one of the four key aspects of a SIEM/SOAR solution."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-capabilities-of-azure-sentinel#2",
+      "module": "learn.wwl.describe-security-capabilities-of-azure-sentinel",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "A security analyst suspects that a threat actor is active in the environment but no alert has been triggered yet. Which Microsoft Sentinel capability lets the analyst proactively search for suspicious activity before an alert fires?",
+      "choices": [
+        {
+          "text": "Threat hunting.",
+          "correct": true,
+          "explanation": "Correct. Threat hunting lets security analysts run queries across Microsoft Sentinel data to search for suspicious activity that hasn't yet triggered an analytics rule. When a query surfaces a significant finding, it can be promoted into a custom analytics rule to generate alerts automatically in the future."
+        },
+        {
+          "text": "Automation rules.",
+          "correct": false,
+          "explanation": "Incorrect. Automation rules manage how incidents are handled after they're created—for example, assigning or triaging them. They don't search for threats proactively."
+        },
+        {
+          "text": "Playbooks.",
+          "correct": false,
+          "explanation": "Incorrect. Playbooks automate remediation actions in response to incidents that have already been detected. They aren't used to proactively search for unknown threats."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-capabilities-of-azure-sentinel#3",
+      "module": "learn.wwl.describe-security-capabilities-of-azure-sentinel",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "A security analyst is tasked with investigating a specific incident using Microsoft Sentinel. They want to obtain a summary of the incident, related alerts, reputation scores, users, and devices. What functionality should they use?",
+      "choices": [
+        {
+          "text": "Microsoft Sentinel KQL (Preview) plugin",
+          "correct": false,
+          "explanation": "Incorrect. The Microsoft Sentinel KQL (Preview) plugin is used to convert natural-language questions into ready-to-run KQL queries, not for accessing incident-specific information."
+        },
+        {
+          "text": "Microsoft Sentinel incident investigation promptbook",
+          "correct": true,
+          "explanation": "Correct. The Microsoft Sentinel incident investigation promptbook includes prompts for getting a report about a specific incident, along with related alerts, reputation scores, users, and devices."
+        },
+        {
+          "text": "Jupyter notebooks",
+          "correct": false,
+          "explanation": "Incorrect. Jupyter notebooks are used to create documents with live code, visualizations, and narrative text for extended analytics, not to retrieve structured incident reports."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-capabilities-of-azure-sentinel#4",
+      "module": "learn.wwl.describe-security-capabilities-of-azure-sentinel",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "A security operations team is struggling with alert fatigue—analysts are overwhelmed by the volume of alerts and missing genuine threats. Which capability in a modern SIEM/SOAR solution most directly addresses this problem?",
+      "choices": [
+        {
+          "text": "Generating more alerts from more data sources to improve coverage.",
+          "correct": false,
+          "explanation": "Incorrect. Adding more alerts without prioritization makes alert fatigue worse, not better."
+        },
+        {
+          "text": "Using AI and machine learning to group related alerts into incidents, assign severity scores, and reduce false positives.",
+          "correct": true,
+          "explanation": "Correct. Modern SIEM/SOAR platforms use AI and ML to correlate related alerts into high-quality incidents, prioritize by severity, and reduce false positives—directly reducing the number of alerts analysts must review."
+        },
+        {
+          "text": "Disabling alerts from lower-priority data sources to reduce volume.",
+          "correct": false,
+          "explanation": "Incorrect. Disabling alerts reduces visibility and can cause genuine threats to be missed."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-security-capabilities-of-azure-sentinel#5",
+      "module": "learn.wwl.describe-security-capabilities-of-azure-sentinel",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "What best describes Microsoft Security Copilot?",
+      "choices": [
+        {
+          "text": "A cloud-native SIEM/SOAR platform that collects and analyzes security data to detect and respond to threats.",
+          "correct": false,
+          "explanation": "Incorrect. That description applies to Microsoft Sentinel. Microsoft Security Copilot is an AI-powered assistant, not a SIEM/SOAR platform."
+        },
+        {
+          "text": "A generative AI-powered security solution that helps defenders investigate threats, summarize incidents, and build KQL queries through natural language.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Security Copilot is a generative AI-powered solution designed to help security professionals work more efficiently across scenarios such as incident investigation, threat hunting, and query building—using natural language."
+        },
+        {
+          "text": "A data connector that links Microsoft Sentinel to non-Microsoft security tools and automates playbook execution.",
+          "correct": false,
+          "explanation": "Incorrect. Data connectors are components of Microsoft Sentinel that bring in security data. Microsoft Security Copilot is an AI-powered security assistant."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-threat-protection-with-microsoft-365-defender#1",
+      "module": "learn.wwl.describe-threat-protection-with-microsoft-365-defender",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "A lead admin for an organization is looking to protect against malicious threats posed by email messages, links (URLs), and collaboration tools. Which solution from the Microsoft Defender XDR suite is best suited for this purpose?",
+      "choices": [
+        {
+          "text": "Microsoft Defender for Office 365.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Defender for Office 365 safeguards against malicious threats posed by email messages, links (URLs), and collaboration tools, including Microsoft Teams, SharePoint Online, OneDrive, and other Office clients."
+        },
+        {
+          "text": "Microsoft Defender for Endpoint.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Defender for Endpoint is a platform designed to help enterprise networks protect endpoints by preventing, detecting, investigating, and responding to advanced threats."
+        },
+        {
+          "text": "Microsoft Defender for Identity.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Defender for Identity is a cloud-based security solution that uses on-premises Active Directory data to identify, detect, and investigate advanced threats, compromised identities, and malicious insider actions directed at an organization."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-threat-protection-with-microsoft-365-defender#2",
+      "module": "learn.wwl.describe-threat-protection-with-microsoft-365-defender",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "A cloud access security broker (CASB) provides protection across several key areas: visibility to detect all cloud services, data security, threat protection, and compliance. Microsoft Defender for Cloud Apps is built on these CASB capabilities. Which area is responsible for identifying and controlling sensitive information?",
+      "choices": [
+        {
+          "text": "Threat protection.",
+          "correct": false,
+          "explanation": "Incorrect. Threat protection offers adaptive access control but isn't used to identify and control sensitive information."
+        },
+        {
+          "text": "Compliance.",
+          "correct": false,
+          "explanation": "Incorrect. Compliance covers data residency and regulatory compliance."
+        },
+        {
+          "text": "Data Security.",
+          "correct": true,
+          "explanation": "Correct. Through the Data Security pillar, an admin can identify and control sensitive information and respond to classification labels on content."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-threat-protection-with-microsoft-365-defender#3",
+      "module": "learn.wwl.describe-threat-protection-with-microsoft-365-defender",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "Which of the following is a cloud-based security solution that identifies, detects, and helps to investigate advanced threats, compromised identities, and malicious insider actions directed at your organization?",
+      "choices": [
+        {
+          "text": "Microsoft Defender for Office 365",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Defender for Office 365 is a cloud-based email-filtering service that helps protect your organization against unknown malware and viruses."
+        },
+        {
+          "text": "Microsoft Defender for Identity",
+          "correct": true,
+          "explanation": "Correct. Microsoft Defender for Identity is a cloud-based security solution that identifies, detects, and helps you investigate advanced threats, compromised identities, and malicious insider actions directed at your organization."
+        },
+        {
+          "text": "Microsoft Defender for Cloud Apps",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Defender for Cloud Apps is a Cloud Access Security Broker that supports various deployment modes including log collection, API connectors, and reverse proxy."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-threat-protection-with-microsoft-365-defender#4",
+      "module": "learn.wwl.describe-threat-protection-with-microsoft-365-defender",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "Admins in the organization are using the Microsoft Defender portal every day. They want to quickly get an understanding of the organization's current security posture. Which capability in the Microsoft Defender portal will they use?",
+      "choices": [
+        {
+          "text": "Reports.",
+          "correct": false,
+          "explanation": "That's incorrect. Reports provide targeted information but doesn't give a snapshot of an organization's security posture."
+        },
+        {
+          "text": "Secure Score.",
+          "correct": true,
+          "explanation": "That's correct. Secure Score, in the Microsoft Defender portal, provides a snapshot of an organization’s security posture, and details on how to improve it."
+        },
+        {
+          "text": "Policies.",
+          "correct": false,
+          "explanation": "That's incorrect. A snapshot of an organization's current security posture can't be found in the Policies option."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-threat-protection-with-microsoft-365-defender#5",
+      "module": "learn.wwl.describe-threat-protection-with-microsoft-365-defender",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-security-solutions",
+      "text": "Your security and IT teams want to implement a solution that helps address critical vulnerabilities and misconfigurations across your organization. Which solution in the Microsoft Defender XDR suite can help address these requirements?",
+      "choices": [
+        {
+          "text": "Microsoft Defender for Office 365.",
+          "correct": false,
+          "explanation": "That's incorrect. Microsoft Defender for Office 365 is a cloud-based email-filtering service that helps protect your organization against unknown malware and viruses."
+        },
+        {
+          "text": "Microsoft Defender for Identity.",
+          "correct": false,
+          "explanation": "That's incorrect. Microsoft Defender for Identity is a cloud-based security solution that identifies, detects, and helps you investigate advanced threats, compromised identities, and malicious insider actions directed at your organization."
+        },
+        {
+          "text": "Microsoft Defender Vulnerability Management.",
+          "correct": true,
+          "explanation": "That's correct. With Defender Vulnerability Management, you can empower your security and IT teams to prioritize and address critical vulnerabilities and misconfigurations across your organization."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-compliance-management-capabilities-microsoft#1",
+      "module": "learn.wwl.describe-compliance-management-capabilities-microsoft",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "A compliance team wants to receive an email notification whenever Microsoft updates a specific document on the Service Trust Portal. What should they do?",
+      "choices": [
+        {
+          "text": "Save the document to My Library and enable notification settings.",
+          "correct": true,
+          "explanation": "Correct. Adding a document to My Library and configuring notification settings sends an email whenever Microsoft updates that document, including a link and brief description of the update."
+        },
+        {
+          "text": "Download the document and periodically check the Service Trust Portal for a newer version.",
+          "correct": false,
+          "explanation": "Incorrect. Downloading the document doesn't provide automatic notifications about updates."
+        },
+        {
+          "text": "Submit a support request to Microsoft asking to be notified of document updates.",
+          "correct": false,
+          "explanation": "Incorrect. The My Library notification feature in the Service Trust Portal handles document update notifications automatically, without requiring a support request."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-compliance-management-capabilities-microsoft#2",
+      "module": "learn.wwl.describe-compliance-management-capabilities-microsoft",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "A law enforcement agency submits a request directly to Microsoft for a commercial customer's data. What does Microsoft's data defense commitment specify will happen?",
+      "choices": [
+        {
+          "text": "Microsoft will scrutinize the request for legal validity, promptly notify the customer where legally permitted, and direct the requesting party to seek the data directly from the customer.",
+          "correct": true,
+          "explanation": "Correct. Microsoft's data defense commitment states that it won't give any government direct or unfettered access to customer data. Microsoft scrutinizes all government demands, notifies the customer where legally permitted, and directs the requesting party to seek the data directly from the customer."
+        },
+        {
+          "text": "Microsoft will immediately comply with the request and provide the data to the law enforcement agency.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft doesn't give governments direct or unfettered access to customer data. It scrutinizes requests and will challenge those that aren't legally valid."
+        },
+        {
+          "text": "Microsoft will refuse the request under any circumstances because government data requests are never permitted.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft will disclose data when required by law. However, it scrutinizes all government demands to ensure they're legally valid and appropriate, and notifies customers where legally permitted."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-compliance-management-capabilities-microsoft#3",
+      "module": "learn.wwl.describe-compliance-management-capabilities-microsoft",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "A multinational organization must comply with data residency regulations that require customer data to remain within specific geographic boundaries. How do Microsoft commercial cloud services help this organization meet the requirement?",
+      "choices": [
+        {
+          "text": "Microsoft provides data residency options backed by contractual commitments, allowing the organization to choose where data is stored.",
+          "correct": true,
+          "explanation": "Correct. Microsoft offers data residency options around the world, so organizations can determine where their data is stored. These capabilities are backed by contractual commitments and transparency about how data is stored and processed."
+        },
+        {
+          "text": "Microsoft automatically stores all customer data in the nearest data center without customer input on location.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft doesn't automatically assign data location. Organizations can choose their preferred data storage locations through options available in services such as Azure, Dynamics 365, and Microsoft 365."
+        },
+        {
+          "text": "Microsoft requires the organization to manage its own data replication and geographic distribution across regions.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft provides built-in data residency options and contractual commitments. Organizations don't need to manage geographic data distribution themselves to meet residency requirements."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-solutions#1",
+      "module": "learn.describe-purview-data-solutions",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "As part of a new data loss prevention policy, the compliance admin needs to be able to identify important information such as credit card numbers, across the organization's data. How can the admin address this requirement?",
+      "choices": [
+        {
+          "text": "Use activity explorer.",
+          "correct": false,
+          "explanation": "Incorrect. ​​​Activity explorer provides visibility into what content has been discovered and labeled, and where that content is. Instead, use sensitive information types to identify sensitive information like credit card numbers.​​​"
+        },
+        {
+          "text": "Use sensitivity labels.",
+          "correct": false,
+          "explanation": "Incorrect. Sensitivity labels enable you to apply to content like emails and documents, much like different stamps can be applied to physical documents. Instead, use sensitive information types to identify specific types of information such as credit card numbers.​​​​​​"
+        },
+        {
+          "text": "Use sensitive information types.",
+          "correct": true,
+          "explanation": "​​​Correct. Microsoft provides built-in sensitive information types that you can use to identify data such as credit card numbers.​​"
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-solutions#2",
+      "module": "learn.describe-purview-data-solutions",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "Within the organization, some emails are confidential and should be encrypted so that only authorized users can read them. How can this requirement be implemented?",
+      "choices": [
+        {
+          "text": "Use the content explorer.",
+          "correct": false,
+          "explanation": "Incorrect. Content explorer enables admins to get a current snapshot of individual items that have been classified across the organization. Instead, use sensitivity labels to help ensure that emails can only be decrypted only by users authorized by the label's encryption settings.​​​"
+        },
+        {
+          "text": "Use sensitivity labels.",
+          "correct": true,
+          "explanation": "​​​Correct. Sensitivity labels help ensure that emails can only be decrypted only by users authorized by the label's encryption settings.​​​"
+        },
+        {
+          "text": "Use records management.",
+          "correct": false,
+          "explanation": "​​​Incorrect. You don't use record management to encrypt emails. Instead, use sensitivity labels to help ensure that emails can only be decrypted by users authorized by the label's encryption settings.​​​"
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-solutions#3",
+      "module": "learn.describe-purview-data-solutions",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "The compliance admin for the organization wants to explain the importance of insider risk management, to the business leaders.  What use case would apply?",
+      "choices": [
+        {
+          "text": "To identify and protect against risks like an employee sharing confidential information.",
+          "correct": true,
+          "explanation": "Correct. Insider risk management helps organizations detect, investigate, and act on risky activities such as an employee sharing confidential data, data theft by departing users, or unintentional data leaks."
+        },
+        {
+          "text": "To identify and protect against malicious software across your network, such as ransomware.",
+          "correct": false,
+          "explanation": "Incorrect. Defending against malicious software like ransomware is the role of endpoint security tools such as Microsoft Defender for Endpoint. Insider risk management focuses on identifying and responding to risks from within the organization, such as an employee sharing confidential information."
+        },
+        {
+          "text": "To identify and protect against devices shutting down at critical moments.",
+          "correct": false,
+          "explanation": "Incorrect. Device availability and reliability are infrastructure concerns handled outside of insider risk management. Insider risk management focuses on detecting and responding to risky or malicious activities by people within the organization."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-solutions#4",
+      "module": "learn.describe-purview-data-solutions",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "An organization wants its DLP controls to automatically tighten for users identified as high-risk by Insider Risk Management, without requiring admins to manually update policies. Which capability should the organization configure?",
+      "choices": [
+        {
+          "text": "Sensitivity label policies.",
+          "correct": false,
+          "explanation": "Incorrect. Sensitivity label policies control which users can see and apply sensitivity labels. They don't automatically adjust DLP controls based on insider risk levels. Adaptive protection is the feature that dynamically connects insider risk levels to DLP policies."
+        },
+        {
+          "text": "Adaptive protection.",
+          "correct": true,
+          "explanation": "Correct. Adaptive protection dynamically assigns DLP policies, data lifecycle management policies, and Conditional Access policies to users based on their current insider risk level—automatically tightening controls for high-risk users and relaxing them when risk decreases."
+        },
+        {
+          "text": "Trainable classifiers.",
+          "correct": false,
+          "explanation": "Incorrect. Trainable classifiers are used to identify types of content for classification. They don't adjust DLP controls based on insider risk. Adaptive protection is the feature that connects insider risk levels to DLP and other protective controls."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-solutions#5",
+      "module": "learn.describe-purview-data-solutions",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "An organization needs a unified view of its sensitive data risks across Microsoft 365, Azure, and third-party platforms like Google Cloud Platform. The organization also wants to monitor how AI apps interact with sensitive data. Which Microsoft Purview solution provides this capability?",
+      "choices": [
+        {
+          "text": "Content explorer.",
+          "correct": false,
+          "explanation": "Incorrect. Content explorer provides a snapshot of classified items in your organization, but it doesn't provide unified posture management across Microsoft and non-Microsoft environments or AI observability. Data Security Posture Management provides those capabilities."
+        },
+        {
+          "text": "Data Security Posture Management.",
+          "correct": true,
+          "explanation": "Correct. Data Security Posture Management provides unified visibility into data risks across Microsoft 365, Azure, Fabric, and third-party SaaS platforms. It includes AI observability dashboards that monitor how AI apps and agents interact with sensitive data."
+        },
+        {
+          "text": "Insider Risk Management.",
+          "correct": false,
+          "explanation": "Incorrect. Insider Risk Management focuses on detecting, investigating, and acting on risky activities by users within the organization. Data Security Posture Management is the solution that provides a unified view of data risks across your entire digital estate, including AI interactions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-risk-compliance-governance#1",
+      "module": "learn.describe-purview-risk-compliance-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "An organization needs to retain audit records for a longer period of time and gain access to high-value intelligent insights. Which auditing solution should they use?",
+      "choices": [
+        {
+          "text": "Office 365 Management Activity API",
+          "correct": false,
+          "explanation": "Incorrect. The Office 365 Management Activity API is a method to retrieve audit logs, not an auditing solution."
+        },
+        {
+          "text": "Audit (Standard)",
+          "correct": false,
+          "explanation": "Incorrect. Audit (Standard) does not provide longer retention of audit records or high-value intelligent insights."
+        },
+        {
+          "text": "Audit (Premium)",
+          "correct": true,
+          "explanation": "Correct. Audit (Premium) provides longer retention of audit records, high-value intelligent insights, and higher bandwidth access to the Office 365 Management Activity API."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-risk-compliance-governance#2",
+      "module": "learn.describe-purview-risk-compliance-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "An investigator is tasked with identifying and reviewing content in Microsoft 365 services for a legal case. They need to preserve relevant content from inadvertent deletion during the investigation. Which eDiscovery feature should they use?",
+      "choices": [
+        {
+          "text": "Place content locations on hold",
+          "correct": true,
+          "explanation": "Correct. 'Place content locations on hold' allows preservation of content relevant to an investigation by securing electronically stored information."
+        },
+        {
+          "text": "Export search results",
+          "correct": false,
+          "explanation": "Incorrect. 'Export search results' allows copying of items from their original content location for download, not preserving content."
+        },
+        {
+          "text": "Search statistics and samples",
+          "correct": false,
+          "explanation": "Incorrect. 'Search statistics and samples' allows viewing of estimated search results and representative samples, not preserving content."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-risk-compliance-governance#3",
+      "module": "learn.describe-purview-risk-compliance-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "An organization wants to ensure that its employees are adhering to corporate policies in their day-to-day business communications. They want to detect any potential concerns of offensive language or harassment. Which Microsoft tool can they use to scan user communications across the organization?",
+      "choices": [
+        {
+          "text": "Microsoft 365 Copilot",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft 365 Copilot is an AI assistant that helps with productivity tasks, not for scanning and detecting communication policy violations."
+        },
+        {
+          "text": "Microsoft Purview Communication Compliance",
+          "correct": true,
+          "explanation": "Correct. Microsoft Purview Communication Compliance is an insider risk solution that helps detect, capture, and act on inappropriate messages that can lead to potential data security or compliance incidents within an organization."
+        },
+        {
+          "text": "Microsoft Teams",
+          "correct": false,
+          "explanation": "Incorrect. While Microsoft Teams is a communication platform, it does not have built-in features for scanning and detecting policy violations."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-risk-compliance-governance#4",
+      "module": "learn.describe-purview-risk-compliance-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "A company needs to manage its data lifecycle by ensuring content is kept only for a required time, and then permanently deleted. They want to apply different retention periods to different documents within the same SharePoint site. What should they do to achieve this?",
+      "choices": [
+        {
+          "text": "Apply a single retention label to all documents in the SharePoint site.",
+          "correct": false,
+          "explanation": "Incorrect. Applying a single retention label to all documents would not allow for different retention periods for different documents."
+        },
+        {
+          "text": "Apply a policy to the SharePoint site with a retention period of five years and apply a retention label to the individual items with a retention setting of 10 years.",
+          "correct": true,
+          "explanation": "Correct. This approach allows for different retention periods for different documents within the same SharePoint site."
+        },
+        {
+          "text": "Apply a single retention policy to the entire SharePoint site with a retention period of five years.",
+          "correct": false,
+          "explanation": "Incorrect. Applying a single retention policy to the entire SharePoint site would not allow for different retention periods for different documents."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-risk-compliance-governance#5",
+      "module": "learn.describe-purview-risk-compliance-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "An administrator is setting up retention labels for an organization's records. What happens when content is labeled as a record using a retention label?",
+      "choices": [
+        {
+          "text": "Restrictions are put in place to block certain activities, activities are logged, and proof of disposition is kept at the end of the retention period.",
+          "correct": true,
+          "explanation": "Correct. When content is labeled as a record, restrictions are put in place, activities are logged, and proof of disposition is kept at the end of the retention period."
+        },
+        {
+          "text": "The content is automatically deleted after a certain period.",
+          "correct": false,
+          "explanation": "Incorrect. Labeling content as a record does not automatically delete it, but puts restrictions and logs activities."
+        },
+        {
+          "text": "The content becomes publicly accessible.",
+          "correct": false,
+          "explanation": "Incorrect. Labeling content as a record does not make it publicly accessible, but imposes restrictions and logs activities."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-governance#1",
+      "module": "learn.describe-purview-data-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "Which feature of Microsoft Purview Unified Catalog is used to provide critical business context to your data assets and also apply policies that determine how your data should be managed, governed, and made discoverable for users?",
+      "choices": [
+        {
+          "text": "Glossary terms",
+          "correct": true,
+          "explanation": "Correct. Glossary terms provide critical business context to your data assets and also apply policies that determine how your data should be managed, governed, and made discoverable for use."
+        },
+        {
+          "text": "Data products",
+          "correct": false,
+          "explanation": "Incorrect. The data product feature provides context for the assets that are included within it, and provides a use case for data consumers. The data products feature doesn't apply policies."
+        },
+        {
+          "text": "Objectives and key results (OKRs)",
+          "correct": false,
+          "explanation": "Incorrect. OKRs in Microsoft Purview are trackable business objectives tied to governance domains and data products to emphasize the value of business data."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-governance#2",
+      "module": "learn.describe-purview-data-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "Which data governance concept is about organizing, annotating, and publishing your data so that it's safely accessible, reusable, and protected?",
+      "choices": [
+        {
+          "text": "Data curation",
+          "correct": true,
+          "explanation": "Correct. Data curation is about organizing, annotating, and publishing your data so that it's safely accessible, reusable, and protected."
+        },
+        {
+          "text": "Data access",
+          "correct": false,
+          "explanation": "Incorrect. Data access is about quickly providing the right access and enforcing the right use to balance safety and innovation."
+        },
+        {
+          "text": "Data health",
+          "correct": false,
+          "explanation": "Incorrect. Data health is about ensuring data quality standards are maintained across your estate, and having an active data lifecycle keeping your data fresh and secure."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-governance#3",
+      "module": "learn.describe-purview-data-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "What is the primary purpose of Microsoft Purview Data Map?",
+      "choices": [
+        {
+          "text": "To capture metadata about data across hybrid, on-premises, and multicloud environments",
+          "correct": true,
+          "explanation": "Correct. Data Map provides the foundation for data discovery and governance by capturing metadata about data present in analytics, SaaS, and operational systems across hybrid, on-premises, and multicloud environments."
+        },
+        {
+          "text": "To create data products and glossary terms for data consumers",
+          "correct": false,
+          "explanation": "Incorrect. Data products and glossary terms are features of Microsoft Purview Unified Catalog, not Data Map."
+        },
+        {
+          "text": "To manage user access policies for data assets",
+          "correct": false,
+          "explanation": "Incorrect. Access policies are managed through Microsoft Purview Unified Catalog. Data Map focuses on scanning and capturing metadata."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.describe-purview-data-governance#4",
+      "module": "learn.describe-purview-data-governance",
+      "learningPath": "learn.wwl.describe-capabilities-of-microsoft-compliance-solutions",
+      "text": "How do Microsoft Purview Data Map and Unified Catalog work together?",
+      "choices": [
+        {
+          "text": "Data Map scans and captures metadata, while Unified Catalog curates and governs the data using that metadata",
+          "correct": true,
+          "explanation": "Correct. Data Map provides the foundation by scanning data sources and capturing metadata. Unified Catalog builds on that metadata to provide tools for curation, governance, and access management."
+        },
+        {
+          "text": "Unified Catalog scans data sources, and Data Map organizes the results into governance domains",
+          "correct": false,
+          "explanation": "Incorrect. Data Map handles scanning and metadata capture. Unified Catalog uses that metadata for governance activities like organizing into governance domains."
+        },
+        {
+          "text": "Data Map and Unified Catalog are independent tools that don't share data",
+          "correct": false,
+          "explanation": "Incorrect. Data Map and Unified Catalog are designed to work together. Unified Catalog depends on the metadata that Data Map captures through scanning."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": []
+}

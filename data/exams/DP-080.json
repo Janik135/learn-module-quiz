@@ -1,0 +1,475 @@
+{
+  "exam": "DP-080",
+  "course": "DP-080T00",
+  "title": "Query and modify data with Transact-SQL",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.wwl.get-started-querying-with-transact-sql",
+      "title": "Query and modify data with Transact-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/paths/get-started-querying-with-transact-sql/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.wwl.intro-to-transact-sql",
+      "title": "Introduction to Transact-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-to-transact-sql/",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-to-transact-sql/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/introduction-to-transact-sql/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.sort-and-filter-queries",
+      "title": "Sort and filter results in T-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/sort-filter-queries/",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/sort-filter-queries/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/sort-filter-queries/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.query-multiple-tables-with-joins",
+      "title": "Combine multiple tables with JOINs in T-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/query-multiple-tables-with-joins/",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/query-multiple-tables-with-joins/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/query-multiple-tables-with-joins/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.write-subqueries",
+      "title": "Write Subqueries in T-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/write-subqueries/",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/write-subqueries/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/write-subqueries/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.use-built-functions-transact-sql",
+      "title": "Use built-in functions and GROUP BY in Transact-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/use-built-functions-transact-sql/",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/use-built-functions-transact-sql/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/use-built-functions-transact-sql/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.modify-data-with-transact-sql",
+      "title": "Modify data with T-SQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/modify-data-with-transact-sql/",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/modify-data-with-transact-sql/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/modify-data-with-transact-sql/8-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.wwl.intro-to-transact-sql#1",
+      "module": "learn.wwl.intro-to-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must return the Name and Price columns from a table named Product in the Production schema. In the resulting rowset, you want the Name column to be named ProductName. Which of the following Transact-SQL statements should you use?",
+      "choices": [
+        {
+          "text": "`SELECT * FROM Product AS Production.Product;`",
+          "correct": false,
+          "explanation": "Incorrect. Select Name and Price from Production.Product table, using the AS keyword to specify the alias ProductName for the Name column."
+        },
+        {
+          "text": "`SELECT Name AS ProductName, Price FROM Production.Product;`",
+          "correct": true,
+          "explanation": "Correct. Select Name and Price from Production.Product table, using the AS keyword to specify the alias ProductName for the Name column."
+        },
+        {
+          "text": "`SELECT ProductName, Price FROM Production.Product;`",
+          "correct": false,
+          "explanation": "Incorrect. Select Name and Price from Production.Product table, using the AS keyword to specify the alias ProductName for the Name column."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.intro-to-transact-sql#2",
+      "module": "learn.wwl.intro-to-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must retrieve data from a column that is defined as char(1). If the value in the column is a digit between 0 and 9, the query should return it as an integer value. Otherwise, the query should return NULL. Which function should you use?",
+      "choices": [
+        {
+          "text": "`CAST`",
+          "correct": false,
+          "explanation": "Incorrect. Use `TRY_CONVERT` to convert the value to an integer. If the conversion fails, NULL is returned."
+        },
+        {
+          "text": "`NULLIF`",
+          "correct": false,
+          "explanation": "Incorrect. Use `TRY_CONVERT` to convert the value to an integer. If the conversion fails, NULL is returned."
+        },
+        {
+          "text": "`TRY_CONVERT`",
+          "correct": true,
+          "explanation": "Correct. Use `TRY_CONVERT` to convert the value to an integer. If the conversion fails, NULL is returned."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.intro-to-transact-sql#3",
+      "module": "learn.wwl.intro-to-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must return the Cellphone column from the Sales.Customer table. Cellphone is a varchar column that permits NULL values. For rows where the Cellphone value is NULL, your query should return the text 'None'. What query should you use?",
+      "choices": [
+        {
+          "text": "`SELECT ISNULL(Cellphone, 'None') AS Cellphone FROM Sales.Customer;`",
+          "correct": true,
+          "explanation": "Correct. Use `ISNULL` to return the specified value when the target column is NULL."
+        },
+        {
+          "text": "`SELECT NULLIF(Cellphone, 'None') AS Cellphone FROM Sales.Customer;`",
+          "correct": false,
+          "explanation": "Incorrect. Use `ISNULL` to return the specified value when the target column is NULL."
+        },
+        {
+          "text": "`SELECT CONVERT(varchar, Cellphone) AS None FROM Sales.Customer;`",
+          "correct": false,
+          "explanation": "Incorrect. Use `ISNULL` to return the specified value when the target column is NULL."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sort-and-filter-queries#1",
+      "module": "learn.wwl.sort-and-filter-queries",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You write a Transact-SQL query to list the available sizes for products. Each individual size should be listed only once. Which query should you use?",
+      "choices": [
+        {
+          "text": "SELECT Size FROM Production.Product;",
+          "correct": false,
+          "explanation": "Incorrect. Use the DISTINCT keyword to eliminate duplicate rows in the resultset."
+        },
+        {
+          "text": "SELECT DISTINCT Size FROM Production.Product;",
+          "correct": true,
+          "explanation": "Correct. Use the DISTINCT keyword to eliminate duplicate rows in the resultset."
+        },
+        {
+          "text": "SELECT ALL Size FROM Production.Product;",
+          "correct": false,
+          "explanation": "Incorrect. Use the DISTINCT keyword to eliminate duplicate rows in the resultset."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sort-and-filter-queries#2",
+      "module": "learn.wwl.sort-and-filter-queries",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must return the InvoiceNo and TotalDue columns from the Sales.Invoice table in decreasing order of TotalDue value. Which query should you use?",
+      "choices": [
+        {
+          "text": "SELECT * FROM Sales.Invoice ORDER BY TotalDue, InvoiceNo;",
+          "correct": false,
+          "explanation": "Incorrect. Use ORDER BY with DESC to sort the results in descending order."
+        },
+        {
+          "text": "SELECT InvoiceNo, TotalDue FROM Sales.Invoice ORDER BY TotalDue DESC;",
+          "correct": true,
+          "explanation": "Correct. Use ORDER BY with DESC to sort the results in descending order."
+        },
+        {
+          "text": "SELECT TotalDue AS DESC, InvoiceNo FROM Sales.Invoice;",
+          "correct": false,
+          "explanation": "Incorrect. Use ORDER BY with DESC to sort the results in descending order."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sort-and-filter-queries#3",
+      "module": "learn.wwl.sort-and-filter-queries",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "Complete this query to return only products that have a Category value of 2 or 4: SELECT Name, Price FROM Production.Product Which clause should you add?",
+      "choices": [
+        {
+          "text": "ORDER BY Category;",
+          "correct": false,
+          "explanation": "Incorrect. Use WHERE with an IN clause to filter based on discrete values in a list."
+        },
+        {
+          "text": "WHERE Category BETWEEN 2 AND 4;",
+          "correct": false,
+          "explanation": "Incorrect. Use WHERE with an IN clause to filter based on discrete values in a list."
+        },
+        {
+          "text": "WHERE Category IN (2, 4);",
+          "correct": true,
+          "explanation": "Correct. Use WHERE with an IN clause to filter based on discrete values in a list."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.query-multiple-tables-with-joins#1",
+      "module": "learn.wwl.query-multiple-tables-with-joins",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must return a list of all sales employees that have taken sales orders. Employees who have not taken sales orders should not be included in the results. Which type of join is required?",
+      "choices": [
+        {
+          "text": "INNER",
+          "correct": true,
+          "explanation": "Correct. Use an INNER join to retrieve only records that match in both tables."
+        },
+        {
+          "text": "LEFT OUTER",
+          "correct": false,
+          "explanation": "Incorrect. Use an INNER join to retrieve only records that match in both tables."
+        },
+        {
+          "text": "FULL OUTER",
+          "correct": false,
+          "explanation": "Incorrect. Use an INNER join to retrieve only records that match in both tables."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.query-multiple-tables-with-joins#2",
+      "module": "learn.wwl.query-multiple-tables-with-joins",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "Which type of JOIN operation does not require an ON clause?",
+      "choices": [
+        {
+          "text": "LEFT OUTER JOIN",
+          "correct": false,
+          "explanation": "Incorrect. In a CROSS JOIN, there is no matching of values between tables, so no ON clause is used."
+        },
+        {
+          "text": "CROSS JOIN",
+          "correct": true,
+          "explanation": "Correct. In a CROSS JOIN, there is no matching of values between tables, so no ON clause is used."
+        },
+        {
+          "text": "FULL JOIN",
+          "correct": false,
+          "explanation": "Incorrect. In a CROSS JOIN, there is no matching of values between tables, so no ON clause is used."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.query-multiple-tables-with-joins#3",
+      "module": "learn.wwl.query-multiple-tables-with-joins",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You write the following query: SELECT p.Name, c.Name FROM Store.Product AS p CROSS JOIN Store.Category AS c; What does the query return?",
+      "choices": [
+        {
+          "text": "Only data rows where the product name is the same as the category name",
+          "correct": false,
+          "explanation": "Incorrect. A CROSS JOIN returns every combination from both tables."
+        },
+        {
+          "text": "Only rows where the product name is not the same as the category name",
+          "correct": false,
+          "explanation": "Incorrect. A CROSS JOIN returns every combination from both tables."
+        },
+        {
+          "text": "Every combination of product and category name",
+          "correct": true,
+          "explanation": "Correct. A CROSS JOIN returns every combination from both tables."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.write-subqueries#1",
+      "module": "learn.wwl.write-subqueries",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "A query with a subquery in the WHERE clause returns the following error: Msg 512, Level 16, State 1, Line 17 Subquery returned more than 1 value. This isn't permitted when the subquery follows =, !=, &lt;, &lt;= , &gt;, &gt;= or when the subquery is used as an expression. What can we do to fix this error?",
+      "choices": [
+        {
+          "text": "Make sure the subquery isn't using SELECT * in the SELECT list.",
+          "correct": false,
+          "explanation": "Incorrect. The error indicates that more than one value is being returned by the subquery and you can't compare a list of values with comparison operators."
+        },
+        {
+          "text": "Change the operator introducing the subquery to IN or NOT IN",
+          "correct": true,
+          "explanation": "Correct. The error indicates that more than one value is being returned by the subquery and you can't compare a list of values with comparison operators."
+        },
+        {
+          "text": "Add DISTINCT to the SELECT list",
+          "correct": false,
+          "explanation": "Incorrect. The error indicates that more than one value is being returned by the subquery and you can't compare a list of values with comparison operators."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.write-subqueries#2",
+      "module": "learn.wwl.write-subqueries",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "Which of the following statements is true of correlated subqueries?",
+      "choices": [
+        {
+          "text": "A correlated subquery returns a single scalar value",
+          "correct": false,
+          "explanation": "Incorrect. A correlated subquery references a value in the outer query."
+        },
+        {
+          "text": "A correlated subquery returns multiple columns and rows",
+          "correct": false,
+          "explanation": "Incorrect. A correlated subquery references a value in the outer query."
+        },
+        {
+          "text": "A correlated subquery references a value in the outer query",
+          "correct": true,
+          "explanation": "Correct. A correlated subquery references a value in the outer query."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.use-built-functions-transact-sql#1",
+      "module": "learn.wwl.use-built-functions-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You run the following query: SELECT OrderNo, CHOOSE(Status, 'Ordered', 'Shipped', 'Delivered') AS OrderState FROM Sales.Order; Which OrderState value is returned for rows with a Status value of 2?",
+      "choices": [
+        {
+          "text": "Shipped",
+          "correct": true,
+          "explanation": "Correct. CHOOSE returns the value based on its 1-based ordinal position."
+        },
+        {
+          "text": "Delivered",
+          "correct": false,
+          "explanation": "Incorrect. CHOOSE returns the value based on its 1-based ordinal position."
+        },
+        {
+          "text": "NULL",
+          "correct": false,
+          "explanation": "Incorrect. CHOOSE returns the value based on its 1-based ordinal position."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.use-built-functions-transact-sql#2",
+      "module": "learn.wwl.use-built-functions-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must return the number of customers in each city. Which query should you use?",
+      "choices": [
+        {
+          "text": "SELECT City, COUNT(*) AS CustomerCount FROM Sales.Customer;",
+          "correct": false,
+          "explanation": "Incorrect. Use GROUP by to aggregate by groups."
+        },
+        {
+          "text": "SELECT City, COUNT(*) AS CustomerCount FROM Sales.Customer GROUP BY City;",
+          "correct": true,
+          "explanation": "Correct. Use GROUP by to aggregate by groups."
+        },
+        {
+          "text": "SELECT City, COUNT(*) AS CustomerCount FROM Sales.Customer ORDER BY City;",
+          "correct": false,
+          "explanation": "Incorrect. Use GROUP by to aggregate by groups."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.use-built-functions-transact-sql#3",
+      "module": "learn.wwl.use-built-functions-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must return a row for each category with an average price over 10.00. Which query should you use?",
+      "choices": [
+        {
+          "text": "SELECT Category, AVG(Price) FROM Store.Product WHERE AVG(Price) &gt; 10.00;",
+          "correct": false,
+          "explanation": "Incorrect. Use a HAVING clause to filter groups."
+        },
+        {
+          "text": "SELECT Category, AVG(Price) FROM Store.Product GROUP BY Category WHERE AVG(Price) &gt; 10.00;",
+          "correct": false,
+          "explanation": "Incorrect. Use a HAVING clause to filter groups."
+        },
+        {
+          "text": "SELECT Category, AVG(Price) FROM Store.Product GROUP BY Category HAVING AVG(Price) &gt; 10.00;",
+          "correct": true,
+          "explanation": "Correct. Use a HAVING clause to filter groups."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.modify-data-with-transact-sql#1",
+      "module": "learn.wwl.modify-data-with-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You want to insert data from the Store.Product table into an existing table named Sales.Offer. Which statement should you use?",
+      "choices": [
+        {
+          "text": "INSERT INTO Sales.Offer SELECT ProductID, Name, Price*0.9 FROM Store.Product;",
+          "correct": true,
+          "explanation": "Correct. Use INSERT ... SELECT to insert the results of a query into an existing table."
+        },
+        {
+          "text": "SELECT ProductID, Name, Price*0.9 FROM Store.Product INTO Sales.Offer;",
+          "correct": false,
+          "explanation": "Incorrect. Use INSERT ... SELECT to insert the results of a query into an existing table."
+        },
+        {
+          "text": "INSERT INTO Sales.Offer (ProductID, Name, Price*0.9) VALUES (Store.Product);",
+          "correct": false,
+          "explanation": "Incorrect. Use INSERT ... SELECT to insert the results of a query into an existing table."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.modify-data-with-transact-sql#2",
+      "module": "learn.wwl.modify-data-with-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You need to determine the most recently inserted IDENTITY column in the Sales.Invoice table. Which statement should you use?",
+      "choices": [
+        {
+          "text": "SELECT SCOPE_IDENTITY() FROM Sales.Invoice;",
+          "correct": false,
+          "explanation": "Incorrect. Use IDENT_CURRENT to find the current Identity value in a specific table."
+        },
+        {
+          "text": "SELECT IDENT_CURRENT('Sales.Invoice');",
+          "correct": true,
+          "explanation": "Correct. Use IDENT_CURRENT to find the current Identity value in a specific table."
+        },
+        {
+          "text": "SELECT NEXT VALUE FOR Sales.Invoice;",
+          "correct": false,
+          "explanation": "Incorrect. Use IDENT_CURRENT to find the current Identity value in a specific table."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.modify-data-with-transact-sql#3",
+      "module": "learn.wwl.modify-data-with-transact-sql",
+      "learningPath": "learn.wwl.get-started-querying-with-transact-sql",
+      "text": "You must increase the Price of all products in category 2 by 10%. Which statement should you use?",
+      "choices": [
+        {
+          "text": "UPDATE Store.Product SET Price = Price * 1.1, Category = 2;",
+          "correct": false,
+          "explanation": "Incorrect. Use UPDATE with a WHERE clause to update specific rows."
+        },
+        {
+          "text": "UPDATE Store.Product SET Price = Price * 1.1 WHERE Category = 2;",
+          "correct": true,
+          "explanation": "Correct. Use UPDATE with a WHERE clause to update specific rows."
+        },
+        {
+          "text": "SELECT Price * 1.1 INTO Store.Product FROM Store.Product WHERE Category = 2;",
+          "correct": false,
+          "explanation": "Incorrect. Use UPDATE with a WHERE clause to update specific rows."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": []
+}

@@ -47,6 +47,52 @@ export function parseModuleMarkdown(md) {
   return { sourceDir, unitSlugs };
 }
 
+/**
+ * File slug of the assessment unit. Uses the catalog position when the page lists the
+ * same number of units; otherwise falls back to the slug name. Returns null if unknown.
+ */
+export function pickKnowledgeCheckSlug(units, slugs) {
+  const idx = knowledgeCheckUnitIndex(units);
+  if (idx >= 0 && slugs.length === units.length) return slugs[idx];
+  for (let i = slugs.length - 1; i >= 0; i--) {
+    if (/-(knowledge-check|module-assessment|assessment)$/.test(slugs[i])) return slugs[i];
+  }
+  return null;
+}
+
+const EXAM_COURSE = /^([A-Z]{2}-\d{3})T\d\d$/;
+
+/** Exam-prep courses (course numbers like AZ-104T00) that list learning paths, sorted by exam code. */
+export function examCourses(catalog) {
+  return (catalog.courses ?? [])
+    .map((c) => ({ c, m: EXAM_COURSE.exec(c.course_number ?? '') }))
+    .filter(({ c, m }) => m && (c.study_guide ?? []).some((s) => s.type === 'learningPath'))
+    .map(({ c, m }) => ({
+      exam: m[1],
+      course: c.course_number,
+      title: c.title,
+      learningPaths: c.study_guide.filter((s) => s.type === 'learningPath').map((s) => s.uid),
+    }))
+    .sort((a, b) => a.exam.localeCompare(b.exam));
+}
+
+/** Filter exams by exam or course codes (case-insensitive). Throws on unknown codes. */
+export function selectExams(exams, codes) {
+  if (!codes.length) return exams;
+  const want = codes.map((c) => c.toUpperCase());
+  const unknown = want.filter((w) => !exams.some((e) => e.exam === w || e.course === w));
+  if (unknown.length) {
+    throw new Error(`unknown exam(s): ${unknown.join(', ')}. Known: ${exams.map((e) => e.exam).join(' ')}`);
+  }
+  return exams.filter((e) => want.includes(e.exam) || want.includes(e.course));
+}
+
+/** Guard against a broken import wiping an exam: keep the old data on a >25% drop. */
+export function shouldReplace(oldCount, newCount) {
+  if (newCount <= 0) return false;
+  return !oldCount || newCount >= oldCount * 0.75;
+}
+
 export function knowledgeCheckYamlUrl(sourceDir, slug) {
   return `${RAW_BASE}/${sourceDir}/${slug}.yml`;
 }

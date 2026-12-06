@@ -1,0 +1,851 @@
+{
+  "exam": "GH-500",
+  "course": "GH-500T00",
+  "title": "GitHub Advanced Security",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.github-github-advanced-security",
+      "title": "GitHub Advanced Security Part 1 of 2",
+      "url": "https://learn.microsoft.com/en-us/training/paths/github-advanced-security/"
+    },
+    {
+      "uid": "learn.github-github-advanced-security-2",
+      "title": "GitHub Advanced Security Part 2 of 2",
+      "url": "https://learn.microsoft.com/en-us/training/paths/github-advanced-security-2/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.introduction-github-advanced-security",
+      "title": "Introduction to GitHub Advanced Security",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-github-advanced-security/",
+      "learningPath": "learn.github-github-advanced-security",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-github-advanced-security/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/introduction-github-advanced-security/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.configure-dependabot-security-updates-on-github-repo",
+      "title": "Configure Dependabot security updates on your GitHub repo",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-dependabot-security-updates-on-github-repo/",
+      "learningPath": "learn.github-github-advanced-security",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-dependabot-security-updates-on-github-repo/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/configure-dependabot-security-updates-on-github-repo/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.github.configure-and-use-secret-scanning-in-your-github-repository",
+      "title": "Configure and use secret scanning in your GitHub repository",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-use-secret-scanning-github-repository/",
+      "learningPath": "learn.github-github-advanced-security",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-use-secret-scanning-github-repository/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/configure-use-secret-scanning-github-repository/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.github.configure-code-scanning",
+      "title": "Configure code scanning on GitHub",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-code-scanning/",
+      "learningPath": "learn.github-github-advanced-security",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-code-scanning/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/configure-code-scanning/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.codebase-representation-codeql",
+      "title": "Identify security vulnerabilities in your codebase by using CodeQL",
+      "url": "https://learn.microsoft.com/en-us/training/modules/codebase-representation-codeql/",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/codebase-representation-codeql/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/codebase-representation-codeql/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.github-administration-github-advanced-security",
+      "title": "GitHub administration for GitHub Advanced Security",
+      "url": "https://learn.microsoft.com/en-us/training/modules/github-administration-github-advanced-security/",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/github-administration-github-advanced-security/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/github-administration-github-advanced-security/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.github.manage-sensitive-data-security-policies",
+      "title": "Manage sensitive data and security policies within GitHub",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-sensitive-data-security-policies/",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/manage-sensitive-data-security-policies/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/github/manage-sensitive-data-security-policies/6-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.introduction-github-advanced-security#1",
+      "module": "learn.introduction-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What is GitHub Advanced Security (GHAS)?",
+      "choices": [
+        {
+          "text": "An automated tool for managing project dependencies.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of Dependabot, not GHAS."
+        },
+        {
+          "text": "An application security solution that empowers developers.",
+          "correct": true,
+          "explanation": "Correct. GHAS is a security solution that empowers developers by embedding security features into their workflow to help prevent vulnerabilities and credential leaks in source code."
+        },
+        {
+          "text": "A tool for analyzing source code for security vulnerabilities.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of code scanning, which is a part of GHAS, but not the full definition of GHAS itself."
+        },
+        {
+          "text": "A platform for tracking the full impact of changes to dependencies in a project.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of Dependency Review, a feature of Dependabot within GHAS, but not the full definition of GHAS."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-github-advanced-security#2",
+      "module": "learn.introduction-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "How does code scanning contribute to the security of a software development project?",
+      "choices": [
+        {
+          "text": "By preventing unauthorized access to sensitive information.",
+          "correct": false,
+          "explanation": "Incorrect. This is more related to secret scanning, not code scanning."
+        },
+        {
+          "text": "By automating the management of project dependencies.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of Dependabot, not code scanning."
+        },
+        {
+          "text": "By identifying and addressing security vulnerabilities in the codebase.",
+          "correct": true,
+          "explanation": "Correct. Code scanning analyzes source code for security vulnerabilities and coding errors, helping developers address these issues early in the development process."
+        },
+        {
+          "text": "By analyzing source code for potential coding errors.",
+          "correct": false,
+          "explanation": "Incorrect. This is a general description of static analysis, which is a technique used in code scanning, but it does not fully describe the contribution of code scanning to security."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-github-advanced-security#3",
+      "module": "learn.introduction-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "How does Dependabot use the dependency graph in GitHub Advanced Security (GHAS)?",
+      "choices": [
+        {
+          "text": "To identify and address security vulnerabilities in the codebase.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of code scanning, not how Dependabot uses the dependency graph."
+        },
+        {
+          "text": "To automatically update project dependencies to their latest, secure versions.",
+          "correct": false,
+          "explanation": "Incorrect. While Dependabot updates project dependencies, this answer does not specifically mention how it uses the dependency graph."
+        },
+        {
+          "text": "To generate alerts for potential security vulnerabilities in project dependencies.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of Dependabot alerts, not how Dependabot uses the dependency graph."
+        },
+        {
+          "text": "To cross-reference dependency data with the GitHub Advisory Database.",
+          "correct": true,
+          "explanation": "Correct. Dependabot uses the dependency graph to cross-reference dependency data with the GitHub Advisory Database and generate alerts for potential vulnerabilities in project dependencies."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-github-advanced-security#4",
+      "module": "learn.introduction-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "How does GitHub Advanced Security (GHAS) help integrate security into each step of the software development life cycle?",
+      "choices": [
+        {
+          "text": "By providing a comprehensive dashboard summarizing the security status of the repository.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of the Security Overview, not how GHAS integrates security into each step of the software development life cycle."
+        },
+        {
+          "text": "By automating security checks with every pull request, surfacing issues in the context of the development workflow.",
+          "correct": true,
+          "explanation": "Correct. GHAS automates security checks with every pull request, surfacing issues in the context of the development workflow, which helps integrate security into each step of the software development life cycle."
+        },
+        {
+          "text": "By generating alerts for outdated dependencies in a project.",
+          "correct": false,
+          "explanation": "Incorrect. This describes the purpose of Dependabot alerts, not how GHAS integrates security into each step of the software development life cycle."
+        },
+        {
+          "text": "By providing access to curated security intelligence from millions of developers and security researchers around the world.",
+          "correct": false,
+          "explanation": "Incorrect. While GHAS provides access to curated security intelligence, this answer does not specifically mention how it integrates security into each step of the software development life cycle."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-github-advanced-security#5",
+      "module": "learn.introduction-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What role does the dependency graph play in GitHub Advanced Security (GHAS)?",
+      "choices": [
+        {
+          "text": "It prevents developers from pushing insecure code.",
+          "correct": false,
+          "explanation": "Incorrect. This is more related to Push Protection."
+        },
+        {
+          "text": "It helps manage user access roles for code scanning alerts.",
+          "correct": false,
+          "explanation": "Incorrect. This is related to repository permissions, not the dependency graph."
+        },
+        {
+          "text": "It identifies dependencies and powers features like Dependabot alerts and Dependency Review.",
+          "correct": true,
+          "explanation": "Correct. The dependency graph enables features such as Dependabot alerts, security updates, and Dependency Review by identifying direct and transitive dependencies."
+        },
+        {
+          "text": "It tracks usage statistics for security features.",
+          "correct": false,
+          "explanation": "Incorrect. GitHub's dependency graph does not track feature usage."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-github-advanced-security#6",
+      "module": "learn.introduction-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "How does Push Protection help secure your codebase?",
+      "choices": [
+        {
+          "text": "It will block commits when checks aren't passing",
+          "correct": false,
+          "explanation": "Incorrect. This describes CI testing, not Push Protection."
+        },
+        {
+          "text": "It blocks pushes that contain detected secrets before they reach the repository.",
+          "correct": true,
+          "explanation": "Correct. Push Protection scans for secrets at the time of commit and prevents the push if secrets are detected."
+        },
+        {
+          "text": "It encrypts code in private repositories.",
+          "correct": false,
+          "explanation": "Incorrect. GitHub does not encrypt code using Push Protection."
+        },
+        {
+          "text": "It provides version control for dependency updates.",
+          "correct": false,
+          "explanation": "Incorrect. That is related to Dependabot version updates."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.configure-dependabot-security-updates-on-github-repo#1",
+      "module": "learn.configure-dependabot-security-updates-on-github-repo",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What are direct dependencies?",
+      "choices": [
+        {
+          "text": "Dependencies that are explicitly defined in the manifest or lock file.",
+          "correct": true,
+          "explanation": "Direct dependencies are explicitly defined in the manifest or lock file."
+        },
+        {
+          "text": "Dependencies used by packages that are dependencies of your project.",
+          "correct": false,
+          "explanation": "Indirect dependencies are dependencies used by packages that are dependencies of your project."
+        },
+        {
+          "text": "Dependencies that aren't referenced in the manifest file.",
+          "correct": false,
+          "explanation": "Vendored dependencies are checked into a specific repository but aren't referenced in a manifest file."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.configure-dependabot-security-updates-on-github-repo#2",
+      "module": "learn.configure-dependabot-security-updates-on-github-repo",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "When is a Dependabot alert generated?",
+      "choices": [
+        {
+          "text": "When a new advisory is added to the GitHub Advisory Database or the dependency graph for a repository changes.",
+          "correct": true,
+          "explanation": "Dependabot alerts are generated under two conditions: a new vulnerability is added to the GitHub Advisory Database or the dependency graph for a repository changes."
+        },
+        {
+          "text": "Whenever a pull request attempts to merge changes into the main branch that contain no dependency changes.",
+          "correct": false,
+          "explanation": "GitHub can review when a pull request attempts to merge changes into the main branch that contain dependency changes. A Dependabot alert is generated if this change would introduce a vulnerability."
+        },
+        {
+          "text": "Whenever a new vulnerability is removed from the GitHub Advisory Database.",
+          "correct": false,
+          "explanation": "New vulnerabilities removed from the GitHub Advisory Database don't generate Dependabot alerts."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.configure-dependabot-security-updates-on-github-repo#3",
+      "module": "learn.configure-dependabot-security-updates-on-github-repo",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What is a prerequisite for Dependabot to automatically enable security updates for a repository?",
+      "choices": [
+        {
+          "text": "Repository is public.",
+          "correct": true,
+          "explanation": "GitHub automatically enables Dependabot security updates for every public repository. It also enables security updates for private repositories where read-only analysis is enabled, and vulnerability alerts in the repository's settings."
+        },
+        {
+          "text": "Repository is a fork.",
+          "correct": false,
+          "explanation": "GitHub doesn't automatically enable Dependabot security updates for forked repositories."
+        },
+        {
+          "text": "Repository is archived.",
+          "correct": false,
+          "explanation": "GitHub automatically enables Dependabot security updates for every repository that isn't archived."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.configure-dependabot-security-updates-on-github-repo#4",
+      "module": "learn.configure-dependabot-security-updates-on-github-repo",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What query can you use to view all the notifications marked as done?",
+      "choices": [
+        {
+          "text": "`is:done`",
+          "correct": true,
+          "explanation": "To view all of your notifications marked as 'Done,' use the `is:done` query."
+        },
+        {
+          "text": "`is:saved`",
+          "correct": false,
+          "explanation": "The `is:saved` query is used to view all of your saved notifications."
+        },
+        {
+          "text": "`is:complete`",
+          "correct": false,
+          "explanation": "The `is:complete` query doesn't exist on GitHub."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.configure-and-use-secret-scanning-in-your-github-repository#1",
+      "module": "learn.github.configure-and-use-secret-scanning-in-your-github-repository",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What do you need to do if you want to change the settings for secret scanning on a public repository?",
+      "choices": [
+        {
+          "text": "Enable secret scanning on the repository.",
+          "correct": false,
+          "explanation": "This answer is incorrect. Secret scanning is automatically enabled with default settings on public repositories. You can't change secret scanning settings on a public repository."
+        },
+        {
+          "text": "Switch the repository to a private one with GitHub Advanced Security.",
+          "correct": true,
+          "explanation": "Correct! You can change the settings for secret scanning only on private repositories with GitHub Advanced Security."
+        },
+        {
+          "text": "Get admin permissions on the repository.",
+          "correct": false,
+          "explanation": "This answer is incorrect. Secret scanning is automatically enabled with default settings on public repositories. You can't change secret scanning settings on a public repository no matter what permissions you have on the repository."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.configure-and-use-secret-scanning-in-your-github-repository#2",
+      "module": "learn.github.configure-and-use-secret-scanning-in-your-github-repository",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "Where can you configure the recipients of secret scanning alerts?",
+      "choices": [
+        {
+          "text": "In the Advanced Security settings of a repository",
+          "correct": true,
+          "explanation": "Correct! You can configure the recipients of secret scanning alerts in the Access to alerts section of repository Advanced Security settings."
+        },
+        {
+          "text": "In the Manage Access settings of a repository",
+          "correct": false,
+          "explanation": "This answer is incorrect. The Manage Access settings of a repository enable you to manage user permissions over the repository."
+        },
+        {
+          "text": "In the Watch settings of a repository",
+          "correct": false,
+          "explanation": "This answer is incorrect. The Watch settings of a repository enable you to manage the notifications you receive for the repository."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.configure-and-use-secret-scanning-in-your-github-repository#3",
+      "module": "learn.github.configure-and-use-secret-scanning-in-your-github-repository",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "How many custom patterns can you create for an organization?",
+      "choices": [
+        {
+          "text": "100",
+          "correct": false,
+          "explanation": "This answer is incorrect. You can create 100 custom patterns for a private repository."
+        },
+        {
+          "text": "5,000",
+          "correct": false,
+          "explanation": "This answer is incorrect. You can't create 5,000 custom patterns for an organization."
+        },
+        {
+          "text": "500",
+          "correct": true,
+          "explanation": "Correct! You can create up to 500 custom patterns for an organization."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.configure-code-scanning#1",
+      "module": "learn.github.configure-code-scanning",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "When code scanning is enabled, what is one default event that triggers a scan?",
+      "choices": [
+        {
+          "text": "Creating a new branch.",
+          "correct": false,
+          "explanation": "Incorrect. Creating a new branch doesn't trigger a scan by default when code scanning is enabled. It can however, be configured to trigger a scan."
+        },
+        {
+          "text": "Pushing a change.",
+          "correct": true,
+          "explanation": "Correct. Pushing a change and raising a pull request will trigger a scan by default when code scanning is enabled."
+        },
+        {
+          "text": "Deleting a branch.",
+          "correct": false,
+          "explanation": "Incorrect. Deleting a branch doesn't trigger a scan by default when code scanning is enabled. It can however be configured to trigger a scan."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.configure-code-scanning#2",
+      "module": "learn.github.configure-code-scanning",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "Which of the following are the tools used to upload a SARIF file?",
+      "choices": [
+        {
+          "text": "The tools used are GitHub Actions, the code scanning API, and the CodeQL CLI.",
+          "correct": true,
+          "explanation": "Correct. GitHub Actions, the code scanning API, and the CodeQL CLI are all tools you can use to upload a SARIF file. The best upload method depends on which of the tools you use."
+        },
+        {
+          "text": "The tools used are GitHub Actions, the ESLint analysis tool, the code scanning API, and the CodeQL CLI.",
+          "correct": false,
+          "explanation": "Incorrect. Some of the tools listed are used to upload SARIF files, but not all of them."
+        },
+        {
+          "text": "The tools used are the partialFingerprints property, GitHub Actions, the code scanning API, and the CodeQL CLI.",
+          "correct": false,
+          "explanation": "Incorrect. Some of the tools listed are used to upload SARIF files, but not all of them."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.configure-code-scanning#3",
+      "module": "learn.github.configure-code-scanning",
+      "learningPath": "learn.github-github-advanced-security",
+      "text": "What is the difference between scheduled versus triggered events in code scanning?",
+      "choices": [
+        {
+          "text": "Scheduled events are more difficult to configure than triggered events.",
+          "correct": false,
+          "explanation": "Incorrect. Scheduled events aren't more difficult to configure than triggered events. Both can be configured easily."
+        },
+        {
+          "text": "Scheduled events run based on a specified schedule and triggered events run on code events such as a push.",
+          "correct": true,
+          "explanation": "Correct. The developer specifies scheduled events and triggered events are set by default but can also be developer configured."
+        },
+        {
+          "text": "Triggered events run less frequently than scheduled events.",
+          "correct": false,
+          "explanation": "Incorrect. The frequency of both triggered events and scheduled events varies depending on how often pushes and pull requests occur, as well as how the developer may have configured the frequency."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.codebase-representation-codeql#1",
+      "module": "learn.codebase-representation-codeql",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What does CodeQL first do when you're creating a database?",
+      "choices": [
+        {
+          "text": "Analyzes both compiled languages and interpreted languages.",
+          "correct": false,
+          "explanation": "Incorrect. Extraction of compiled languages works by monitoring the normal build process and interpreted languages. The extractor runs directly on the source code, so these two different approaches aren't the first step for CodeQL when you're creating a database."
+        },
+        {
+          "text": "Extracts a single relational representation of each source file.",
+          "correct": true,
+          "explanation": "Correct. For database creation, CodeQL first extracts a single relational representation of each source file in the codebase."
+        },
+        {
+          "text": "Converts results produced during query execution into a meaningful form.",
+          "correct": false,
+          "explanation": "Incorrect. The final step converts results produced during query execution into a form that's more meaningful in the context of the source code."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.codebase-representation-codeql#2",
+      "module": "learn.codebase-representation-codeql",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What is the format of the command for creating and analyzing a CodeQL database from the CLI?",
+      "choices": [
+        {
+          "text": "`codeql [command] [subcommand]`",
+          "correct": true,
+          "explanation": "Correct. The CodeQL CLI includes this command to create and analyze CodeQL databases from the command line."
+        },
+        {
+          "text": "`codeql [subcommand] [command]`",
+          "correct": false,
+          "explanation": "Incorrect. `[subcommand]` doesn't come before `[command]` to create and analyze a CodeQL database from the CLI."
+        },
+        {
+          "text": "`[command] [subcommand] codeql`",
+          "correct": false,
+          "explanation": "Incorrect. `codeql` needs to appear at the beginning of the command."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.codebase-representation-codeql#3",
+      "module": "learn.codebase-representation-codeql",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What is an extractor?",
+      "choices": [
+        {
+          "text": "A hierarchical representation of the code.",
+          "correct": false,
+          "explanation": "Incorrect. The database contains a full, hierarchical representation of the code. The representation includes the abstract syntax tree, the data-flow graph, and the control-flow graph."
+        },
+        {
+          "text": "A representation of the abstract syntax tree.",
+          "correct": false,
+          "explanation": "Incorrect. The database contains a full, hierarchical representation of the code. The representation includes the abstract syntax tree, the data-flow graph, and the control-flow graph."
+        },
+        {
+          "text": "A tool that produces the relational data.",
+          "correct": true,
+          "explanation": "Correct. An extractor is a tool that produces the relational data and source reference for each input file, from which a CodeQL database can be built."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.codebase-representation-codeql#4",
+      "module": "learn.codebase-representation-codeql",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "The CLI's built-in search operations do which of the following?",
+      "choices": [
+        {
+          "text": "They automatically look in parent directories for the files used in database creation and analysis.",
+          "correct": false,
+          "explanation": "Incorrect. The operations search siblings, not the parent directories."
+        },
+        {
+          "text": "When they're manually prompted, they look in sibling directories for the files used in database creation and analysis.",
+          "correct": false,
+          "explanation": "Incorrect. A manual prompt doesn't occur, because this action is automatic."
+        },
+        {
+          "text": "They automatically look in all the sibling directories for the files used in database creation and analysis.",
+          "correct": true,
+          "explanation": "Correct. The CLI's built-in search operations automatically look in all the sibling directories for the files used in database creation and analysis."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.codebase-representation-codeql#5",
+      "module": "learn.codebase-representation-codeql",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "By default, which severity level causes a pull-request check failure during code scanning?",
+      "choices": [
+        {
+          "text": "`Error`",
+          "correct": true,
+          "explanation": "Correct. By default, only alerts that have a severity level of `Error` or a security severity level of `Critical` or `High` cause a pull-request check failure. A check still succeeds with alerts of lower severities."
+        },
+        {
+          "text": "`Warning`",
+          "correct": false,
+          "explanation": "Incorrect. `Warning` is a setting, not a severity level."
+        },
+        {
+          "text": "`Medium`",
+          "correct": false,
+          "explanation": "Incorrect. `Medium` is a setting, not a severity level."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.codebase-representation-codeql#6",
+      "module": "learn.codebase-representation-codeql",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "Which is one way to optimize CodeQL analysis runtimes?",
+      "choices": [
+        {
+          "text": "Analyze multiple languages.",
+          "correct": false,
+          "explanation": "Incorrect. Analyzing multiple languages might slow down CodeQL analysis runtimes."
+        },
+        {
+          "text": "Increase the memory.",
+          "correct": true,
+          "explanation": "Correct. Increasing the memory helps optimize CodeQL analysis runtimes."
+        },
+        {
+          "text": "Increase the amount of code analyzed.",
+          "correct": false,
+          "explanation": "Incorrect. Increasing the amount of code analyzed might slow down CodeQL analysis runtimes."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github-administration-github-advanced-security#1",
+      "module": "learn.github-administration-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "Which GitHub Advanced Security feature isn't available on public repositories?",
+      "choices": [
+        {
+          "text": "Secret scanning.",
+          "correct": false,
+          "explanation": "Incorrect. Secret scanning is available in a limited functionality mode on public repositories."
+        },
+        {
+          "text": "Security Overview.",
+          "correct": true,
+          "explanation": "Correct! The Security Overview is only available on private repositories with GitHub Advanced Security."
+        },
+        {
+          "text": "Code scanning.",
+          "correct": false,
+          "explanation": "Incorrect. Code scanning is available on public repositories."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github-administration-github-advanced-security#2",
+      "module": "learn.github-administration-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "Where can you enable GitHub Advanced Security for all the private and internal repositories in an organization?",
+      "choices": [
+        {
+          "text": "The setting is in the Site admin page of your enterprise account.",
+          "correct": false,
+          "explanation": "Incorrect. The Site admin page is for enabling the GitHub Advanced Security features on an Enterprise Server instance."
+        },
+        {
+          "text": "The setting is in the organization's Security tab.",
+          "correct": false,
+          "explanation": "Incorrect. The Security tab of an organization contains the Security Overview."
+        },
+        {
+          "text": "The setting is in the organization's Code and security settings.",
+          "correct": true,
+          "explanation": "Correct! You can enable GitHub Advanced Security for all the private and internal repositories in your organization in its Code and security settings."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github-administration-github-advanced-security#3",
+      "module": "learn.github-administration-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What can you do to ensure that everyone in your organization is using GitHub Advanced Security?",
+      "choices": [
+        {
+          "text": "Give access to security alerts to users and teams with write permission on their repositories.",
+          "correct": false,
+          "explanation": "Incorrect. If you give access to security alerts to users and teams in a repository. It only ensures that these users and teams can see security alerts in the repositories they're working in."
+        },
+        {
+          "text": "Add a SECURITY.md file to the `root`, `docs`, or `.github` folder of your organization's repositories.",
+          "correct": false,
+          "explanation": "Incorrect. The SECURITY.md file is for documenting how to report security vulnerabilities for a project."
+        },
+        {
+          "text": "Set a security policy at the organization level.",
+          "correct": true,
+          "explanation": "Correct! You can enforce a security policy at the organization level that allows all repository administrators in your organization to enable features for Advanced Security for their repositories."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github-administration-github-advanced-security#4",
+      "module": "learn.github-administration-github-advanced-security",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What should you keep in mind when using GitHub Actions for your security workflows?",
+      "choices": [
+        {
+          "text": "You should select the **Send write tokens to workflows from pull requests** option in the GitHub Actions settings.",
+          "correct": false,
+          "explanation": "Incorrect. The **Send write tokens to workflows from pull requests** option is only for automatically granting write permissions to the GITHUB_TOKEN if a pull request from a forked repository triggers the workflow. If the option isn't selected, the permissions are adjusted to change any write permissions to read only."
+        },
+        {
+          "text": "You should make sure to use the Code Scanning API endpoints.",
+          "correct": false,
+          "explanation": "Incorrect. You should use the Code Scanning API endpoints in your workflows only if you need them."
+        },
+        {
+          "text": "You should correctly set up the permissions for the GITHUB_TOKEN used to make authenticated API calls.",
+          "correct": true,
+          "explanation": "Correct! If the default permissions for the GITHUB_TOKEN are restrictive, you might have to increase the permissions to allow some actions and commands to run successfully. If the default permissions are permissive, you can edit the workflow file to remove some permissions from the GITHUB_TOKEN."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.manage-sensitive-data-security-policies#1",
+      "module": "learn.github.manage-sensitive-data-security-policies",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What file should you use to create documentation for collaborators that lists supported versions of the project?",
+      "choices": [
+        {
+          "text": "SECURITY.md",
+          "correct": true,
+          "explanation": "The SECURITY.md file is the primary document for communicating security information, which is a Markdown file present in a repository's root, docs, or .github folder."
+        },
+        {
+          "text": "CONTRIBUTING.md",
+          "correct": false,
+          "explanation": "GitHub supports other types of community health documentation that a user might add at the organization level or in their user account."
+        },
+        {
+          "text": "SUPPORT.md",
+          "correct": false,
+          "explanation": "GitHub supports other types of community health documentation that a user might add at the organization level or in their user account."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.manage-sensitive-data-security-policies#2",
+      "module": "learn.github.manage-sensitive-data-security-policies",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "What tool should you use to automate part of your security process?",
+      "choices": [
+        {
+          "text": "Add Dependabot to your code base.",
+          "correct": true,
+          "explanation": "Documentation and advisories require the most significant manual interaction, but applying Dependabot to your code base automates parts of the security process, up to and including updating dependencies."
+        },
+        {
+          "text": "Add access restrictions to your enterprise.",
+          "correct": false,
+          "explanation": "Access restrictions, security documentation, advisories are available for all repositories, but don't automate your security process."
+        },
+        {
+          "text": "Create security documentation.",
+          "correct": false,
+          "explanation": "Access restrictions, security documentation, advisories are available for all repositories, but don't automate your security process."
+        },
+        {
+          "text": "Add advisories for your users.",
+          "correct": false,
+          "explanation": "Access restrictions, security documentation, advisories are available for all repositories, but don't automate your security process."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.manage-sensitive-data-security-policies#3",
+      "module": "learn.github.manage-sensitive-data-security-policies",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "Which two pieces of information should be included in a security advisory?",
+      "choices": [
+        {
+          "text": "Product affected and severity.",
+          "correct": true,
+          "explanation": "A security advisory should be comprehensive, including the following information: product and versions affected, severity, types of security weaknesses addressed by the project owners' actions, impact, status of patches, and workarounds."
+        },
+        {
+          "text": "Severity and exposure list.",
+          "correct": false,
+          "explanation": "Exposure list research can help to determine if the vulnerability you're patching matches an existing entry, but it's not needed for the security advisory."
+        },
+        {
+          "text": "Administrator name and severity.",
+          "correct": false,
+          "explanation": "The administrator name would be unneeded and a security risk if provided publicly. Exposure list research can help to determine if the vulnerability you're patching matches an existing entry, but it's not needed for the security advisory."
+        },
+        {
+          "text": "Exposures list and administrator name.",
+          "correct": false,
+          "explanation": "Exposure list research can help to determine if the vulnerability you're patching matches an existing entry, but it's not needed for the security advisory. The administrator name would be unneeded and a security risk if provided publicly."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.github.manage-sensitive-data-security-policies#4",
+      "module": "learn.github.manage-sensitive-data-security-policies",
+      "learningPath": "learn.github-github-advanced-security-2",
+      "text": "Which two pieces of information are included in your organization's log?",
+      "choices": [
+        {
+          "text": "The user that performed the action and the date and time of the action.",
+          "correct": true,
+          "explanation": "The log is available to organization owners, and records information about actions that affect the organization including: which repository an action was performed in, the user that performed the action, the action that was performed, which country/region the action took place in, and the date and time the action occurred"
+        },
+        {
+          "text": "The date and time of the action and changes in permissions.",
+          "correct": false,
+          "explanation": "The GraphQL API is available for organizations using GitHub Enterprise, and can retrieve information about actions up to 120 days ago. It can monitor: access to your organization or repository settings, changes in permissions, added or removed users in an organization, repository, or team, users being promoted to admin, and changes to permissions of a GitHub App."
+        },
+        {
+          "text": "Changes in permissions and users being promoted to administrators.",
+          "correct": false,
+          "explanation": "The GraphQL API is available for organizations using GitHub Enterprise, and can retrieve information about actions up to 120 days ago. It can monitor: access to your organization or repository settings, changes in permissions, added or removed users in an organization, repository, or team, users being promoted to admin, and changes to permissions of a GitHub App."
+        },
+        {
+          "text": "Users being promoted to administrators and the user that performed the action.",
+          "correct": false,
+          "explanation": "The GraphQL API is available for organizations using GitHub Enterprise, and can retrieve information about actions up to 120 days ago. It can monitor: access to your organization or repository settings, changes in permissions, added or removed users in an organization, repository, or team, users being promoted to admin, and changes to permissions of a GitHub App."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": [
+    {
+      "module": "learn.code-scanning-with-github-codeql",
+      "title": "Code scanning with GitHub CodeQL",
+      "reason": "no module assessment unit"
+    }
+  ]
+}

@@ -1,0 +1,1351 @@
+{
+  "exam": "AZ-140",
+  "course": "AZ-140T00",
+  "title": "Configure and Operate Microsoft Azure Virtual Desktop",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "title": "Plan an Azure Virtual Desktop implementation",
+      "url": "https://learn.microsoft.com/en-us/training/paths/plan-azure-virtual-desktop-implementation/"
+    },
+    {
+      "uid": "learn.wwl.implement-azure-virtual-infrastructure",
+      "title": "Implement an Azure Virtual Desktop infrastructure",
+      "url": "https://learn.microsoft.com/en-us/training/paths/implement-azure-virtual-infrastructure/"
+    },
+    {
+      "uid": "learn.wwl.manage-access-security",
+      "title": "Manage access and security for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/paths/manage-access-security/"
+    },
+    {
+      "uid": "learn.wwl.manage-user-environments-apps",
+      "title": "Manage user environments and apps for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/paths/manage-user-environments-apps/"
+    },
+    {
+      "uid": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "title": "Monitor and maintain an Azure Virtual Desktop infrastructure",
+      "url": "https://learn.microsoft.com/en-us/training/paths/monitor-maintain-azure-virtual-desktop-infrastructure/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.wwl.azure-virtual-desktop-architecture",
+      "title": "Azure Virtual Desktop Architecture",
+      "url": "https://learn.microsoft.com/en-us/training/modules/azure-virtual-desktop-architecture/",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/azure-virtual-desktop-architecture/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/azure-virtual-desktop-architecture/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.design-azure-virtual-desktop-architecture",
+      "title": "Design the Azure Virtual Desktop architecture",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-azure-virtual-desktop-architecture/",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/design-azure-virtual-desktop-architecture/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/design-azure-virtual-desktop-architecture/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.design-for-user-identities-profiles",
+      "title": "Design for user identities and profiles",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-user-identities-profiles/",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/design-user-identities-profiles/10-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/design-user-identities-profiles/10-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop",
+      "title": "Implement and manage networking for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/modules/implement-manage-networking-azure-virtual-desktop/",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/implement-manage-networking-azure-virtual-desktop/11-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/implement-manage-networking-azure-virtual-desktop/11-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop",
+      "title": "Implement and manage storage for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/modules/implement-manage-storage-azure-virtual-desktop/",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/implement-manage-storage-azure-virtual-desktop/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/implement-manage-storage-azure-virtual-desktop/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.create-configure-host-pools-session-hosts",
+      "title": "Create and configure host pools and session hosts for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-configure-host-pools-session-hosts/",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/create-configure-host-pools-session-hosts/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/create-configure-host-pools-session-hosts/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.create-manage-session-host-image",
+      "title": "Create and manage session host image for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-manage-session-host-image/",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/create-manage-session-host-image/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/create-manage-session-host-image/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.manage-access",
+      "title": "Manage access for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-access/",
+      "learningPath": "learn.wwl.manage-access-security",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/manage-access/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/manage-access/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.manage-security",
+      "title": "Manage security for Azure Virtual Desktop",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-security/",
+      "learningPath": "learn.wwl.manage-access-security",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/manage-security/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/manage-security/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.implement-manage-fslogix",
+      "title": "Implement and manage FSLogix",
+      "url": "https://learn.microsoft.com/en-us/training/modules/implement-manage-fslogix/",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/implement-manage-fslogix/10-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/implement-manage-fslogix/10-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-user-experience-settings",
+      "title": "Configure user experience settings",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-user-experience-settings/",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-user-experience-settings/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-user-experience-settings/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.install-configure-apps-session-host",
+      "title": "Install and configure apps on a session host",
+      "url": "https://learn.microsoft.com/en-us/training/modules/install-configure-apps-session-host/",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/install-configure-apps-session-host/10-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/install-configure-apps-session-host/10-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.monitor-manage-performance-health",
+      "title": "Monitor and manage performance and health",
+      "url": "https://learn.microsoft.com/en-us/training/modules/monitor-manage-performance-health/",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/monitor-manage-performance-health/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/monitor-manage-performance-health/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.plan-implement-business-continuity-disaster-recovery",
+      "title": "Plan and implement updates, backups, and disaster recovery",
+      "url": "https://learn.microsoft.com/en-us/training/modules/plan-implement-business-continuity-disaster-recovery/",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/plan-implement-business-continuity-disaster-recovery/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/plan-implement-business-continuity-disaster-recovery/5-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.wwl.azure-virtual-desktop-architecture#1",
+      "module": "learn.wwl.azure-virtual-desktop-architecture",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "An organization uses Active Directory Domain Services (AD DS) and plans a hybrid-identity deployment for Azure Virtual Desktop. Which tool synchronizes its on-premises identities to Microsoft Entra ID?",
+      "choices": [
+        {
+          "text": "ExpressRoute",
+          "correct": false,
+          "explanation": "That's incorrect. Azure ExpressRoute creates private connections between Azure datacenters and infrastructure on the premises or in a colocation."
+        },
+        {
+          "text": "Microsoft Entra Connect",
+          "correct": true,
+          "explanation": "That's correct. Microsoft Entra Connect synchronizes on-premises AD DS identities to Microsoft Entra ID for this hybrid-identity scenario. AD DS isn't a requirement for every Azure Virtual Desktop deployment."
+        },
+        {
+          "text": "RD Connection Broker",
+          "correct": false,
+          "explanation": "That's incorrect. Remote Desktop Connection Broker manages incoming remote desktop connections to the Session Host."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.azure-virtual-desktop-architecture#2",
+      "module": "learn.wwl.azure-virtual-desktop-architecture",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "Which of the following is used to connect remote users to Azure Virtual Desktop from any internet-connected device running an Azure Virtual Desktop client?",
+      "choices": [
+        {
+          "text": "Remote Connection Gateway service",
+          "correct": true,
+          "explanation": "That's correct. The Remote Connection Gateway service connects remote users to Azure Virtual Desktop apps and desktops from any internet-connected device that can run an Azure Virtual Desktop client. The client connects to a gateway, which then orchestrates a connection from a virtual machine (VM) back to the gateway."
+        },
+        {
+          "text": "RD Connection Broker",
+          "correct": false,
+          "explanation": "That's incorrect. Remote Desktop Connection Broker manages incoming remote desktop connections to the Session Host."
+        },
+        {
+          "text": "Web Access service",
+          "correct": false,
+          "explanation": "That's incorrect. Remote Web Access provides a browser experience for accessing applications and data from anywhere that has an Internet connection by using almost any device."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.azure-virtual-desktop-architecture#3",
+      "module": "learn.wwl.azure-virtual-desktop-architecture",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "An insurance company has a team of remote workers that need to use Windows-based software to develop company applications. The team members use a variety operating systems such as macOS, Linux, and Windows. Which Azure compute service would resolve this scenario?",
+      "choices": [
+        {
+          "text": "Azure App Service",
+          "correct": false,
+          "explanation": "That's incorrect. Azure App Service is a fully managed web hosting service for building web applications, services, and RESTful APIs."
+        },
+        {
+          "text": "Azure Virtual Desktop",
+          "correct": true,
+          "explanation": "That's correct. Azure Virtual Desktop enables the team members to run Windows in the cloud, with access to the required applications for their company's needs."
+        },
+        {
+          "text": "Azure Container Instances",
+          "correct": false,
+          "explanation": "That's incorrect. Azure Container Instances are for data processing where source data is ingested, processed, and placed in a durable store such as Azure Blob storage."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.design-azure-virtual-desktop-architecture#1",
+      "module": "learn.wwl.design-azure-virtual-desktop-architecture",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "What is used to estimate the connection round-trip time from a specific location through the Azure Virtual Desktop service to an Azure region?",
+      "choices": [
+        {
+          "text": "Azure Pricing Calculator",
+          "correct": false,
+          "explanation": "That's incorrect. Azure Pricing Calculator is a free management tool that estimates costs for Azure workloads."
+        },
+        {
+          "text": "Azure Synapse",
+          "correct": false,
+          "explanation": "That's incorrect. Azure Synapse brings together SQL technologies used in data warehousing, big data, and pipelines."
+        },
+        {
+          "text": "Azure Virtual Desktop Experience Estimator",
+          "correct": true,
+          "explanation": "That's correct. The Azure Virtual Desktop Experience Estimator determines the connection round-trip time from a location, using the Azure Virtual Desktop service, to an Azure region."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.design-azure-virtual-desktop-architecture#2",
+      "module": "learn.wwl.design-azure-virtual-desktop-architecture",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "What is used to determine the best region for an Azure Virtual Desktop deployment?",
+      "choices": [
+        {
+          "text": "Remote Desktop Services Diagnostics tool",
+          "correct": false,
+          "explanation": "That's incorrect. The Remote Desktop Services Diagnostic Tool provides the status of a Remote Desktop Services deployment."
+        },
+        {
+          "text": "Remote Connection Gateway service",
+          "correct": false,
+          "explanation": "That's incorrect. Remote Desktop Gateway grants users on public networks access to Windows desktops and applications hosted in Microsoft Azure's cloud services."
+        },
+        {
+          "text": "Azure datacenter map",
+          "correct": true,
+          "explanation": "That's correct. The Azure datacenter map provides information on where data is stored. Azure Virtual Desktop stores global metadata information like tenant names, host pool names, and user principal names in a datacenter."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.design-for-user-identities-profiles#1",
+      "module": "learn.wwl.design-for-user-identities-profiles",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "What is used with Microsoft Entra Connect to configure a hybrid environment using an on-premises Active Directory Federation Services (AD FS) infrastructure?",
+      "choices": [
+        {
+          "text": "Federation integration",
+          "correct": true,
+          "explanation": "That's correct. Federation integration is an option in Microsoft Entra Connect used to configure a hybrid environment using on-premises Active Directory Federation Services (AD FS). It also provides AD FS management capabilities such as certificate renewal and additional AD FS server deployments."
+        },
+        {
+          "text": "Azure Synchronization Manager",
+          "correct": false,
+          "explanation": "That's incorrect. The Synchronization Service Manager is used to configure more advanced aspects of the sync engine and to see the operational aspects of the service"
+        },
+        {
+          "text": "Azure Service Health",
+          "correct": false,
+          "explanation": "That's incorrect. Azure Service Health notifies you about Azure service incidents and planned maintenance so you can take action to mitigate downtime."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.design-for-user-identities-profiles#2",
+      "module": "learn.wwl.design-for-user-identities-profiles",
+      "learningPath": "learn.wwl.plan-azure-virtual-desktop-implementation",
+      "text": "What is used to enable roaming profiles in remote computing environments?",
+      "choices": [
+        {
+          "text": "Azure NetApp Files",
+          "correct": false,
+          "explanation": "That's incorrect. The Azure NetApp Files service is an enterprise-class, high-performance, metered file storage service."
+        },
+        {
+          "text": "Storage Spaces Direct",
+          "correct": false,
+          "explanation": "That's incorrect. Storage Spaces Direct uses industry-standard servers with local-attached drives to create highly available, highly scalable software-defined storage at a lower cost of traditional SAN or NAS arrays."
+        },
+        {
+          "text": "FSLogix",
+          "correct": true,
+          "explanation": "That's correct. Azure Virtual Desktop offers FSLogix profile containers as the recommended user profile solution. FSLogix is designed to roam profiles in remote computing environments, such as Azure Virtual Desktop."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop#1",
+      "module": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A user is working remotely with a high resolution display and a light workload. They notice an increase in bandwidth requirement. What could be the reason for this?",
+      "choices": [
+        {
+          "text": "The user's workload output frame rate has decreased",
+          "correct": false,
+          "explanation": "Incorrect. A decrease in the workload output frame rate would typically reduce the bandwidth requirement, not increase it."
+        },
+        {
+          "text": "The user's display resolution has decreased",
+          "correct": false,
+          "explanation": "Incorrect. A decrease in display resolution would typically reduce the bandwidth requirement, not increase it."
+        },
+        {
+          "text": "The user's display resolution has increased",
+          "correct": true,
+          "explanation": "Correct. An increase in display resolution can lead to a higher bandwidth requirement, even with a light workload."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop#2",
+      "module": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A network engineer needs to log information about Azure IP traffic and store the data in Azure storage. Which tool should they use to complete this task?",
+      "choices": [
+        {
+          "text": "VPN troubleshoot",
+          "correct": false,
+          "explanation": "Incorrect. VPN troubleshoot is used to troubleshoot virtual network gateways and their connections, not for logging IP traffic."
+        },
+        {
+          "text": "Packet capture",
+          "correct": false,
+          "explanation": "Incorrect. Packet capture is used to remotely create packet capture sessions to track traffic to and from a virtual machine or a virtual machine scale set, not for logging IP traffic."
+        },
+        {
+          "text": "Flow logs",
+          "correct": true,
+          "explanation": "Correct. Flow logs allow the logging of information about Azure IP traffic and storing the data in Azure storage."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop#3",
+      "module": "learn.wwl.implement-manage-networking-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A network administrator is configuring a firewall and needs to open port 3390. What should the administrator do to complete this task?",
+      "choices": [
+        {
+          "text": "The administrator should open all ports to ensure connectivity.",
+          "correct": false,
+          "explanation": "Incorrect. Opening all ports would make the network vulnerable to attacks."
+        },
+        {
+          "text": "The administrator should disable the firewall temporarily.",
+          "correct": false,
+          "explanation": "Incorrect. Disabling the firewall would expose the network to potential threats."
+        },
+        {
+          "text": "The administrator should specify the source port or range as 3390 and select Finish.",
+          "correct": true,
+          "explanation": "Correct. Specifying the source port or range as 3390 and selecting Finish would open the required port."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop#1",
+      "module": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A team is setting up a new Azure storage account. They want to configure the soft delete policy for Azure file shares in their storage account. What section should they navigate to?",
+      "choices": [
+        {
+          "text": "Geo redundancy section",
+          "correct": false,
+          "explanation": "Incorrect. The geo redundancy section is for setting up redundancy options, not for configuring soft delete policies."
+        },
+        {
+          "text": "Networking section",
+          "correct": false,
+          "explanation": "Incorrect. The networking section is for configuring networking options, not for setting up soft delete policies."
+        },
+        {
+          "text": "Data protection section",
+          "correct": true,
+          "explanation": "Correct. The data protection section allows configuration of the soft delete policy for Azure file shares in the storage account."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop#2",
+      "module": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A team is working on a project that requires a secure and stable application hosting platform. They are considering automating the creation and teardown of environments. Which solution enables this?",
+      "choices": [
+        {
+          "text": "Azure Disk Storage",
+          "correct": false,
+          "explanation": "Incorrect. Azure Disk Storage is a shared cloud block storage, not a solution for automating environment setup and teardown."
+        },
+        {
+          "text": "Azure Data Lake Storage",
+          "correct": false,
+          "explanation": "Incorrect. Azure Data Lake Storage is a secure cloud platform for big data analytics, not for automating environment setup and teardown."
+        },
+        {
+          "text": "Azure Virtual Desktop",
+          "correct": true,
+          "explanation": "Correct. Azure Virtual Desktop allows the automation and validation of the creation and teardown of environments, providing a secure and stable application hosting platform."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop#3",
+      "module": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A team is planning to use Azure Virtual Desktop for their remote computing environment. They need to choose a storage solution for FSLogix profile containers. Which Azure storage solution would be most recommended for this scenario?",
+      "choices": [
+        {
+          "text": "Storage Spaces Direct",
+          "correct": false,
+          "explanation": "Incorrect. While Storage Spaces Direct is an Azure storage solution, it is not the recommended choice for storing FSLogix profile containers in Azure Virtual Desktop."
+        },
+        {
+          "text": "Azure NetApp Files",
+          "correct": false,
+          "explanation": "Incorrect. Azure NetApp Files is a powerful and flexible storage solution, but it is not the most recommended for storing FSLogix profile containers in Azure Virtual Desktop."
+        },
+        {
+          "text": "Azure Files",
+          "correct": true,
+          "explanation": "Correct. Azure Files is the recommended storage solution for FSLogix profile containers in Azure Virtual Desktop due to its general purpose use case and availability across all regions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop#4",
+      "module": "learn.wwl.implement-manage-storage-for-azure-virtual-desktop",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A team of software engineers and content creators are working on a heavy workload. They have a small to medium user count. Which performance tier should they use for Azure NetApp Files?",
+      "choices": [
+        {
+          "text": "Standard tier",
+          "correct": false,
+          "explanation": "Incorrect. The standard tier is recommended for light users doing basic data entry tasks, not for heavy workloads."
+        },
+        {
+          "text": "Ultra tier",
+          "correct": false,
+          "explanation": "Incorrect. The ultra tier is recommended for power users like graphic designers and machine learning researchers."
+        },
+        {
+          "text": "Premium tier",
+          "correct": true,
+          "explanation": "Correct. For heavy workloads with a small to medium user count, the premium tier is recommended."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-host-pools-session-hosts#1",
+      "module": "learn.wwl.create-configure-host-pools-session-hosts",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A system administrator is tasked with setting up Azure Virtual Desktop for their organization. What is a prerequisite for deploying Azure Virtual Desktop?",
+      "choices": [
+        {
+          "text": "The system administrator needs to have a Google Cloud account with an active subscription",
+          "correct": false,
+          "explanation": "Incorrect. Azure Virtual Desktop is a Microsoft service and requires an Azure account with an active subscription, not a Google Cloud account."
+        },
+        {
+          "text": "The system administrator needs to have a local server setup",
+          "correct": false,
+          "explanation": "Incorrect. Azure Virtual Desktop is a cloud-based service and does not require a local server setup."
+        },
+        {
+          "text": "The system administrator needs to have an Azure account with an active subscription",
+          "correct": true,
+          "explanation": "Correct. To deploy Azure Virtual Desktop, an Azure account with an active subscription is required."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-host-pools-session-hosts#2",
+      "module": "learn.wwl.create-configure-host-pools-session-hosts",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A system administrator needs to customize RDP properties in Azure Virtual Desktop for an optimal user experience. Which PowerShell cmdlet should they use?",
+      "choices": [
+        {
+          "text": "Set-RdsDesktop",
+          "correct": false,
+          "explanation": "Incorrect. Set-RdsDesktop is not used for customizing RDP properties."
+        },
+        {
+          "text": "Set-RdsTenant",
+          "correct": false,
+          "explanation": "Incorrect. Set-RdsTenant is not used for customizing RDP properties."
+        },
+        {
+          "text": "Set-RdsHostPool",
+          "correct": true,
+          "explanation": "Correct. The Set-RdsHostPool cmdlet with the CustomRdpProperty parameter is used to customize RDP properties."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-host-pools-session-hosts#3",
+      "module": "learn.wwl.create-configure-host-pools-session-hosts",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A system administrator needs to verify if a session host virtual machine is utilizing the Azure Virtual Desktop licensing benefit. Which PowerShell cmdlet should they run to confirm this?",
+      "choices": [
+        {
+          "text": "Get-AzVM ResourceGroup resourceGroupName Name vmName vm.LicenseType Windows Client",
+          "correct": false,
+          "explanation": "Incorrect. This cmdlet is used to apply a Windows license to a session host virtual machine, not to verify the license type."
+        },
+        {
+          "text": "Update-AzVM ResourceGroupName resourceGroupName VM vm",
+          "correct": false,
+          "explanation": "Incorrect. This cmdlet is used to update a virtual machine, not to verify the license type."
+        },
+        {
+          "text": "Get-AzVM ResourceGroupName resourceGroupName Name vmName",
+          "correct": true,
+          "explanation": "Correct. This cmdlet is used to verify the license type of a session host virtual machine."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-host-pools-session-hosts#4",
+      "module": "learn.wwl.create-configure-host-pools-session-hosts",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A system administrator needs to create a personal host pool using the Az.DesktopVirtualization PowerShell module. Which command should they use?",
+      "choices": [
+        {
+          "text": "Get AzWvdHostPool -Name Name -ResourceGroupName ResourceGroupName -FL",
+          "correct": false,
+          "explanation": "Incorrect. This command is used to view the properties of a host pool, not to create one."
+        },
+        {
+          "text": "New AzWvdHostPool -Name Name -ResourceGroupName ResourceGroupName -HostPoolType Pooled -LoadBalancerType BreadthFirst -PreferredAppGroupType Desktop -MaxSessionLimit value -Location AzureRegion",
+          "correct": false,
+          "explanation": "Incorrect. This command is used to create a pooled host pool, not a personal host pool."
+        },
+        {
+          "text": "New AzWvdHostPool -Name Name -ResourceGroupName ResourceGroupName -HostPoolType Personal -LoadBalancerType Persistent -PreferredAppGroupType Desktop -PersonalDesktopAssignmentType Automatic -Location AzureRegion",
+          "correct": true,
+          "explanation": "Correct. This command creates a personal host pool with the specified parameters."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-manage-session-host-image#1",
+      "module": "learn.wwl.create-manage-session-host-image",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A team is working on automating customizations using Azure VM Image Builder and distributing the image to an Azure Compute Gallery. They're using an Azure Resource Manager template with the VM Image Builder template nested within it. What should they ensure for their PowerShell customizer scripts to avoid the build from stopping?",
+      "choices": [
+        {
+          "text": "Ensure that user prompts are included in the scripts",
+          "correct": false,
+          "explanation": "Incorrect. User prompts can interrupt the automation process and should be avoided."
+        },
+        {
+          "text": "Ensure that the scripts return a non-zero exit code",
+          "correct": false,
+          "explanation": "Incorrect. Non-zero exit codes cause the VM Image Builder to fail the customization and stop the build."
+        },
+        {
+          "text": "Ensure that all scripts return a zero exit code",
+          "correct": true,
+          "explanation": "Correct. VM Image Builder expects all scripts to return a zero exit code. Non-zero exit codes cause the build to stop."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-manage-session-host-image#2",
+      "module": "learn.wwl.create-manage-session-host-image",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A team is working on a project that requires frequent creation and teardown of environments. They need a solution that can automate this process while ensuring secure and stable application hosting platforms. What should they use?",
+      "choices": [
+        {
+          "text": "Azure Zone Redundant Storage (ZRS)",
+          "correct": false,
+          "explanation": "Incorrect. Azure ZRS provides resilience against an Availability Zone failure, but it doesn't automate the creation and teardown of environments."
+        },
+        {
+          "text": "Azure Compute Gallery",
+          "correct": false,
+          "explanation": "Incorrect. While Azure Compute Gallery allows for image replication and storage, it doesn't automate the creation and teardown of environments."
+        },
+        {
+          "text": "Infrastructure as Code (IaC)",
+          "correct": true,
+          "explanation": "Correct. Infrastructure as Code (IaC) enables the automation and validation of the creation and teardown of environments to help deliver secure and stable application hosting platforms."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-manage-session-host-image#3",
+      "module": "learn.wwl.create-manage-session-host-image",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A developer needs to create a virtual machine from an existing VHD. They have opened the New Virtual Machine Wizard and selected Generation 1 under Specify Generation. They have also disabled checkpoints. What should they do next to ensure the virtual machine is created with a fixed disk?",
+      "choices": [
+        {
+          "text": "They should run the cmdlet 'Set-VM -Name VMNAME -VHDType Fixed' in PowerShell.",
+          "correct": false,
+          "explanation": "Incorrect. This cmdlet doesn't exist in PowerShell for setting the VHD type."
+        },
+        {
+          "text": "They should select 'Fixed Disk' under 'Disk Type'.",
+          "correct": false,
+          "explanation": "Incorrect. There's no 'Disk Type' option in the New Virtual Machine Wizard."
+        },
+        {
+          "text": "They should select 'Edit Disk' after creating the virtual machine and change the disk to a fixed disk.",
+          "correct": true,
+          "explanation": "Correct. The disk type can be changed to a fixed disk by selecting 'Edit Disk' after the virtual machine has been created."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-manage-session-host-image#4",
+      "module": "learn.wwl.create-manage-session-host-image",
+      "learningPath": "learn.wwl.implement-azure-virtual-infrastructure",
+      "text": "A system administrator needs to generalize an image using the command C Windows System32 Sysprep sysprep.exe oobe generalize shutdown. After stopping the VM and capturing it in a managed state, what should be the next step to ensure users can select their preferred language in the Settings menu?",
+      "choices": [
+        {
+          "text": "The administrator should restart the VM and let the users choose their preferred language on first login.",
+          "correct": false,
+          "explanation": "Incorrect. Simply restarting the VM doesn't allow users to select their preferred language."
+        },
+        {
+          "text": "The administrator should manually change the language settings for each user.",
+          "correct": false,
+          "explanation": "Incorrect. Manually changing the language settings for each user isn't efficient or practical."
+        },
+        {
+          "text": "The administrator should run a PowerShell cmdlet to add the installed language packs to the Languages menu.",
+          "correct": true,
+          "explanation": "Correct. Running a PowerShell cmdlet allows the installed language packs to be added to the Languages menu, enabling users to select their preferred language."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-access#1",
+      "module": "learn.wwl.manage-access",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "What role should be assigned to allow a user to manage all aspects of Azure Virtual Desktop host pools, including access to resources?",
+      "choices": [
+        {
+          "text": "Application Group Reader",
+          "correct": false,
+          "explanation": "That's incorrect. The Application Group Reader role lets you view everything in the app group and won't allow you to make any changes."
+        },
+        {
+          "text": "Host Pool Contributor",
+          "correct": true,
+          "explanation": "That's correct. The Host Pool Contributor role lets you manage all aspects of host pools, including access to resources."
+        },
+        {
+          "text": "Workspace Contributor",
+          "correct": false,
+          "explanation": "That's incorrect. The Workspace Contributor role lets you manage all aspects of workspaces. To get information on applications added to the app groups, you'll also need to be assigned the Application Group Reader role."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-access#2",
+      "module": "learn.wwl.manage-access",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "A system administrator needs to view and remove session hosts, and change drain mode in a Desktop Virtualization environment. Which role should be assigned to the administrator?",
+      "choices": [
+        {
+          "text": "Desktop Virtualization Virtual Machine Contributor",
+          "correct": false,
+          "explanation": "Incorrect. This role is used to allow the Azure Virtual Desktop Resource Provider to create, delete, update, start, and stop virtual machines, not to manage session hosts."
+        },
+        {
+          "text": "Desktop Virtualization Power On Contributor",
+          "correct": false,
+          "explanation": "Incorrect. This role is used to allow the Azure Virtual Desktop Resource Provider to start virtual machines, not to manage session hosts."
+        },
+        {
+          "text": "Desktop Virtualization Session Host Operator",
+          "correct": true,
+          "explanation": "Correct. The Desktop Virtualization Session Host Operator role allows viewing and removing session hosts, and changing drain mode."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-access#3",
+      "module": "learn.wwl.manage-access",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "A system administrator is tasked with managing all aspects of a host pool in Azure Virtual Desktop. Which role should the administrator be assigned to successfully complete this task?",
+      "choices": [
+        {
+          "text": "Desktop Virtualization Workspace Contributor",
+          "correct": false,
+          "explanation": "Incorrect. The Desktop Virtualization Workspace Contributor role allows managing all aspects of workspaces, not host pools."
+        },
+        {
+          "text": "Desktop Virtualization User",
+          "correct": false,
+          "explanation": "Incorrect. The Desktop Virtualization User role allows users to use an application on a session host from an application group as a non-administrative user."
+        },
+        {
+          "text": "Desktop Virtualization Host Pool Contributor",
+          "correct": true,
+          "explanation": "Correct. The Desktop Virtualization Host Pool Contributor role allows managing all aspects of a host pool."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-access#4",
+      "module": "learn.wwl.manage-access",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "A system administrator is tasked with setting up authentication for Azure Virtual Desktop. They need to ensure that users can authenticate using a smart card. Which of the following steps should they take?",
+      "choices": [
+        {
+          "text": "Configure AD FS for user certificate authentication and enable single sign-on",
+          "correct": false,
+          "explanation": "Incorrect. While configuring AD FS for user certificate authentication is correct, enabling single sign-on is not necessary for smart card authentication."
+        },
+        {
+          "text": "Enable passwordless authentication and configure Microsoft Entra certificate based authentication",
+          "correct": false,
+          "explanation": "Incorrect. Passwordless authentication is not required for smart card authentication. The key step is to configure Microsoft Entra certificate based authentication."
+        },
+        {
+          "text": "Configure AD FS for user certificate authentication or configure Microsoft Entra certificate based authentication",
+          "correct": true,
+          "explanation": "Correct. To use a smart card to authenticate to Microsoft Entra ID, the system administrator must either configure AD FS for user certificate authentication or configure Microsoft Entra certificate based authentication."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-security#1",
+      "module": "learn.wwl.manage-security",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "A system administrator is setting up a multi-session environment for users from different organizations. What is the recommended solution to ensure security and prevent unauthorized data access?",
+      "choices": [
+        {
+          "text": "Use a Windows Enterprise multi-session operating system",
+          "correct": false,
+          "explanation": "Incorrect. This solution is recommended for users from one organization with standard privileges, not for users from different organizations."
+        },
+        {
+          "text": "Grant each user administrative privileges",
+          "correct": false,
+          "explanation": "Incorrect. Granting administrative privileges to each user can lead to security vulnerabilities."
+        },
+        {
+          "text": "Separate Azure tenant and Azure subscription",
+          "correct": true,
+          "explanation": "Correct. For users from different organizations, it's recommended to use separate Azure tenant and Azure subscription to ensure security."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-security#2",
+      "module": "learn.wwl.manage-security",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "A team is deploying Azure Virtual Desktop and wants to ensure the environment is secure. They're considering using Microsoft Defender for Endpoint for session hosts. What does Microsoft Defender for Endpoint provide?",
+      "choices": [
+        {
+          "text": "It provides a platform for managing group policies on Active Directory Domain Services (AD DS).",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Defender for Endpoint isn't a platform for managing group policies on AD DS."
+        },
+        {
+          "text": "It allows the creation of private endpoints through Azure Private Link.",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Defender for Endpoint doesn't provide the functionality to create private endpoints."
+        },
+        {
+          "text": "It's an enterprise endpoint security platform designed to help prevent, detect, investigate, and respond to advanced threats.",
+          "correct": true,
+          "explanation": "Correct. Microsoft Defender for Endpoint is designed to enhance security by helping to prevent, detect, investigate, and respond to advanced threats."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-security#3",
+      "module": "learn.wwl.manage-security",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "A system administrator is setting up a multi-session environment for users from different organizations. What is the recommended solution to ensure security and prevent unauthorized data access?",
+      "choices": [
+        {
+          "text": "Grant each user administrative privileges",
+          "correct": false,
+          "explanation": "Incorrect. Granting administrative privileges to each user can lead to security vulnerabilities."
+        },
+        {
+          "text": "Use a Windows Enterprise multi-session operating system",
+          "correct": false,
+          "explanation": "Incorrect. This solution is recommended for users from one organization with standard privileges, not for users from different organizations."
+        },
+        {
+          "text": "Separate Azure tenant and Azure subscription",
+          "correct": true,
+          "explanation": "Correct. For users from different organizations, it's recommended to use separate Azure tenant and Azure subscription to ensure security."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.manage-security#4",
+      "module": "learn.wwl.manage-security",
+      "learningPath": "learn.wwl.manage-access-security",
+      "text": "An administrator is tasked with setting up a secure multi-session environment for users from different organizations. What is the recommended solution to ensure security and prevent unauthorized data access?",
+      "choices": [
+        {
+          "text": "Grant each user administrative privileges",
+          "correct": false,
+          "explanation": "Incorrect. Granting administrative privileges to each user can lead to security vulnerabilities."
+        },
+        {
+          "text": "Use a Windows Enterprise multi-session operating system",
+          "correct": false,
+          "explanation": "Incorrect. This solution is recommended for users from one organization with standard privileges, not for users from different organizations."
+        },
+        {
+          "text": "Separate Azure tenant and Azure subscription",
+          "correct": true,
+          "explanation": "Correct. For users from different organizations, it's recommended to use separate Azure tenant and Azure subscription to ensure security."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-fslogix#1",
+      "module": "learn.wwl.implement-manage-fslogix",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A system administrator is tasked with optimizing file I/O between host client and remote profile store in a virtual desktop environment. Which solution would be most effective for this task?",
+      "choices": [
+        {
+          "text": "Using an alternate profile solution to enable Microsoft 365 applications",
+          "correct": false,
+          "explanation": "Incorrect. While this can enhance application performance, it doesn't directly optimize file I/O between host client and remote profile store."
+        },
+        {
+          "text": "Redirecting only the portion of the profile that contains Office data by using an ODFC container",
+          "correct": false,
+          "explanation": "Incorrect. This method is more about managing Office data, not optimizing file I/O between host client and remote profile store."
+        },
+        {
+          "text": "Implementing FSLogix to provide a local profile experience, eliminating the need for roaming profiles",
+          "correct": true,
+          "explanation": "Correct. FSLogix optimizes file I/O between host client and remote profile store by providing a local profile experience."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-fslogix#2",
+      "module": "learn.wwl.implement-manage-fslogix",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A team is planning to host a general purpose file share for less than 200 users. Which performance tier should they use?",
+      "choices": [
+        {
+          "text": "Standard with multiple file shares",
+          "correct": false,
+          "explanation": "Incorrect. Standard with multiple file shares is recommended for light workloads with more than 200 users."
+        },
+        {
+          "text": "Premium file shares",
+          "correct": false,
+          "explanation": "Incorrect. Premium file shares are recommended for workloads with more than 200 users or heavy workloads."
+        },
+        {
+          "text": "Standard file shares",
+          "correct": true,
+          "explanation": "Correct. For light workloads with fewer than 200 users, standard file shares are recommended."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-fslogix#3",
+      "module": "learn.wwl.implement-manage-fslogix",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "An IT administrator is managing the end user experience in a virtual desktop environment using FSLogix Apps RuleEditor. They need to set a registry value for a specific user group at sign in. Which type of rule should they create?",
+      "choices": [
+        {
+          "text": "Hiding rule",
+          "correct": false,
+          "explanation": "Incorrect. Hiding rules are used to hide specific items from a user or group of users."
+        },
+        {
+          "text": "Redirection rule",
+          "correct": false,
+          "explanation": "Incorrect. Redirection rules are used to redirect non-profile or other specific data into the user profile container."
+        },
+        {
+          "text": "Specify value rule",
+          "correct": true,
+          "explanation": "Correct. The specify value rule sets a registry value for a specific user or group of users at sign in."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.implement-manage-fslogix#4",
+      "module": "learn.wwl.implement-manage-fslogix",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A system administrator is configuring Cloud Cache for FSLogix profiles. They have followed the steps to configure the registry settings and now need to verify the configuration. What should they do to confirm that the Cloud Cache has been correctly set up?",
+      "choices": [
+        {
+          "text": "Reboot the system and check for any error messages during startup",
+          "correct": false,
+          "explanation": "Incorrect. Rebooting the system and checking for errors isn't a reliable method to verify Cloud Cache configuration."
+        },
+        {
+          "text": "Check the system's task manager for any FSLogix related processes",
+          "correct": false,
+          "explanation": "Incorrect. Checking the task manager won't provide information about the Cloud Cache configuration."
+        },
+        {
+          "text": "Review the Windows Event Viewer, File Explorer, or the FSLogix profile logs",
+          "correct": true,
+          "explanation": "Correct. Verifying the Cloud Cache configuration requires reviewing the Windows Event Viewer, File Explorer, or the FSLogix profile logs."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-user-experience-settings#1",
+      "module": "learn.wwl.configure-user-experience-settings",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "An IT professional is tasked with managing the desktops and applications made available to them by their admin through Azure Virtual Desktop. They need to ensure that the workspace content updates automatically and regularly. What should they do to achieve this?",
+      "choices": [
+        {
+          "text": "Manually update the workspace content every time they start the client",
+          "correct": false,
+          "explanation": "Incorrect. Manually updating the workspace content isn't necessary as it updates automatically."
+        },
+        {
+          "text": "Unsubscribe and then resubscribe to the workspace",
+          "correct": false,
+          "explanation": "Incorrect. Unsubscribing and resubscribing aren't required for automatic updates."
+        },
+        {
+          "text": "Subscribe to a workspace",
+          "correct": true,
+          "explanation": "Correct. Once subscribed to a workspace, its content will update automatically regularly and each time the client is started."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-user-experience-settings#2",
+      "module": "learn.wwl.configure-user-experience-settings",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A system administrator needs to configure device redirection for an Azure Virtual Desktop environment. They need to enable USB device redirection for all supported devices on the client. Which RDP property should they set?",
+      "choices": [
+        {
+          "text": "audiocapturemode i 1",
+          "correct": false,
+          "explanation": "Incorrect. This RDP property enables audio input redirection, not USB device redirection."
+        },
+        {
+          "text": "redirectclipboard i 1",
+          "correct": false,
+          "explanation": "Incorrect. This RDP property enables clipboard redirection, not USB device redirection."
+        },
+        {
+          "text": "usbdevicestoredirect s",
+          "correct": true,
+          "explanation": "Correct. The 'usbdevicestoredirect s' RDP property enables USB device redirection for all supported devices on the client."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-user-experience-settings#3",
+      "module": "learn.wwl.configure-user-experience-settings",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A user is trying to connect to Azure Virtual Desktop but keeps receiving an error message that says the credentials are incorrect. What should the user check first?",
+      "choices": [
+        {
+          "text": "Check if the Remote Desktop client is updated to the latest version",
+          "correct": false,
+          "explanation": "Incorrect. While it's important to keep the Remote Desktop client updated, the error message indicates a problem with the user's credentials, not the client software."
+        },
+        {
+          "text": "Check if the user has assigned the Virtual Machine User Login role based access control (RBAC) permission to the virtual machine (VM) or resource group for each user",
+          "correct": false,
+          "explanation": "Incorrect. While this is a necessary step for accessing Azure Virtual Desktop, the error message specifically mentions incorrect credentials, so the user should first verify they're using the correct login information."
+        },
+        {
+          "text": "Ensure the right credentials are being used",
+          "correct": true,
+          "explanation": "Correct. The error message indicates that the user's credentials are incorrect, so the first step should be to verify that the correct username and password are being used."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-user-experience-settings#4",
+      "module": "learn.wwl.configure-user-experience-settings",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A system administrator is tasked with setting up a corporate Microsoft Virtual Desktop Infrastructure (VDI) environment. They have installed a reference image of Windows 10 1607 version 10.0.1393 on a virtual machine. What should be their next step?",
+      "choices": [
+        {
+          "text": "Install the base OS using Express Settings",
+          "correct": false,
+          "explanation": "Incorrect. The method of installing the base OS isn't that important as the settings offered during the Customize option are adjustable by using Group Policy."
+        },
+        {
+          "text": "Enable all background services and tasks",
+          "correct": false,
+          "explanation": "Incorrect. In the VDI environment, many background services and tasks are disabled from the beginning to optimize performance."
+        },
+        {
+          "text": "Adjust settings during installation in Customize settings",
+          "correct": true,
+          "explanation": "Correct. The system administrator can adjust these settings during installation in Customize settings or after installation with Group Policy Editor."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.install-configure-apps-session-host#1",
+      "module": "learn.wwl.install-configure-apps-session-host",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A system administrator needs to add an MSIX or Appx image as an app attach package using the Azure portal. What is the correct sequence of steps to accomplish this task?",
+      "choices": [
+        {
+          "text": "Sign in to the Azure portal, search for Azure Virtual Desktop, select App attach, complete the Basics tab, select Next, complete the Image path tab, and finally assign the app attach package to host pools, users and groups.",
+          "correct": false,
+          "explanation": "Incorrect. The sequence is almost correct, but it misses the step of selecting the matching service entry to go to the Azure Virtual Desktop overview after searching for Azure Virtual Desktop."
+        },
+        {
+          "text": "Sign in to the Azure portal, select App attach, complete the Basics tab, select Next, complete the Image path tab, and finally assign the app attach package to host pools, users and groups.",
+          "correct": false,
+          "explanation": "Incorrect. The sequence starts with signing in to the Azure portal and searching for Azure Virtual Desktop, not directly selecting Apps attach."
+        },
+        {
+          "text": "Sign in to the Azure portal, search for Azure Virtual Desktop, select the matching service entry, select App attach, complete the Basics tab, select Next, complete the Image path tab, and finally assign the app attach package to host pools, users and groups.",
+          "correct": true,
+          "explanation": "Correct. This sequence includes all necessary steps to add an MSIX or Appx image as an app attach package using the Azure portal."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.install-configure-apps-session-host#2",
+      "module": "learn.wwl.install-configure-apps-session-host",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A team member is tasked with sharing an application to a different user in the organization using Azure Virtual Desktop. They need to create a RemoteApp application group and assign it to the user. What should they do to verify that the application has been successfully shared?",
+      "choices": [
+        {
+          "text": "Check the Azure portal for a confirmation message",
+          "correct": false,
+          "explanation": "Incorrect. The Azure portal doesn't provide a confirmation message for successful application sharing."
+        },
+        {
+          "text": "Ask the user to check their email for a confirmation message",
+          "correct": false,
+          "explanation": "Incorrect. Azure Virtual Desktop doesn't send a confirmation email when an application is shared."
+        },
+        {
+          "text": "Have the user sign in to the Azure Virtual Desktop web client and check if the application appears in their workspace",
+          "correct": true,
+          "explanation": "Correct. The user should see the shared application in their Azure Virtual Desktop workspace."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.install-configure-apps-session-host#3",
+      "module": "learn.wwl.install-configure-apps-session-host",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A system administrator is tasked with setting up the MSIX app attach file share. What permissions are required for session host VMs to access the file share?",
+      "choices": [
+        {
+          "text": "Full control permissions",
+          "correct": false,
+          "explanation": "Incorrect. Full control permissions aren't required for session host VMs, only read and execute, read, and list folder contents permissions are needed."
+        },
+        {
+          "text": "Write permissions",
+          "correct": false,
+          "explanation": "Incorrect. Write permissions aren't necessary for session host VMs to access the file share."
+        },
+        {
+          "text": "Read and Execute, Read, List folder contents permissions",
+          "correct": true,
+          "explanation": "Correct. Session host VMs require Read and Execute, Read, List folder contents permissions to access the MSIX app attach file share."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.install-configure-apps-session-host#4",
+      "module": "learn.wwl.install-configure-apps-session-host",
+      "learningPath": "learn.wwl.manage-user-environments-apps",
+      "text": "A team is assigned to manage an application group in the Azure Virtual Desktop. What is the correct procedure to assign users or user groups to this application group using the Azure portal?",
+      "choices": [
+        {
+          "text": "From the Azure Virtual Desktop overview, select Application groups. Select the user account or user group from the list, then assign them to the application group.",
+          "correct": false,
+          "explanation": "Incorrect. The user account or user group isn't selected directly from the 'Application groups' list."
+        },
+        {
+          "text": "From the Azure Virtual Desktop overview, select Users. Search for and select the user account or user group, then assign them to the application group.",
+          "correct": false,
+          "explanation": "Incorrect. The process doesn't start from the 'Users' section in the Azure Virtual Desktop overview."
+        },
+        {
+          "text": "From the Azure Virtual Desktop overview, select Application groups. Select the application group from the list. From the application group overview, select Assignments. Select Add, then search for and select the user account or user group to assign to this application group. Finish by selecting Select.",
+          "correct": true,
+          "explanation": "Correct. This is the proper sequence to assign users or user groups to an application group in the Azure Virtual Desktop."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-manage-performance-health#1",
+      "module": "learn.wwl.monitor-manage-performance-health",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "A system administrator is tasked with diagnosing experience quality issues during Remote Desktop Protocol (RDP) sessions. They have identified the remote session name and are now looking to collect the RemoteFX Graphics performance counters. What should they do next?",
+      "choices": [
+        {
+          "text": "They should run the qwinsta command again.",
+          "correct": false,
+          "explanation": "Incorrect. Running the qwinsta command again won't help in collecting the RemoteFX Graphics performance counters."
+        },
+        {
+          "text": "They should restart the remote session.",
+          "correct": false,
+          "explanation": "Incorrect. Restarting the remote session isn't necessary for collecting the RemoteFX Graphics performance counters."
+        },
+        {
+          "text": "They should select Start &gt; Administrative Tools &gt; Performance Monitor, expand Monitoring Tools, select Performance Monitor, and then select Add.",
+          "correct": true,
+          "explanation": "Correct. This sequence of actions will lead them to the Add Counters dialog box where they can select and add the RemoteFX Graphics performance counters."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-manage-performance-health#2",
+      "module": "learn.wwl.monitor-manage-performance-health",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "A system administrator is tasked with setting up diagnostics for an Azure Virtual Desktop workspace. They notice that diagnostics aren't enabled and an error message appears. What should the administrator do to enable the supported diagnostics tables?",
+      "choices": [
+        {
+          "text": "They should disable the Azure Virtual Desktop workspace and re-enable it",
+          "correct": false,
+          "explanation": "Incorrect. Disabling and re-enabling the workspace won't enable the necessary diagnostics tables."
+        },
+        {
+          "text": "They should ignore the error message and proceed with the setup",
+          "correct": false,
+          "explanation": "Incorrect. Ignoring the error message won't enable the necessary diagnostics tables."
+        },
+        {
+          "text": "They should enable the following supported diagnostics tables: Management Activities Feed, Errors, Checkpoints",
+          "correct": true,
+          "explanation": "Correct. Enabling these specific diagnostics tables will allow the administrator to properly monitor the Azure Virtual Desktop workspace."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-manage-performance-health#3",
+      "module": "learn.wwl.monitor-manage-performance-health",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "A system administrator needs to monitor activities on Azure Virtual Desktop. They have set up diagnostics and named their settings configuration according to Azure naming conventions. What should they do next to access the Log Analytics workspace?",
+      "choices": [
+        {
+          "text": "They should search for 'Azure Monitor' in the Azure portal and select 'Logs' from the list.",
+          "correct": false,
+          "explanation": "Incorrect. While Azure Monitor can be used to access logs, the scenario specifically mentions accessing Log Analytics workspace."
+        },
+        {
+          "text": "They should wait for a few hours for the data to be available and then directly access the data from the diagnostics setup.",
+          "correct": false,
+          "explanation": "Incorrect. Although it might take a few hours for the data to be available, they can't access the data directly from the diagnostics setup."
+        },
+        {
+          "text": "They should sign in to the Azure portal, search for 'Log Analytics workspace', select it under Services, and choose the workspace they configured for their Azure Virtual Desktop object.",
+          "correct": true,
+          "explanation": "Correct. This is the procedure to access the Log Analytics workspace on the Azure portal."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.monitor-manage-performance-health#4",
+      "module": "learn.wwl.monitor-manage-performance-health",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "An IT professional is tasked with setting up Azure Virtual Desktop Insights to monitor their Azure Virtual Desktop environments. What are the minimum Azure role based access control (RBAC) roles they need to have assigned?",
+      "choices": [
+        {
+          "text": "Desktop Virtualization Writer and Log Analytics Writer",
+          "correct": false,
+          "explanation": "Incorrect. While these roles exist, they aren't the minimum required for monitoring Azure Virtual Desktop Insights."
+        },
+        {
+          "text": "Desktop Virtualization Reader and Log Analytics Writer",
+          "correct": false,
+          "explanation": "Incorrect. The Log Analytics Writer role isn't necessary for monitoring Azure Virtual Desktop Insights."
+        },
+        {
+          "text": "Desktop Virtualization Reader and Log Analytics Reader",
+          "correct": true,
+          "explanation": "Correct. These are the minimum RBAC roles required for monitoring Azure Virtual Desktop Insights."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-implement-business-continuity-disaster-recovery#1",
+      "module": "learn.wwl.plan-implement-business-continuity-disaster-recovery",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "What should be used to replicate Azure Virtual Desktop virtual machines to the secondary location?",
+      "choices": [
+        {
+          "text": "Deploy Azure Site Recovery",
+          "correct": true,
+          "explanation": "That's correct. You can configure all your VMs for both pooled and personal host pools with Azure Site Recovery. With this method, you'll only need to set up one host pool and its related app groups and workspaces."
+        },
+        {
+          "text": "Deploy Azure Load Balancer",
+          "correct": false,
+          "explanation": "That's incorrect. Azure Load Balancer operates at layer 4 of the Open Systems Interconnection (OSI) model. It's the single point of contact for clients. Load balancer distributes inbound flows that arrive at the load balancer's front end to backend pool instances."
+        },
+        {
+          "text": "Azure Role-based access control (RBAC)",
+          "correct": false,
+          "explanation": "That's incorrect. Azure role-based access control (Azure RBAC) is the authorization system you use to manage access to Azure resources. To grant access, you assign roles to users, groups, service principals, or managed identities at a particular scope."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-implement-business-continuity-disaster-recovery#2",
+      "module": "learn.wwl.plan-implement-business-continuity-disaster-recovery",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "A developer is tasked with creating a system that can automatically manage and validate the creation and teardown of environments for application hosting. What technology enables this?",
+      "choices": [
+        {
+          "text": "Identity provider",
+          "correct": false,
+          "explanation": "Incorrect. An Identity provider manages user identities, not environments."
+        },
+        {
+          "text": "Storage",
+          "correct": false,
+          "explanation": "Incorrect. Storage refers to saving and organizing data, not managing environments."
+        },
+        {
+          "text": "Backup",
+          "correct": true,
+          "explanation": "Correct. Backup systems can automate and validate the creation and teardown of environments."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-implement-business-continuity-disaster-recovery#3",
+      "module": "learn.wwl.plan-implement-business-continuity-disaster-recovery",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "A team is planning for disaster recovery for Azure Virtual Desktop. They want to replicate their virtual machines to a secondary location. Which service should they use to manage this replication?",
+      "choices": [
+        {
+          "text": "Azure Cost Management",
+          "correct": false,
+          "explanation": "Incorrect. Azure Cost Management is used for monitoring costs, not for managing VM replication."
+        },
+        {
+          "text": "Azure Backup",
+          "correct": false,
+          "explanation": "Incorrect. Azure Backup is used for data backup and restore, not for managing VM replication."
+        },
+        {
+          "text": "Azure Site Recovery",
+          "correct": true,
+          "explanation": "Correct. Azure Site Recovery is used to manage the replication of virtual machines to other Azure locations."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.plan-implement-business-continuity-disaster-recovery#4",
+      "module": "learn.wwl.plan-implement-business-continuity-disaster-recovery",
+      "learningPath": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+      "text": "A developer is tasked with creating a system that can automatically manage and validate the creation and teardown of environments for application hosting. What technology enables this?",
+      "choices": [
+        {
+          "text": "Identity provider",
+          "correct": false,
+          "explanation": "Incorrect. An Identity provider manages user identities, not environments."
+        },
+        {
+          "text": "Storage",
+          "correct": false,
+          "explanation": "Incorrect. Storage refers to saving and organizing data, not managing environments."
+        },
+        {
+          "text": "Backup",
+          "correct": true,
+          "explanation": "Correct. Backup systems can automate and validate the creation and teardown of environments."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": []
+}

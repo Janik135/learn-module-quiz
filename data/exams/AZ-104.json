@@ -1,0 +1,1826 @@
+{
+  "exam": "AZ-104",
+  "course": "AZ-104T00",
+  "title": "Microsoft Azure Administrator",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.az104-admin-prerequisites",
+      "title": "AZ-104: Prerequisites for Azure administrators",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/"
+    },
+    {
+      "uid": "learn.az-104-manage-identities-governance",
+      "title": "AZ-104: Manage identities and governance in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/"
+    },
+    {
+      "uid": "learn.az-104-manage-virtual-networks",
+      "title": "AZ-104: Configure and manage virtual networks for Azure administrators",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/"
+    },
+    {
+      "uid": "learn.az-104-manage-storage",
+      "title": "AZ-104: Implement and manage storage in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-storage/"
+    },
+    {
+      "uid": "learn.az-104-manage-compute-resources",
+      "title": "AZ-104: Deploy and manage Azure compute resources",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/"
+    },
+    {
+      "uid": "learn.az-104-monitor-backup-resources",
+      "title": "AZ-104: Monitor and back up Azure resources",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.intro-to-azure-cloud-shell",
+      "title": "Introduction to Azure Cloud Shell",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-cloud-shell/",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-cloud-shell/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/intro-to-azure-cloud-shell/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.azure.create-resource-manager-template-vs-code",
+      "title": "Deploy Azure infrastructure by using JSON ARM templates",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-azure-resource-manager-template-vs-code/",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/create-azure-resource-manager-template-vs-code/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/create-azure-resource-manager-template-vs-code/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.understand-azure-active-directory",
+      "title": "Understand Microsoft Entra ID",
+      "url": "https://learn.microsoft.com/en-us/training/modules/understand-azure-active-directory/",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/understand-azure-active-directory/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/understand-azure-active-directory/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.create-configure-manage-identities",
+      "title": "Create, configure, and manage identities",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-configure-manage-identities/",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/create-configure-manage-identities/13-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-sci/create-configure-manage-identities/13-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.describe-core-architectural-components-of-azure",
+      "title": "Describe the core architectural components of Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/describe-core-architectural-components-of-azure/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.sovereignty-policy-initiatives",
+      "title": "Azure Policy initiatives",
+      "url": "https://learn.microsoft.com/en-us/training/modules/sovereignty-policy-initiatives/",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/sovereignty-policy-initiatives/07-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/sovereignty-policy-initiatives/07-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-virtual-networks",
+      "title": "Configure virtual networks",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-virtual-networks/",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-virtual-networks/10-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-virtual-networks/10-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-network-security-groups",
+      "title": "Configure network security groups",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-network-security-groups/",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-network-security-groups/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-network-security-groups/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-vnet-peering",
+      "title": "Configure Azure Virtual Network peering",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-vnet-peering/",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-vnet-peering/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-vnet-peering/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.azure.intro-to-azure-load-balancer",
+      "title": "Introduction to Azure Load Balancer",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-load-balancer/",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-load-balancer/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/intro-to-azure-load-balancer/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.azure.intro-to-azure-application-gateway",
+      "title": "Introduction to Azure Application Gateway",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-application-gateway/",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-application-gateway/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/intro-to-azure-application-gateway/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.azure.intro-to-azure-network-watcher",
+      "title": "Introduction to Azure Network Watcher",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-network-watcher/",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-network-watcher/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/intro-to-azure-network-watcher/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-storage-accounts",
+      "title": "Configure storage accounts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-storage-accounts/",
+      "learningPath": "learn.az-104-manage-storage",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-storage-accounts/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-storage-accounts/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-blob-storage",
+      "title": "Configure Azure Blob Storage",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-blob-storage/",
+      "learningPath": "learn.az-104-manage-storage",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-blob-storage/10-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-blob-storage/10-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-storage-security",
+      "title": "Configure Azure Storage security",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-storage-security/",
+      "learningPath": "learn.az-104-manage-storage",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-storage-security/9-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-storage-security/9-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-azure-files-file-sync",
+      "title": "Configure Azure Files",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-azure-files-file-sync/",
+      "learningPath": "learn.az-104-manage-storage",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-azure-files-file-sync/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-azure-files-file-sync/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.introduction-to-azure-virtual-machines",
+      "title": "Introduction to Azure virtual machines",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-virtual-machines/",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-virtual-machines/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/intro-to-azure-virtual-machines/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-virtual-machine-availability",
+      "title": "Configure virtual machine availability",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-virtual-machine-availability/",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-virtual-machine-availability/11-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-virtual-machine-availability/11-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-app-service-plans",
+      "title": "Configure Azure App Service plans",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-app-service-plans/",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-app-service-plans/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-app-service-plans/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-azure-app-services",
+      "title": "Configure Azure App Service",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-azure-app-services/",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-azure-app-services/12-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-azure-app-services/12-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.configure-azure-container-instances",
+      "title": "Configure Azure Container Instances",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-azure-container-instances/",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/configure-azure-container-instances/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-azure/configure-azure-container-instances/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.introduction-to-azure-backup",
+      "title": "Introduction to Azure Backup",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-backup/",
+      "learningPath": "learn.az-104-monitor-backup-resources",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-backup/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/azure/intro-to-azure-backup/5-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.intro-to-azure-cloud-shell#1",
+      "module": "learn.intro-to-azure-cloud-shell",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "text": "Which of these methods can you use to access Azure Cloud Shell from a computer running Windows 11?",
+      "choices": [
+        {
+          "text": "Install Windows Subsystem for Linux and make an SSH connection to Azure.",
+          "correct": false,
+          "explanation": "Incorrect. You can't make remote SSH connections to Azure Cloud Shell."
+        },
+        {
+          "text": "Make a Remote Desktop Protocol connection to Azure.",
+          "correct": false,
+          "explanation": "Incorrect. You can't establish a Remote Desktop Connection to Azure Cloud Shell."
+        },
+        {
+          "text": "Use the Microsoft Edge Browser to log into an Azure Subscription.",
+          "correct": true,
+          "explanation": "Correct. You open Azure Cloud Shell once logged into your Azure subscription with a web browser."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.intro-to-azure-cloud-shell#2",
+      "module": "learn.intro-to-azure-cloud-shell",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "text": "You want to store a script that you constantly use for operations on Azure resources. This script needs to be rapidly available when you open a new Azure Cloud Shell session. Which of these procedures should you use?",
+      "choices": [
+        {
+          "text": "Upload the script to your CloudDrive on an Azure Cloud Shell session.",
+          "correct": true,
+          "explanation": "Correct. Azure Cloud Shell provides access to CloudDrive natively from inside the Cloud Shell session."
+        },
+        {
+          "text": "Create a new script and store it on an Azure Storage Blob.",
+          "correct": false,
+          "explanation": "Incorrect. Newly created Azure Storage Blobs aren't automatically visible from the Cloud Shell session."
+        },
+        {
+          "text": "Use Cloud Shell editor to create and edit the script you want to use.",
+          "correct": false,
+          "explanation": "Incorrect. If you have an existing script, you can upload it to CloudDrive, there's no need to recreate it from the Editor."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.intro-to-azure-cloud-shell#3",
+      "module": "learn.intro-to-azure-cloud-shell",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "text": "You have a script stored on the Cloud Shell storage. You constantly use this script for resource management, but you need to perform small changes to it. Which of these solutions is the best way to handle the situation?",
+      "choices": [
+        {
+          "text": "Download the script from the Azure Cloud Shell session, edit the script, and upload it back before using it.",
+          "correct": false,
+          "explanation": "Incorrect. You can reduce the overhead of download and upload by using the native Editor from the Cloud Shell session."
+        },
+        {
+          "text": "Push the script to GitHub and run it from the Azure Cloud Shell session.",
+          "correct": false,
+          "explanation": "Incorrect. GitHub is a great source control for DevOps scenarios, but a simple script can be stored on the CloudDrive for administrative purposes."
+        },
+        {
+          "text": "Use the Cloud Shell editor to make the necessary changes and save it directly on the CloudDrive.",
+          "correct": true,
+          "explanation": "Correct. Saving your script directly on the CloudDrive is the most appropriate method."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.create-resource-manager-template-vs-code#1",
+      "module": "learn.azure.create-resource-manager-template-vs-code",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "text": "What is an Azure Resource Manager template?",
+      "choices": [
+        {
+          "text": "A series of Azure CLI commands to deploy infrastructure to Azure.",
+          "correct": false,
+          "explanation": "An Azure Resource Manager template is a JSON file that defines the infrastructure and configuration for your deployment. ARM templates allow you to declare what you intend to deploy without having to write the sequence of programming commands to create it."
+        },
+        {
+          "text": "A JavaScript Object Notation (JSON) file that defines the infrastructure and configuration for your deployment.",
+          "correct": true,
+          "explanation": "An Azure Resource Manager template is a JSON file that defines the infrastructure and configuration for your deployment. ARM templates allow you to declare what you intend to deploy without having to write the sequence of programming commands to create it."
+        },
+        {
+          "text": "A script held in Azure Resource Manager to manage your Azure storage account.",
+          "correct": false,
+          "explanation": "An Azure Resource Manager template is a JSON file that defines the infrastructure and configuration for your deployment. ARM templates allow you to declare what you intend to deploy without having to write the sequence of programming commands to create it."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.create-resource-manager-template-vs-code#2",
+      "module": "learn.azure.create-resource-manager-template-vs-code",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "text": "Which one of these choices is *not* an element of an Azure Resource Manager template?",
+      "choices": [
+        {
+          "text": "`idempotent`",
+          "correct": true,
+          "explanation": "The elements of an Azure Resource Manager template are: *schema*, *contentVersion*, *apiProfile*, *parameters*, *variables*, *functions*, *resources*, and *output*."
+        },
+        {
+          "text": "`schema`",
+          "correct": false,
+          "explanation": "The elements of an Azure Resource Manager template are: *schema*, *contentVersion*, *apiProfile*, *parameters*, *variables*, *functions*, *resources*, and *output*."
+        },
+        {
+          "text": "`parameters`",
+          "correct": false,
+          "explanation": "The elements of an Azure Resource Manager template are: *schema*, *contentVersion*, *apiProfile*, *parameters*, *variables*, *functions*, *resources*, and *output*."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.create-resource-manager-template-vs-code#3",
+      "module": "learn.azure.create-resource-manager-template-vs-code",
+      "learningPath": "learn.az104-admin-prerequisites",
+      "text": "Azure Resource Manager templates are idempotent. This means that if you run a template with no changes a second time:",
+      "choices": [
+        {
+          "text": "Azure Resource Manager deploys new resources as copies of the previously deployed resources.",
+          "correct": false,
+          "explanation": "If the resource already exists and no change is detected in the properties, no action is taken. If the resource already exists and a property changes, the resource is updated. If the resource doesn't exist, the resource is created."
+        },
+        {
+          "text": "Azure Resource Manager doesn't make any changes to the deployed resources.",
+          "correct": true,
+          "explanation": "If the resource already exists and no change is detected in the properties, no action is taken. If the resource already exists and a property changes, the resource is updated. If the resource doesn't exist, the resource is created."
+        },
+        {
+          "text": "Azure Resource Manager deletes the previously deployed resources and redeploys them.",
+          "correct": false,
+          "explanation": "If the resource already exists and no change is detected in the properties, no action is taken. If the resource already exists and a property changes, the resource is updated. If the resource doesn't exist, the resource is created."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.understand-azure-active-directory#1",
+      "module": "learn.wwl.understand-azure-active-directory",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What is a benefit of using Microsoft Entra ID versus Active Directory (AD)?",
+      "choices": [
+        {
+          "text": "Microsoft Entra ID uses Kerberos authentication for access across applications",
+          "correct": false,
+          "explanation": "Incorrect. AD DS uses Kerberos protocol for authentication. Try again."
+        },
+        {
+          "text": "Microsoft Entra ID is a cloud-based identity solution",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra authenticates using one identity across Microsoft services (such as Microsoft 365, Dynamics 365, and Azure). AD functions as a directory service. AD uses stored passwords, certificates, for authentication and access."
+        },
+        {
+          "text": "Microsoft Entra ID can query using Lightweight Directory Access Protocol (LDAP)",
+          "correct": false,
+          "explanation": "Incorrect. AD DS can query and manage AD DS by using LDAP calls. Try again."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.understand-azure-active-directory#2",
+      "module": "learn.wwl.understand-azure-active-directory",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "In addition to the free features of Microsoft Entra ID, what is the minimum Premium version licensing needed to implement risk-based sign-ins?",
+      "choices": [
+        {
+          "text": "Office 365",
+          "correct": false,
+          "explanation": "Incorrect. The Office 365 version isn't a premium version. Try again."
+        },
+        {
+          "text": "Microsoft Entra ID P2",
+          "correct": true,
+          "explanation": "Correct. Microsoft Entra ID P2 edition provides additional identity protection features, such as risk-based conditional access."
+        },
+        {
+          "text": "Microsoft Entra ID P1",
+          "correct": false,
+          "explanation": "Incorrect. Microsoft Entra ID P1 edition provides Conditional Access policies, but not based on risk assessments."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-manage-identities#1",
+      "module": "learn.wwl.create-configure-manage-identities",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "Typically, Microsoft Entra ID defines users in three ways. Cloud identities and guest users are two of the ways. What is the third way Microsoft Entra ID defines users?",
+      "choices": [
+        {
+          "text": "As non-connected users.",
+          "correct": false,
+          "explanation": "Sorry, that's incorrect. Microsoft Entra ID doesn't define users as non-connected users."
+        },
+        {
+          "text": "As transitional users.",
+          "correct": false,
+          "explanation": "Sorry, that's incorrect. Microsoft Entra ID doesn't define users as transitional users."
+        },
+        {
+          "text": "As directory-synchronized identities.",
+          "correct": true,
+          "explanation": "Correct - Microsoft Entra ID defines users as cloud identities, guest users, and as directory-synchronized identities."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-manage-identities#2",
+      "module": "learn.wwl.create-configure-manage-identities",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "Microsoft Entra group-based licensing makes large-scale management easier. Typically, how soon are license modifications effective after group membership changes are made?",
+      "choices": [
+        {
+          "text": "Within the timeframe of local domain controllers being refreshed.",
+          "correct": false,
+          "explanation": "Sorry, that's incorrect. License modifications that result from group membership changes are typically effective within minutes."
+        },
+        {
+          "text": "Within minutes of a membership change.",
+          "correct": true,
+          "explanation": "Correct - License modifications that result from group membership changes are typically effective within minutes of a membership change."
+        },
+        {
+          "text": "Within 24 hours of a membership change.",
+          "correct": false,
+          "explanation": "Sorry, that's incorrect. License modifications that result from group membership changes are typically effective within minutes."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.create-configure-manage-identities#3",
+      "module": "learn.wwl.create-configure-manage-identities",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "Microsoft Entra ID allows for the definition of two different types of groups; one type is Security groups, which are used to manage member and computer access to shared resources. What is the other type of group?",
+      "choices": [
+        {
+          "text": "Distribution groups, which are used for communications purposes via applications such as Teams and Exchange.",
+          "correct": false,
+          "explanation": "Sorry, that's incorrect. Distribution groups aren't a feature in Microsoft Entra ID."
+        },
+        {
+          "text": "Licensing groups, which are used to make it easier to administer software licenses.",
+          "correct": false,
+          "explanation": "Sorry, that's incorrect. Licensing groups aren't a feature in Microsoft Entra ID."
+        },
+        {
+          "text": "Microsoft 365 groups, which provide access to shared mailboxes, calendars, SharePoint sites, and so on.",
+          "correct": true,
+          "explanation": "Correct - Microsoft Entra ID allows for the definition of Security groups and Microsoft 365 groups."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-core-architectural-components-of-azure#1",
+      "module": "learn.wwl.describe-core-architectural-components-of-azure",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "How many resource groups can a resource be in at the same time?",
+      "choices": [
+        {
+          "text": "One",
+          "correct": true,
+          "explanation": "A resource can only be in one group at a time."
+        },
+        {
+          "text": "Two",
+          "correct": false,
+          "explanation": "While you can have multiple resources and resource groups, a resource can only be in a single group at a time."
+        },
+        {
+          "text": "Three",
+          "correct": false,
+          "explanation": "While you can have multiple resources and resource groups, a resource can only be in a single group at a time."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-core-architectural-components-of-azure#2",
+      "module": "learn.wwl.describe-core-architectural-components-of-azure",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What happens to the resources within a resource group when an action or setting at the Resource Group level is applied?",
+      "choices": [
+        {
+          "text": "Current resources inherit the setting, but future resources don't.",
+          "correct": false,
+          "explanation": "Resource group permissions are inherited by all resources in the resource group, current and future."
+        },
+        {
+          "text": "Future resources inherit the setting, but current ones don't.",
+          "correct": false,
+          "explanation": "Resource group permissions are inherited by all resources in the resource group, current and future."
+        },
+        {
+          "text": "The setting is applied to current and future resources.",
+          "correct": true,
+          "explanation": "Resources inherit permissions from their resource group."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.describe-core-architectural-components-of-azure#3",
+      "module": "learn.wwl.describe-core-architectural-components-of-azure",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What Azure feature replicates resources across regions that are at least 300 miles away from each other?",
+      "choices": [
+        {
+          "text": "Region pairs",
+          "correct": true,
+          "explanation": "Most Azure regions are paired with another region within the same geography (such as US, Europe, or Asia) at least 300 miles away."
+        },
+        {
+          "text": "Availability Zones",
+          "correct": false,
+          "explanation": "A region pair is when an Azure Region is paired with another region at least 300 miles away."
+        },
+        {
+          "text": "Sovereign regions",
+          "correct": false,
+          "explanation": "A region pair is when an Azure Region is paired with another region at least 300 miles away."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sovereignty-policy-initiatives#1",
+      "module": "learn.wwl.sovereignty-policy-initiatives",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What is the purpose of Azure Policy and how does it help in managing resources?",
+      "choices": [
+        {
+          "text": "Azure Policy is used to manually configure resources on a case-by-case basis.",
+          "correct": false,
+          "explanation": "Incorrect. Azure Policy isn't used for manual configuration."
+        },
+        {
+          "text": "Azure Policy assesses compliance at scale and enforces organizational and regulatory standards across Azure environments.",
+          "correct": true,
+          "explanation": "Correct. Azure Policy assesses compliance at scale and enforces organizational and regulatory standards across Azure environments. Many built-in policies are included, and you can create custom policies. Examples of what you can achieve with Azure Policy include allowing only certain virtual machine sizes for your project, recommending system updates on servers, and allowing multifactor authentication for subscription accounts."
+        },
+        {
+          "text": "Azure Policy is a networking tool that manages traffic between virtual networks.",
+          "correct": false,
+          "explanation": "Incorrect. Azure Policy isn't focused on networking tasks."
+        },
+        {
+          "text": "Azure Policy is solely for encrypting data at rest in Azure.",
+          "correct": false,
+          "explanation": "Incorrect. While Azure Policy can enforce encryption policies, its scope is broader."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sovereignty-policy-initiatives#2",
+      "module": "learn.wwl.sovereignty-policy-initiatives",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What are the two recommended steps to deploy policies safely in an existing environment?",
+      "choices": [
+        {
+          "text": "Start from assignments with Enforcement Mode Disabled and then deploy policies in deployment rings.",
+          "correct": true,
+          "explanation": "Correct. Starting with Enforcement Mode Disabled and deploying policies in deployment rings ensures a controlled and safe approach to managing policy resources in your existing environment."
+        },
+        {
+          "text": "Start from assignments with Enforcement Mode Enabled and then deploy policies in deployment rings.",
+          "correct": false,
+          "explanation": "Incorrect. This approach would be risky because activating Enforcement Mode would enforce policies across the entire environment at once. Starting with Enforcement Mode Enabled could lead to disruptions or compliance violations without a gradual validation process."
+        },
+        {
+          "text": "Start from assignments with Enforcement Mode Disabled and then deploy policies in parallel.",
+          "correct": false,
+          "explanation": "Incorrect. While starting with Enforcement Mode Disabled is a good practice, deploying policies in parallel without a controlled rollout strategy can be problematic. Deploying policies in parallel across all regions or environments simultaneously might lead to unforeseen issues and make it challenging to find the root cause."
+        },
+        {
+          "text": "Start from assignments with Enforcement Mode Enabled and then deploy policies in parallel.",
+          "correct": false,
+          "explanation": "Incorrect. This approach is risky because activating Enforcement Mode would enforce policies across the entire environment at once and could lead to disruptions or compliance violations without a gradual validation process. Deploying policies in parallel without a controlled rollout strategy could result in widespread disruptions or noncompliance."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sovereignty-policy-initiatives#3",
+      "module": "learn.wwl.sovereignty-policy-initiatives",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What is the purpose of the Enforcement Mode in Azure Policy?",
+      "choices": [
+        {
+          "text": "It prevents resource evaluation from happening at all.",
+          "correct": false,
+          "explanation": "Incorrect. The 'disabled' effect prevents resource evaluation, not the Enforcement Mode."
+        },
+        {
+          "text": "It triggers entries in the Azure Activity log.",
+          "correct": false,
+          "explanation": "Incorrect. When Enforcement Mode is set to 'DoNotEnforce', it doesn't trigger entries in the Azure Activity log."
+        },
+        {
+          "text": "It allows testing the policy's outcome on existing resources without initiating the policy effect.",
+          "correct": true,
+          "explanation": "Correct. Enforcement Mode lets you deactivate the enforcement of certain policy effects for testing purposes."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sovereignty-policy-initiatives#4",
+      "module": "learn.wwl.sovereignty-policy-initiatives",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "What is the role of Azure Resource Manager in the governance of Azure applications and resources?",
+      "choices": [
+        {
+          "text": "It's the deployment and management service for Azure, providing a management layer that allows creation, update, and deletion of resources.",
+          "correct": true,
+          "explanation": "Correct. Azure Resource Manager is the deployment and management service for Azure, allowing control over resources."
+        },
+        {
+          "text": "It's a unit of management, billing, and scale in Azure.",
+          "correct": false,
+          "explanation": "Incorrect. This describes Azure subscriptions, not Azure Resource Manager."
+        },
+        {
+          "text": "It provides a level of scope above subscriptions.",
+          "correct": false,
+          "explanation": "Incorrect. This is the role of Azure management groups, not Azure Resource Manager."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.sovereignty-policy-initiatives#5",
+      "module": "learn.wwl.sovereignty-policy-initiatives",
+      "learningPath": "learn.az-104-manage-identities-governance",
+      "text": "At what levels can Azure Policies be assigned?",
+      "choices": [
+        {
+          "text": "Management Group",
+          "correct": false,
+          "explanation": "Incorrect. Azure Policies can be assigned at more levels than just Management Group."
+        },
+        {
+          "text": "Management Group and Subscription",
+          "correct": false,
+          "explanation": "Incorrect. Azure Policies can be assigned at more levels than just Management Group and Subscription."
+        },
+        {
+          "text": "Management Group, Subscription, and Resource Group",
+          "correct": true,
+          "explanation": "Correct. Azure Policies can be assigned at the Management Group, Subscription, and Resource Group levels."
+        },
+        {
+          "text": "Subscription and Resource Group",
+          "correct": false,
+          "explanation": "Incorrect. Azure Policies can be assigned at more levels than just Subscription and Resource Group."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-virtual-networks#1",
+      "module": "learn.wwl.configure-virtual-networks",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which of these statements about Azure virtual networks is correct?",
+      "choices": [
+        {
+          "text": "Each virtual network has only one subnet.",
+          "correct": false,
+          "explanation": "Incorrect. Virtual networks can include multiple subnets provided the IP ranges are correct."
+        },
+        {
+          "text": "Azure virtual networks can't be configured to communicate with on-premises resources.",
+          "correct": false,
+          "explanation": "Incorrect. You can connect your on-premises computers and networks to a virtual network."
+        },
+        {
+          "text": "Azure virtual networks enable communication between Azure resources.",
+          "correct": true,
+          "explanation": "Correct. Virtual Networks can connect Azure resources including virtual machines."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-virtual-networks#2",
+      "module": "learn.wwl.configure-virtual-networks",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which situation is appropriate for a public IP address?",
+      "choices": [
+        {
+          "text": "Virtual machines accessed from the Internet.",
+          "correct": true,
+          "explanation": "Correct. Public IP addresses enable Azure resources to communicate to Internet and public-facing Azure services."
+        },
+        {
+          "text": "Virtual machines used as internal load balancers.",
+          "correct": false,
+          "explanation": "Incorrect. Public IP addresses shouldn't be assigned to internal virtual machines."
+        },
+        {
+          "text": "Virtual machines running production workloads.",
+          "correct": false,
+          "explanation": "Incorrect. Public IP addresses shouldn't be assigned to private virtual machines."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-network-security-groups#1",
+      "module": "learn.wwl.configure-network-security-groups",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which of the security rules defined by the infrastructure team takes precedence?",
+      "choices": [
+        {
+          "text": "The allowed rule takes precedence.",
+          "correct": false,
+          "explanation": "Incorrect. Rules are processed according to the specified priority."
+        },
+        {
+          "text": "The lowest priority rule takes precedence.",
+          "correct": true,
+          "explanation": "Correct. The lowest priority rule takes precedence. The rule with priority 150 is processed before the rule with priority 200."
+        },
+        {
+          "text": "The rule that was created first takes precedence.",
+          "correct": false,
+          "explanation": "Incorrect. Rules are processed according to the specified priority."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-network-security-groups#2",
+      "module": "learn.wwl.configure-network-security-groups",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "How do Application Security Groups (ASGs) enhance network security within Azure Virtual Networks?",
+      "choices": [
+        {
+          "text": "By encrypting virtual network traffic.",
+          "correct": false,
+          "explanation": "Incorrect. ASGs don't encrypt network traffic."
+        },
+        {
+          "text": "By applying anti-virus software.",
+          "correct": false,
+          "explanation": "Incorrect. ASGs don't install anti-virus software."
+        },
+        {
+          "text": "By grouping virtual machines according to their functions.",
+          "correct": true,
+          "explanation": "Correct. ASGs allow administrators to group VMs based on their roles or functions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-network-security-groups#3",
+      "module": "learn.wwl.configure-network-security-groups",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "What happens to network traffic that doesn't match any NSG rules?",
+      "choices": [
+        {
+          "text": "Network traffic is allowed.",
+          "correct": false,
+          "explanation": "Incorrect. Allowing traffic by default would pose a security risk."
+        },
+        {
+          "text": "Network traffic is denied.",
+          "correct": true,
+          "explanation": "Correct. By default, network traffic that doesn't match any Network Security Group (NSG) rules is denied."
+        },
+        {
+          "text": "Network traffic checks another server.",
+          "correct": false,
+          "explanation": "Incorrect. Network traffic is denied by default."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-vnet-peering#1",
+      "module": "learn.wwl.configure-vnet-peering",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "When virtual networks are successfully peered, what's the peering status for both virtual networks in the peering?",
+      "choices": [
+        {
+          "text": "**Initiated**",
+          "correct": false,
+          "explanation": "Incorrect. The **Initiated** status is shown when the peering is first created."
+        },
+        {
+          "text": "**Connected**",
+          "correct": true,
+          "explanation": "Correct. The peering isn't successfully established until the peering status for both virtual networks is **Connected**."
+        },
+        {
+          "text": "**Peered**",
+          "correct": false,
+          "explanation": "Incorrect. **Peered** isn't a valid virtual network peering status."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-vnet-peering#2",
+      "module": "learn.wwl.configure-vnet-peering",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "What approach enables peered virtual networks to share the gateway and get access to resources?",
+      "choices": [
+        {
+          "text": "Point-to-site connectivity",
+          "correct": false,
+          "explanation": "Incorrect. Point-to-site connectivity creates a secure connection to a virtual network from an individual client computer."
+        },
+        {
+          "text": "Transitivity",
+          "correct": false,
+          "explanation": "Incorrect. Transitivity refers to virtual networks communicating with the peers of their peers."
+        },
+        {
+          "text": "Gateway transit",
+          "correct": true,
+          "explanation": "Correct. Gateway transit allows peered virtual networks to share the gateway and get access to resources."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-vnet-peering#3",
+      "module": "learn.wwl.configure-vnet-peering",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "How is Azure Virtual Network peering best described?",
+      "choices": [
+        {
+          "text": "Traffic between virtual networks is kept on the Microsoft backbone network.",
+          "correct": true,
+          "explanation": "Correct. The Azure backbone handles traffic between virtual networks in a virtual network peering."
+        },
+        {
+          "text": "Virtual network peering disrupts other resources.",
+          "correct": false,
+          "explanation": "Incorrect. When peering is implemented, there's no downtime to resources in either virtual network."
+        },
+        {
+          "text": "Peered virtual networks must be in the same region.",
+          "correct": false,
+          "explanation": "Incorrect. Global virtual network peering connects virtual networks in different Azure regions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-load-balancer#1",
+      "module": "learn.azure.intro-to-azure-load-balancer",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which layer of the OSI model does Azure Load Balancer function at?",
+      "choices": [
+        {
+          "text": "Layer 4",
+          "correct": true,
+          "explanation": "Correct. Load Balancer functions at Layer 4 (transport layer) of the Open Systems Interconnection (OSI) model."
+        },
+        {
+          "text": "Layer 7",
+          "correct": false,
+          "explanation": "Incorrect. Load Balancer functions at Layer 4 of the OSI model. Other Azure services, such as Azure Application Gateway, can load balance traffic at Layer 7."
+        },
+        {
+          "text": "Layer 5",
+          "correct": false,
+          "explanation": "Incorrect. Azure Load Balancer functions at Layer 4 of the OSI model. Layer 5 of the OSI model is the session layer that addresses opening, closing, and managing application sessions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-load-balancer#2",
+      "module": "learn.azure.intro-to-azure-load-balancer",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "When back-end membership and health remain unchanged, which setting can direct new connections from the same client IP to the same back-end instance for a given destination IP?",
+      "choices": [
+        {
+          "text": "Health probe",
+          "correct": false,
+          "explanation": "Incorrect. Health probes allow you to determine whether a back-end pool instance is responding to traffic."
+        },
+        {
+          "text": "High availability port",
+          "correct": false,
+          "explanation": "Incorrect. High availability ports are a type of rule in which all Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) traffic that arrives on all ports is load balanced."
+        },
+        {
+          "text": "Session persistence",
+          "correct": true,
+          "explanation": "Correct. Session persistence with Client IP affinity uses the source and destination IP addresses to select a back-end instance. It doesn't guarantee the same instance after back-end membership or health changes."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-load-balancer#3",
+      "module": "learn.azure.intro-to-azure-load-balancer",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which component determines whether a back-end instance listening on TCP port 443 should receive new TCP connections through a load-balancing rule?",
+      "choices": [
+        {
+          "text": "High availability port",
+          "correct": false,
+          "explanation": "Incorrect. High availability ports are a type of rule in which all TCP and UDP traffic that arrives on all ports is load balanced."
+        },
+        {
+          "text": "Outbound rule",
+          "correct": false,
+          "explanation": "Incorrect. Outbound rules are used to configure traffic flow from back-end pool instances to the internet."
+        },
+        {
+          "text": "Health probe",
+          "correct": true,
+          "explanation": "Correct. A health probe checks the configured endpoint and lets Load Balancer determine whether the instance should receive new TCP connections. This is different from guaranteeing the behavior of every existing connection."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-application-gateway#1",
+      "module": "learn.azure.intro-to-azure-application-gateway",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which of the following Azure Application Gateway features can protect web applications against SQL injection attacks?",
+      "choices": [
+        {
+          "text": "Health probes",
+          "correct": false,
+          "explanation": "Incorrect. Health probes allow the application gateway to determine which hosts in the back-end pool are no longer responding."
+        },
+        {
+          "text": "Web application firewall",
+          "correct": true,
+          "explanation": "Correct. A web application firewall allows you to protect against SQL injection and other attacks."
+        },
+        {
+          "text": "TLS/SSL termination",
+          "correct": false,
+          "explanation": "Incorrect. TLS/SSL termination offloads the encryption and decryption operations of TLS/SSL onto the application gateway."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-application-gateway#2",
+      "module": "learn.azure.intro-to-azure-application-gateway",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "You have a back-end pool made up of four Azure infrastructure as a service (IaaS) virtual machines. Occasionally, one or more of these virtual machines might become temporarily unresponsive. You want to ensure that Application Gateway doesn't forward traffic to an unresponsive virtual machine, even if you're unaware that a problem exists. Which Application Gateway feature can prevent traffic from forwarding to an unresponsive virtual machine?",
+      "choices": [
+        {
+          "text": "Health probes",
+          "correct": true,
+          "explanation": "Correct. Health probes allow the application gateway to determine which hosts in the back-end pool are no longer responding."
+        },
+        {
+          "text": "Web application firewall",
+          "correct": false,
+          "explanation": "Incorrect. A web application firewall allows you to protect against SQL injection and other attacks."
+        },
+        {
+          "text": "Connection draining",
+          "correct": false,
+          "explanation": "Incorrect. Connection draining lets existing connections continue for a configured time when a backend instance is deregistered. It doesn't detect whether a backend instance is unresponsive. Health probes perform that check."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-application-gateway#3",
+      "module": "learn.azure.intro-to-azure-application-gateway",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "You have a back-end pool made up of eight Azure IaaS virtual machines. You need to install a new framework on each virtual machine. Cookie-based affinity is disabled. Before starting maintenance on a virtual machine, you plan to deregister it from the backend pool, stop new connections from being assigned to it, and give existing connections a configured period to finish. Which Azure Application Gateway feature should you enable?",
+      "choices": [
+        {
+          "text": "Session affinity",
+          "correct": false,
+          "explanation": "Incorrect. Cookie-based session affinity can direct subsequent requests to the same healthy backend server while the client returns the gateway's affinity cookie. It doesn't gracefully remove a server for maintenance or preserve local session state if the server becomes unavailable."
+        },
+        {
+          "text": "Health probes",
+          "correct": false,
+          "explanation": "Incorrect. Health probes allow the application gateway to determine which hosts in the back-end pool are no longer responding."
+        },
+        {
+          "text": "Connection draining",
+          "correct": true,
+          "explanation": "Correct. Enable connection draining in the associated backend HTTP settings before deregistering the virtual machine. With cookie-based affinity disabled as specified in this scenario, the gateway stops assigning new requests to that target and allows existing connections to continue until the configured draining timeout. Choose a timeout long enough for expected requests and wait for draining to complete before starting maintenance. Draining doesn't guarantee that connections lasting beyond the timeout will finish."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-network-watcher#1",
+      "module": "learn.azure.intro-to-azure-network-watcher",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "You're in the process of trying to ascertain which resources are connected to a specific virtual network that's being used as a Dev/Test environment for experimental Adatum workloads. Which of the following Network Watcher tools would you use to accomplish this goal?",
+      "choices": [
+        {
+          "text": "Topology",
+          "correct": true,
+          "explanation": "Correct. Topology allows you to view which resources are connected to a specific virtual network."
+        },
+        {
+          "text": "Connection monitor",
+          "correct": false,
+          "explanation": "Incorrect. Connection monitor can catch changes that affect connectivity, such as changes to the network configuration or changes to NSG rules."
+        },
+        {
+          "text": "VPN troubleshoot",
+          "correct": false,
+          "explanation": "Incorrect. VPN troubleshoot allows you to troubleshoot virtual network gateways and their connections."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-network-watcher#2",
+      "module": "learn.azure.intro-to-azure-network-watcher",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which of the following Network Watcher tools allows you to detect whether changes in NSG rules affect connectivity between IaaS VMs on a virtual network in Adatum's Azure subscription?",
+      "choices": [
+        {
+          "text": "Topology",
+          "correct": false,
+          "explanation": "Incorrect. Topology allows you to view which resources are connected to a specific virtual network."
+        },
+        {
+          "text": "Connection monitor",
+          "correct": true,
+          "explanation": "Correct. Connection monitor can catch changes that affect connectivity, such as changes to the network configuration or changes to NSG rules."
+        },
+        {
+          "text": "VPN troubleshoot",
+          "correct": false,
+          "explanation": "Incorrect. VPN troubleshoot allows you to troubleshoot virtual network gateways and their connections."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.azure.intro-to-azure-network-watcher#3",
+      "module": "learn.azure.intro-to-azure-network-watcher",
+      "learningPath": "learn.az-104-manage-virtual-networks",
+      "text": "Which of the following Network Watcher tools allows you to detect if your on-premises devices can't communicate with your Azure virtual machine over the new VPN connection that you created?",
+      "choices": [
+        {
+          "text": "Topology",
+          "correct": false,
+          "explanation": "Incorrect. Topology allows you to view which resources are connected to a specific virtual network."
+        },
+        {
+          "text": "Connection Monitor",
+          "correct": false,
+          "explanation": "Incorrect. Connection monitor shows you that there's no traffic between the on-premises devices and the Azure VM, but it doesn't tell you why."
+        },
+        {
+          "text": "VPN troubleshoot",
+          "correct": true,
+          "explanation": "Correct. VPN troubleshoot allows you to troubleshoot virtual network gateways and their connections."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-storage-accounts#1",
+      "module": "learn.wwl.configure-storage-accounts",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "Which storage solution replicates data to a secondary region, and maintains six copies of the data?",
+      "choices": [
+        {
+          "text": "Locally redundant storage",
+          "correct": false,
+          "explanation": "Incorrect. Locally redundant storage replicates data three times within a single data center in the primary region."
+        },
+        {
+          "text": "Read-access geo-redundant storage",
+          "correct": true,
+          "explanation": "Correct. Read-access geo-redundant storage is the default replication option. Geo-redundant storage (GRS) copies the data synchronously three times within a single physical location in the primary region by using LRS. The data is then copied asynchronously to a single physical location in the secondary region."
+        },
+        {
+          "text": "Zone-redundant storage",
+          "correct": false,
+          "explanation": "Incorrect. Zone-redundant storage replicates Azure Storage data synchronously across three Azure availability zones in the primary region."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-storage-accounts#2",
+      "module": "learn.wwl.configure-storage-accounts",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "The admin team needs to know the requirements for storage account names. To what extent does a storage account name need to be unique?",
+      "choices": [
+        {
+          "text": "The name must be unique within the containing resource group.",
+          "correct": false,
+          "explanation": "Incorrect. A storage account name doesn't have to be unique in a resource group."
+        },
+        {
+          "text": "The name must be unique within the organization's subscription.",
+          "correct": false,
+          "explanation": "Incorrect. A storage account name doesn't have to be unique in an Azure subscription."
+        },
+        {
+          "text": "The name must be globally unique.",
+          "correct": true,
+          "explanation": "Correct. The storage account name is used as part of the URI for API access, so it must be globally unique."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-storage-accounts#3",
+      "module": "learn.wwl.configure-storage-accounts",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "What's the best storage account solution to support the requirements of the manufacturing division?",
+      "choices": [
+        {
+          "text": "Locally redundant storage",
+          "correct": true,
+          "explanation": "Correct. Locally redundant storage is the best choice. It's the lowest cost solution, the data is being continuously created, and data loss isn't an issue."
+        },
+        {
+          "text": "Geo-redundant storage",
+          "correct": false,
+          "explanation": "Incorrect. Is there a lower-cost solution for temporary data?"
+        },
+        {
+          "text": "Zone-redundant storage",
+          "correct": false,
+          "explanation": "Incorrect. Is there a lower-cost solution for temporary data?"
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-blob-storage#1",
+      "module": "learn.wwl.configure-blob-storage",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "What statement best describes Azure Blob Storage access tiers?",
+      "choices": [
+        {
+          "text": "The cool access tier is for frequent access of objects in the storage account.",
+          "correct": false,
+          "explanation": "Incorrect. The cool access tier is for infrequently used storage objects."
+        },
+        {
+          "text": "The hot access tier is for storing large amounts of infrequently accessed data.",
+          "correct": false,
+          "explanation": "Incorrect. The hot access tier is for frequently accessed storage objects."
+        },
+        {
+          "text": "The administrator can switch between hot and cool performance tiers at any time.",
+          "correct": true,
+          "explanation": "Correct. The administrator can switch between hot and cool performance tiers at any time."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-blob-storage#2",
+      "module": "learn.wwl.configure-blob-storage",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "Which of the following changes between access tiers happens immediately?",
+      "choices": [
+        {
+          "text": "Hot tier to cool tier",
+          "correct": true,
+          "explanation": "Correct. Changes between the hot and cool tiers happen immediately."
+        },
+        {
+          "text": "Archive tier to cool tier",
+          "correct": false,
+          "explanation": "Incorrect. Changes from the archive tier don't happen immediately."
+        },
+        {
+          "text": "Archive tier to hot tier",
+          "correct": false,
+          "explanation": "Incorrect. Changes from the archive tier don't happen immediately."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-blob-storage#3",
+      "module": "learn.wwl.configure-blob-storage",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "How would you describe blob object replication?",
+      "choices": [
+        {
+          "text": "Blob object replication doesn't require versioning to be enabled.",
+          "correct": false,
+          "explanation": "Incorrect. Blob object replication requires that blob versioning is enabled on both the source and destination accounts."
+        },
+        {
+          "text": "Blob object replication doesn't support blob snapshots.",
+          "correct": true,
+          "explanation": "Correct. Any snapshots on a blob in the source account aren't replicated to the destination account."
+        },
+        {
+          "text": "Blob object replication is supported in the archive tier.",
+          "correct": false,
+          "explanation": "Incorrect. Blob object replication is supported when the source and the destination accounts are in the hot or cool tier."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-storage-security#1",
+      "module": "learn.wwl.configure-storage-security",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "What is the recommended way to manage and rotate your Azure storage account access keys?",
+      "choices": [
+        {
+          "text": "Use Azure Key Vault to manage and rotate your keys.",
+          "correct": true,
+          "explanation": "Correct. The Key Vault is a great way to secure your storage access keys."
+        },
+        {
+          "text": "Save access keys in plain text accessible to others.",
+          "correct": false,
+          "explanation": "Incorrect. Storage access keys should be encrypted with limited access."
+        },
+        {
+          "text": "Hard code access keys in your application code.",
+          "correct": false,
+          "explanation": "Incorrect. Hard-coding access keys in an application isn't a best practice."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-storage-security#2",
+      "module": "learn.wwl.configure-storage-security",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "What is the recommended way to authorize access to data in Azure Storage?",
+      "choices": [
+        {
+          "text": "Using either Microsoft Entra ID or a shared access signature SAS.",
+          "correct": true,
+          "explanation": "Correct. Entra ID and SAS are great ways to access storage."
+        },
+        {
+          "text": "Using Shared Key authorization.",
+          "correct": false,
+          "explanation": "Incorrect. Shared key authorization isn't a best practice."
+        },
+        {
+          "text": "Using access keys and connection strings for all apps accessing production or sensitive data.",
+          "correct": false,
+          "explanation": "Incorrect. Entra ID and SAS are better ways to authorize access."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-storage-security#3",
+      "module": "learn.wwl.configure-storage-security",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "You want to give read access to image assets for a limited period of time. What security option would be the best option to use?",
+      "choices": [
+        {
+          "text": "Storage account keys",
+          "correct": false,
+          "explanation": "Incorrect. Azure Storage accounts keys give access to everything in the account."
+        },
+        {
+          "text": "Encryption in transit",
+          "correct": false,
+          "explanation": "Incorrect. Encryption in transit uses security algorithms to protect data on the network."
+        },
+        {
+          "text": "Shared Access Signature",
+          "correct": true,
+          "explanation": "Correct. Use a shared access signature to delegate access to storage objects and specify constraints."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-files-file-sync#1",
+      "module": "learn.wwl.configure-azure-files-file-sync",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "Which statement correctly describes cloud tiering?",
+      "choices": [
+        {
+          "text": "Cloud tiering prioritizes the sync order of file shares.",
+          "correct": false,
+          "explanation": "Incorrect. Cloud tiering doesn't prioritize the sync order of file shares."
+        },
+        {
+          "text": "Cloud tiering sets the frequency at which the sync job runs.",
+          "correct": false,
+          "explanation": "Incorrect. Cloud tiering doesn't set the job frequency."
+        },
+        {
+          "text": "Cloud tiering archives infrequently accessed files to free up space on the local file share.",
+          "correct": true,
+          "explanation": "Correct. Cloud tiering allows frequently accessed files to be cached on the local server. Infrequently accessed files are tiered or archived to the Azure file share according to the policy created."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-files-file-sync#2",
+      "module": "learn.wwl.configure-azure-files-file-sync",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "Which statement correctly describes soft delete?",
+      "choices": [
+        {
+          "text": "Soft delete only retains deleted files for 14 days.",
+          "correct": false,
+          "explanation": "Incorrect. Soft delete can retain deleted files from 1 to 365 days."
+        },
+        {
+          "text": "Soft delete can be enabled on either new or existing file shares.",
+          "correct": true,
+          "explanation": "Correct. Soft delete can be enabled on either new or existing file shares."
+        },
+        {
+          "text": "Soft delete provides protection only for NFS file shares.",
+          "correct": false,
+          "explanation": "Incorrect. Soft delete can be used for SMB and NFS file shares."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-files-file-sync#3",
+      "module": "learn.wwl.configure-azure-files-file-sync",
+      "learningPath": "learn.az-104-manage-storage",
+      "text": "Which statement correctly describes file snapshots?",
+      "choices": [
+        {
+          "text": "A share snapshot is a point-in-time, read-only copy of your data.",
+          "correct": true,
+          "explanation": "Correct. A share snapshot is a point-in-time, read-only copy of your data."
+        },
+        {
+          "text": "You can't retrieve a share snapshot for an individual file.",
+          "correct": false,
+          "explanation": "Incorrect. You can retrieve a share snapshot for an individual file."
+        },
+        {
+          "text": "The snapshot capability is provided at the storage account level.",
+          "correct": false,
+          "explanation": "Incorrect. The Azure Files share snapshot capability is provided at the **file share** level."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-to-azure-virtual-machines#1",
+      "module": "learn.introduction-to-azure-virtual-machines",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Suppose you want to run a network appliance on a virtual machine. Which workload option should you choose?",
+      "choices": [
+        {
+          "text": "General purpose",
+          "correct": false,
+          "explanation": "General-purpose VMs are designed to have a balanced CPU-to-memory ratio that is not as suitable for network appliances as Compute optimized virtual machines, which are designed to have a high CPU-to-memory ratio."
+        },
+        {
+          "text": "Compute optimized",
+          "correct": true,
+          "explanation": "Compute optimized virtual machines are designed to have a high CPU-to-memory ratio. Suitable for medium traffic web servers, network appliances, batch processes, and application servers."
+        },
+        {
+          "text": "Memory optimized",
+          "correct": false,
+          "explanation": "Memory optimized VMs are designed to have a high memory-to-CPU ratio, which is great for relational database servers, but not as suitable for network appliances as Compute optimized virtual machines, which are designed to have a high CPU-to-memory ratio."
+        },
+        {
+          "text": "Storage optimized",
+          "correct": false,
+          "explanation": "Storage optimized VMs are designed to have high disk throughput and IO, which is ideal for VMs running databases but not as suitable for network appliances as Compute optimized virtual machines, which are designed to have a high CPU-to-memory ratio."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-to-azure-virtual-machines#2",
+      "module": "learn.introduction-to-azure-virtual-machines",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "True or false: Resource Manager templates are JSON files?",
+      "choices": [
+        {
+          "text": "True",
+          "correct": true,
+          "explanation": "Resource Manager templates are JSON files that define the resources you need to deploy for your solution. The template can then be used to easily re-create multiple versions of your infrastructure, such as staging and production."
+        },
+        {
+          "text": "False",
+          "correct": false,
+          "explanation": "Resource Manager templates are JSON files that define the resources you need to deploy for your solution. The template can then be used to easily re-create multiple versions of your infrastructure, such as staging and production."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-virtual-machine-availability#1",
+      "module": "learn.wwl.configure-virtual-machine-availability",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "How can you ensure more virtual machines are deployed for the Admin team when the CPU is 75% consumed?",
+      "choices": [
+        {
+          "text": "Manually increase the instance count.",
+          "correct": false,
+          "explanation": "Incorrect. Manually increasing the instance count is time consuming and error prone."
+        },
+        {
+          "text": "Change the CPU percentage to 50%.",
+          "correct": false,
+          "explanation": "Incorrect. There's no need to change the CPU percentage requirement."
+        },
+        {
+          "text": "Enable the autoscale option.",
+          "correct": true,
+          "explanation": "Correct. To meet the Admin team scenario requirements, enable the autoscale option so more virtual machines are created when the CPU is 75% consumed."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-virtual-machine-availability#2",
+      "module": "learn.wwl.configure-virtual-machine-availability",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Which Virtual Machine Scale Sets feature adds more virtual machines and avoids the busy preparation times?",
+      "choices": [
+        {
+          "text": "Schedule-based rules",
+          "correct": true,
+          "explanation": "Correct. With schedule-based rules, administrators proactively schedule the scale set to deploy one or any number of instances."
+        },
+        {
+          "text": "Autoscale",
+          "correct": false,
+          "explanation": "Incorrect. Autoscale automatically increases or decreases the number of virtual machine instances that run the application. Is there a better solution based on demand?"
+        },
+        {
+          "text": "Metric-based rules",
+          "correct": false,
+          "explanation": "Incorrect. Metric-based rules are better for situations like CPU usage or storage disk capacity."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-virtual-machine-availability#3",
+      "module": "learn.wwl.configure-virtual-machine-availability",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "What types of scaling can you use to increase the CPU _capacity_ for your existing Virtual Machine Scale Sets instances?",
+      "choices": [
+        {
+          "text": "Horizontal scaling",
+          "correct": false,
+          "explanation": "Incorrect. Horizontal scaling increases the _number_ of instances within Azure Virtual Machine Scale Sets."
+        },
+        {
+          "text": "Vertical scaling",
+          "correct": true,
+          "explanation": "Correct. Vertical scaling increases the _capacity_ of existing instances within Azure Virtual Machine Scale Sets."
+        },
+        {
+          "text": "Load balancing",
+          "correct": false,
+          "explanation": "Incorrect. Load balancing distributes traffic across instances in Azure Virtual Machine Scale Sets. Load balancing doesn't alter the number or performance of instances within Azure Virtual Machine Scale Sets."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-app-service-plans#1",
+      "module": "learn.wwl.configure-app-service-plans",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "What scaling option provides more CPU, memory, or disk space without adding more virtual machines?",
+      "choices": [
+        {
+          "text": "Scale up",
+          "correct": true,
+          "explanation": "Correct. Scale up gives more CPU, memory, and disk space. You can scale up by changing the pricing tier of the App Service plan."
+        },
+        {
+          "text": "Scale out",
+          "correct": false,
+          "explanation": "Incorrect. Scale out increases the number of virtual machine instances that run an application."
+        },
+        {
+          "text": "Scale back",
+          "correct": false,
+          "explanation": "Incorrect. Scale back isn't a valid scaling option. The options are scale in and out, or scale up and down."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-app-service-plans#2",
+      "module": "learn.wwl.configure-app-service-plans",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Which App Service Plan supports the Production team's 10 staging slots requirement?",
+      "choices": [
+        {
+          "text": "Basic B1",
+          "correct": false,
+          "explanation": "Incorrect. The Basic App Service plan doesn't support staging slots."
+        },
+        {
+          "text": "Standard S1",
+          "correct": false,
+          "explanation": "Incorrect. The Standard App Service plan only supports up to five staging slots."
+        },
+        {
+          "text": "Premium V3 P1V3",
+          "correct": true,
+          "explanation": "Correct. The Premium App Service plan supports up to 20 staging slots."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-app-service-plans#3",
+      "module": "learn.wwl.configure-app-service-plans",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Triggering an event at 8:00 AM on Saturday is an example of what type of rule?",
+      "choices": [
+        {
+          "text": "A metric-based rule.",
+          "correct": false,
+          "explanation": "Incorrect. Metric-based rules measure application load and add or remove virtual machines based on that load."
+        },
+        {
+          "text": "A time-based rule.",
+          "correct": true,
+          "explanation": "Correct. Time-based rules allow scaling based on time patterns."
+        },
+        {
+          "text": "An app-insight rule.",
+          "correct": false,
+          "explanation": "Incorrect. An _app-insight_ rule isn't a valid rule option."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-app-services#1",
+      "module": "learn.wwl.configure-azure-app-services",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "When you clone a configuration from another deployment slot, which configuration setting follows the content across the swap?",
+      "choices": [
+        {
+          "text": "Custom domain names",
+          "correct": false,
+          "explanation": "Incorrect. Custom domain names don't follow the content across the swap."
+        },
+        {
+          "text": "Connection strings",
+          "correct": true,
+          "explanation": "Correct. Connections strings follow the content across the swap."
+        },
+        {
+          "text": "Scale settings",
+          "correct": false,
+          "explanation": "Incorrect. Scale settings don't follow the content across the swap."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-app-services#2",
+      "module": "learn.wwl.configure-azure-app-services",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "How can you support the Marketing team requests about research web page usage?",
+      "choices": [
+        {
+          "text": "Continuous deployment",
+          "correct": false,
+          "explanation": "Incorrect. Continuous deployment is the process of moving software from test into production."
+        },
+        {
+          "text": "Application logging",
+          "correct": false,
+          "explanation": "Incorrect. Enabling application logging provides authentication and authorization trace logs."
+        },
+        {
+          "text": "Azure Application Insights",
+          "correct": true,
+          "explanation": "Correct. Application Insights meets all the requirements. The product can also determine which web pages perform best."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-app-services#3",
+      "module": "learn.wwl.configure-azure-app-services",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Which option is a valid automated deployment source?",
+      "choices": [
+        {
+          "text": "GitHub",
+          "correct": true,
+          "explanation": "Correct. Azure currently supports GitHub."
+        },
+        {
+          "text": "JavaScript code",
+          "correct": false,
+          "explanation": "Incorrect. Azure doesn't directly support JavaScript code."
+        },
+        {
+          "text": "SharePoint",
+          "correct": false,
+          "explanation": "Incorrect. Azure doesn't directly support SharePoint."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-container-instances#1",
+      "module": "learn.wwl.configure-azure-container-instances",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Why should you select virtual machines over containers for your configuration?",
+      "choices": [
+        {
+          "text": "Virtual machines run the user mode portion of an operating system and can be tailored to contain just the needed services for your app.",
+          "correct": false,
+          "explanation": "Incorrect. Virtual machines run a complete operating system including the kernel."
+        },
+        {
+          "text": "Virtual machines provide complete isolation from the host operating system and other virtual machines.",
+          "correct": true,
+          "explanation": "Correct. Azure containers only provide lightweight isolation from the host."
+        },
+        {
+          "text": "Virtual machines use Azure Disks for local storage for a single node.",
+          "correct": false,
+          "explanation": "Incorrect. Virtual machines use a virtual hard disk (VHD) for local storage for a single virtual machine."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-container-instances#2",
+      "module": "learn.wwl.configure-azure-container-instances",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "Which of the following options is a feature of Azure Container Instances?",
+      "choices": [
+        {
+          "text": "Container Instances require several minutes to load.",
+          "correct": false,
+          "explanation": "Incorrect. Container Instances launch in seconds and that's an advantage over virtual machines."
+        },
+        {
+          "text": "Container Instances use Azure Blob Storage for retrieve and persist state.",
+          "correct": false,
+          "explanation": "Incorrect. Container Instances use Azure Files file shares to retrieve and persist state."
+        },
+        {
+          "text": "Billing for Container Instances occurs when containers are in use.",
+          "correct": true,
+          "explanation": "Correct. Organizations are only billed when their Container Instances are in use."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.configure-azure-container-instances#3",
+      "module": "learn.wwl.configure-azure-container-instances",
+      "learningPath": "learn.az-104-manage-compute-resources",
+      "text": "What container management solution simplifies deployment?",
+      "choices": [
+        {
+          "text": "Azure Container Apps",
+          "correct": true,
+          "explanation": "Correct. Azure Container Apps is a container management solution that simplifies deployment and provides orchestration."
+        },
+        {
+          "text": "Container groups",
+          "correct": false,
+          "explanation": "Incorrect. Container groups aren't a container management solution."
+        },
+        {
+          "text": "Container Instances",
+          "correct": false,
+          "explanation": "Incorrect. Azure Container Instances doesn't provide orchestration."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-to-azure-backup#1",
+      "module": "learn.introduction-to-azure-backup",
+      "learningPath": "learn.az-104-monitor-backup-resources",
+      "text": "Which tier allows for quick restore operations on a backup?",
+      "choices": [
+        {
+          "text": "Snapshot Tier",
+          "correct": true,
+          "explanation": "Correct. Azure VM backup retains snapshots in the customer's subscription for fast restores. Azure Files backup uses file-share snapshots. Azure Blob operational backup uses point-in-time restore and versioning rather than a snapshot tier."
+        },
+        {
+          "text": "Standard Tier",
+          "correct": false,
+          "explanation": "Incorrect. The Vault-Standard tier is an online storage tier that allows you to store an isolated copy of backup data in a Microsoft-managed tenant, thus creating an extra layer of protection."
+        },
+        {
+          "text": "Archive Tier",
+          "correct": false,
+          "explanation": "Incorrect. In most cases, the older backup data is rarely accessed and is only stored for compliance needs. This data is stored in the archive tier."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-to-azure-backup#2",
+      "module": "learn.introduction-to-azure-backup",
+      "learningPath": "learn.az-104-monitor-backup-resources",
+      "text": "What tool can you use to manage backups spanning multiple workload types, vaults, subscriptions, regions, and Azure Lighthouse tenants?",
+      "choices": [
+        {
+          "text": "Azure Monitor",
+          "correct": false,
+          "explanation": "Incorrect. Azure Monitor is a service for collecting, analyzing, and acting on telemetry from your cloud and on-premises environments."
+        },
+        {
+          "text": "System Center Data Protection Manager (DPM)",
+          "correct": false,
+          "explanation": "Incorrect: DPM is used on-premises for data backup. While you can back up data that is backed up by DPM; it doesn't support this scenario."
+        },
+        {
+          "text": "Backup center",
+          "correct": true,
+          "explanation": "Correct. You can use Backup center to efficiently manage backups spanning multiple workload types, vaults, subscriptions, regions, and Azure Lighthouse tenants."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.introduction-to-azure-backup#3",
+      "module": "learn.introduction-to-azure-backup",
+      "learningPath": "learn.az-104-monitor-backup-resources",
+      "text": "What must be present before you can back up an entire VM or content on an Azure VM?",
+      "choices": [
+        {
+          "text": "Backup extensions.",
+          "correct": true,
+          "explanation": "Correct. Azure Backup is able to back up entire Windows and Linux VMs, using backup extensions."
+        },
+        {
+          "text": "Microsoft Azure Backup Server (MABS)",
+          "correct": false,
+          "explanation": "Incorrect. MABS is used for backing up on-premises Windows machines."
+        },
+        {
+          "text": "Recovery point objective policies in an Azure vault.",
+          "correct": false,
+          "explanation": "Incorrect. Recovery point objective (RPO) is the maximum acceptable data loss, measured in time. Recovery time objective (RTO) is the target time for restoring a business process after a disruption. Neither objective is a component installed on a VM."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": [
+    {
+      "module": "learn.secure-azure-resources-with-rbac",
+      "title": "Secure your Azure resources with Azure role-based access control (Azure RBAC)",
+      "reason": "no module assessment unit"
+    },
+    {
+      "module": "learn.azure.allow-users-to-reset-their-password",
+      "title": "Allow users to reset their password with Microsoft Entra self-service password reset",
+      "reason": "no module assessment unit"
+    },
+    {
+      "module": "learn.azure.host-domain-azure-dns",
+      "title": "Host your domain on Azure DNS",
+      "reason": "no module assessment unit"
+    },
+    {
+      "module": "learn.control-network-traffic-flow-with-routes",
+      "title": "Manage and control traffic flow in your Azure deployment with routes",
+      "reason": "no module assessment unit"
+    },
+    {
+      "module": "learn.protect-virtual-machines-with-azure-backup",
+      "title": "Protect your virtual machines by using Azure Backup",
+      "reason": "no module assessment unit"
+    },
+    {
+      "module": "learn.azure.monitor-azure-vm-using-diagnostic-data",
+      "title": "Monitor your Azure virtual machines with Azure Monitor",
+      "reason": "no module assessment unit"
+    }
+  ]
+}

@@ -1,74 +1,176 @@
-// Imports all AI-200 module assessment questions. See docs/DATA.md.
-// Writes data/questions.json and app/questions.js only if every module succeeds.
-import { writeFileSync, mkdirSync } from 'node:fs';
+// Imports module assessment questions for every exam-prep course in the Learn catalog.
+//   npm run import                 all exams
+//   npm run import -- AZ-104 AI-200  only these exams (manifest still lists all on disk)
+// See docs/DATA.md for the pipeline and output layout.
+import { writeFileSync, mkdirSync, existsSync, readFileSync, readdirSync } from 'node:fs';
 import {
-  studyGuideLearningPathUids, parseLearningPath, parseModule, knowledgeCheckUnitIndex,
-  parseModuleMarkdown, knowledgeCheckYamlUrl, parseKnowledgeCheckYaml,
+  examCourses, selectExams, shouldReplace, parseLearningPath, parseModule,
+  parseModuleMarkdown, pickKnowledgeCheckSlug, knowledgeCheckYamlUrl, parseKnowledgeCheckYaml,
 } from '../src/learn.mjs';
 
-const COURSE_UID = 'course.ai-200t00';
 const CATALOG = 'https://learn.microsoft.com/api/catalog/?locale=en-us';
-const HEADERS = { 'User-Agent': 'ai200-quiz-importer' };
+const HEADERS = { 'User-Agent': 'learn-module-quiz-importer' };
+const CONCURRENCY = 3;
+const MAX_ATTEMPTS = 6;
+const JSON_DIR = 'data/exams';
+const JS_DIR = 'app/data';
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * GET with retries. 404 is permanent (content not public / gone). 429 and 5xx are
+ * transient: errors carry `transient: true` so callers never mistake them for "no data".
+ */
 async function get(url, kind = 'text') {
   for (let attempt = 1; ; attempt++) {
+    let res;
     try {
-      const res = await fetch(url, { headers: HEADERS });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return kind === 'json' ? res.json() : res.text();
+      res = await fetch(url, { headers: HEADERS });
     } catch (e) {
-      if (attempt >= 3) throw new Error(`GET ${url} failed: ${e.message}`);
-      await new Promise((r) => setTimeout(r, 1000 * attempt));
+      if (attempt >= MAX_ATTEMPTS) throw Object.assign(new Error(`GET ${url} failed: ${e.message}`), { transient: true });
+      await sleep(2000 * attempt);
+      continue;
     }
+    if (res.ok) return kind === 'json' ? res.json() : res.text();
+    if (res.status === 404) throw new Error(`GET ${url} failed: HTTP 404`);
+    if (attempt >= MAX_ATTEMPTS) {
+      throw Object.assign(new Error(`GET ${url} failed: HTTP ${res.status} after ${attempt} attempts`), { transient: true });
+    }
+    const retryAfter = Number(res.headers.get('retry-after'));
+    await sleep(res.status === 429 ? (retryAfter > 0 ? retryAfter * 1000 : 15000 * attempt) : 2000 * attempt);
   }
 }
 
-async function main() {
-  const course = await get(`${CATALOG}&type=courses&uid=${COURSE_UID}`, 'json');
-  const lpUids = studyGuideLearningPathUids(course, COURSE_UID);
-  const lpCatalog = await get(`${CATALOG}&type=learningPaths&uid=${lpUids.join(',')}`, 'json');
-  const learningPaths = lpUids.map((uid) => parseLearningPath(lpCatalog, uid));
+async function pool(items, worker) {
+  let next = 0;
+  await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
+    while (next < items.length) await worker(items[next++]);
+  }));
+}
 
-  const modules = [];
-  const questions = [];
-  for (const lp of learningPaths) {
-    // One catalog request per learning path: the API returns HTTP 400 for long uid lists.
-    const modCatalog = await get(`${CATALOG}&type=modules&uid=${lp.modules.join(',')}`, 'json');
-    for (const uid of lp.modules) {
-      const m = parseModule(modCatalog, uid);
-      const kcIndex = knowledgeCheckUnitIndex(m.units);
-      if (kcIndex < 0) throw new Error(`module ${uid} has no knowledge-check/module-assessment unit`);
-      const md = parseModuleMarkdown(await get(`${m.url}?accept=text/markdown`));
-      const slug = md.unitSlugs[kcIndex];
-      if (!slug || md.unitSlugs.length !== m.units.length) {
-        throw new Error(`module ${uid}: page lists ${md.unitSlugs.length} units, catalog lists ${m.units.length}; cannot map the assessment unit to a file`);
-      }
-      const yamlUrl = knowledgeCheckYamlUrl(md.sourceDir, slug);
-      const qs = parseKnowledgeCheckYaml(await get(yamlUrl), { module: uid, learningPath: lp.uid });
-      modules.push({ uid, title: m.title, url: m.url, learningPath: lp.uid, unitUrl: `${m.url}${slug}`, sourceUrl: yamlUrl });
-      questions.push(...qs);
-      console.log(`${String(qs.length).padStart(2)} questions  ${m.title}`);
+/** Fetches one module's assessment questions. Never throws: returns { questions } or { error }. */
+async function loadModule(m) {
+  try {
+    const md = parseModuleMarkdown(await get(`${m.url}?accept=text/markdown`));
+    const slug = pickKnowledgeCheckSlug(m.units, md.unitSlugs);
+    if (!slug) return { error: 'no module assessment unit' };
+    const yamlUrl = knowledgeCheckYamlUrl(md.sourceDir, slug);
+    const questions = parseKnowledgeCheckYaml(await get(yamlUrl), { module: m.uid, learningPath: '' });
+    return { questions, unitUrl: `${m.url}${slug}`, sourceUrl: yamlUrl };
+  } catch (e) {
+    return { error: e.message, transient: e.transient === true };
+  }
+}
+
+const jsWrapper = (exam, body) =>
+  `// Generated by \`npm run import\`. Do not edit.\n(window.LEARN_QUIZ_DATA = window.LEARN_QUIZ_DATA || {})[${JSON.stringify(exam)}] = ${body};\n`;
+
+function readExisting(exam) {
+  const file = `${JSON_DIR}/${exam}.json`;
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+}
+
+async function main() {
+  const codes = process.argv.slice(2);
+  console.log('Reading the Learn catalog ...');
+  const catalog = await get(`${CATALOG}&type=courses,learningPaths,modules`, 'json');
+  const exams = selectExams(examCourses(catalog), codes);
+
+  const moduleUids = [...new Set(exams.flatMap((e) => e.learningPaths.flatMap((lp) => parseLearningPath(catalog, lp).modules)))];
+  console.log(`${exams.length} exams, ${moduleUids.length} distinct modules. Fetching assessments ...`);
+
+  const results = new Map();
+  let done = 0;
+  await pool(moduleUids, async (uid) => {
+    let mod;
+    try { mod = parseModule(catalog, uid); } catch (e) { results.set(uid, { error: e.message }); return; }
+    results.set(uid, { mod, ...(await loadModule(mod)) });
+    if (++done % 50 === 0) console.log(`  ${done}/${moduleUids.length}`);
+  });
+
+  mkdirSync(JSON_DIR, { recursive: true });
+  mkdirSync(JS_DIR, { recursive: true });
+  const generatedAt = new Date().toISOString();
+  const kept = [];
+  const incomplete = [];
+
+  for (const e of exams) {
+    const transient = e.learningPaths.flatMap((lp) => parseLearningPath(catalog, lp).modules)
+      .map((uid) => results.get(uid)).filter((r) => r.transient);
+    if (transient.length) {
+      console.warn(`WARN ${e.exam}: ${transient.length} module(s) failed temporarily (${transient[0].error}); not written. Rerun later.`);
+      incomplete.push(e.exam);
+      continue;
     }
+    const learningPaths = e.learningPaths.map((uid) => parseLearningPath(catalog, uid));
+    const modules = [];
+    const questions = [];
+    const skipped = [];
+    const seen = new Set();
+    for (const lp of learningPaths) {
+      for (const uid of lp.modules) {
+        if (seen.has(uid)) continue;
+        seen.add(uid);
+        const r = results.get(uid);
+        if (r.error) { skipped.push({ module: uid, title: r.mod?.title ?? uid, reason: r.error }); continue; }
+        modules.push({ uid, title: r.mod.title, url: r.mod.url, learningPath: lp.uid, unitUrl: r.unitUrl, sourceUrl: r.sourceUrl });
+        questions.push(...r.questions.map((q) => ({ ...q, learningPath: lp.uid })));
+      }
+    }
+    const usedPaths = learningPaths.filter((lp) => modules.some((m) => m.learningPath === lp.uid));
+    const data = {
+      exam: e.exam, course: e.course, title: e.title, generatedAt,
+      source: 'https://github.com/MicrosoftDocs/learn (CC BY 4.0)',
+      learningPaths: usedPaths.map(({ uid, title, url }) => ({ uid, title, url })),
+      modules, questions, skipped,
+    };
+
+    const old = readExisting(e.exam);
+    const oldCount = old ? old.questions.length : 0;
+    if (!shouldReplace(oldCount, questions.length)) {
+      if (!old) {
+        console.log(`skip    ${e.exam}: no usable questions (modules without assessments, or sources outside the public repo)`);
+        continue;
+      }
+      console.warn(`WARN ${e.exam}: ${questions.length} questions (was ${oldCount}); keeping the previous data. ` +
+        `First skipped modules: ${skipped.slice(0, 3).map((s) => `${s.module} (${s.reason})`).join('; ')}`);
+      kept.push(e.exam);
+      continue;
+    }
+    const body = JSON.stringify(data, null, 2);
+    writeFileSync(`${JSON_DIR}/${e.exam}.json`, body + '\n');
+    writeFileSync(`${JS_DIR}/${e.exam}.js`, jsWrapper(e.exam, JSON.stringify(data)));
+    console.log(`${e.exam.padEnd(7)} ${String(questions.length).padStart(4)} questions, ${modules.length} modules` +
+      (skipped.length ? `, ${skipped.length} skipped` : ''));
   }
 
-  const data = {
-    exam: 'AI-200',
-    course: 'AI-200T00',
-    generatedAt: new Date().toISOString(),
-    source: 'https://github.com/MicrosoftDocs/learn (CC BY 4.0)',
-    learningPaths: learningPaths.map(({ uid, title, url }) => ({ uid, title, url })),
-    modules,
-    questions,
-  };
-  const body = JSON.stringify(data, null, 2);
-  mkdirSync('data', { recursive: true });
-  writeFileSync('data/questions.json', body + '\n');
-  writeFileSync('app/questions.js', `// Generated by \`npm run import\`. Do not edit.\nwindow.AI200_DATA = ${body};\n`);
-  console.log(`\n${questions.length} questions from ${modules.length} modules in ${learningPaths.length} learning paths.`);
+  writeManifest();
+  if (kept.length) console.warn(`\nKept previous data for: ${kept.join(', ')}`);
+  if (incomplete.length) {
+    console.error(`\nINCOMPLETE: ${incomplete.join(', ')} hit temporary errors (rate limiting?). Their previous data, if any, is unchanged. Rerun \`npm run import -- ${incomplete.join(' ')}\`.`);
+    process.exitCode = 2;
+  }
+}
+
+/** Manifest of every exam on disk, so partial imports keep the others listed. */
+function writeManifest() {
+  const exams = readdirSync(JSON_DIR).filter((f) => f.endsWith('.json') && f !== 'index.json').sort().map((f) => {
+    const d = JSON.parse(readFileSync(`${JSON_DIR}/${f}`, 'utf8'));
+    return {
+      exam: d.exam, course: d.course, title: d.title, generatedAt: d.generatedAt,
+      questions: d.questions.length, modules: d.modules.length, modulesTotal: d.modules.length + d.skipped.length,
+      learningPaths: d.learningPaths.length,
+    };
+  });
+  const body = JSON.stringify(exams, null, 2);
+  writeFileSync(`${JSON_DIR}/index.json`, body + '\n');
+  writeFileSync(`${JS_DIR}/index.js`, `// Generated by \`npm run import\`. Do not edit.\nwindow.LEARN_QUIZ_EXAMS = ${body};\n`);
+  const total = exams.reduce((n, e) => n + e.questions, 0);
+  console.log(`\nManifest: ${exams.length} exams, ${total} questions.`);
 }
 
 main().catch((e) => {
   console.error(`IMPORT FAILED: ${e.message}`);
-  console.error('Nothing was written. Fix the cause above (see docs/DATA.md for each pipeline step) and rerun `npm run import`.');
+  console.error('Exam files already written are valid; the manifest was not updated. See docs/DATA.md, fix the cause and rerun.');
   process.exit(1);
 });

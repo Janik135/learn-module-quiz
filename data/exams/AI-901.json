@@ -1,0 +1,1464 @@
+{
+  "exam": "AI-901",
+  "course": "AI-901T00",
+  "title": "Introduction to AI in Azure",
+  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
+  "learningPaths": [
+    {
+      "uid": "learn.ai-technical-concepts",
+      "title": "AI concepts for developers and technology professionals",
+      "url": "https://learn.microsoft.com/en-us/training/paths/ai-concepts/"
+    },
+    {
+      "uid": "learn.wwl.get-started-ai-apps-agents",
+      "title": "Get started with AI applications and agents on Azure",
+      "url": "https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/"
+    }
+  ],
+  "modules": [
+    {
+      "uid": "learn.wwl.get-started-ai-fundamentals",
+      "title": "Introduction to AI concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-ai-fundamentals/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.fundamentals-generative-ai",
+      "title": "Introduction to generative AI and agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/8-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/fundamentals-generative-ai/8-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.introduction-language",
+      "title": "Introduction to natural language processing concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-language/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-language/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/introduction-language/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.introduction-ai-speech",
+      "title": "Introduction to AI speech concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/introduction-ai-speech/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.introduction-computer-vision",
+      "title": "Introduction to computer vision concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/introduction-computer-vision/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.introduction-information-extraction",
+      "title": "Introduction to AI-powered information extraction concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-information-extraction/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-information-extraction/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/introduction-information-extraction/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.rag-fundamentals",
+      "title": "Introduction to retrieval-augmented generation concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/rag-fundamentals/",
+      "learningPath": "learn.ai-technical-concepts",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/rag-fundamentals/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/rag-fundamentals/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-with-ai-in-azure",
+      "title": "Get started with AI in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-with-ai-in-azure/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-with-generative-ai-and-agents",
+      "title": "Get started with generative AI and agents in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/7-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-with-generative-ai-and-agents/7-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-with-text-analysis-in-azure",
+      "title": "Get started with text analysis in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-text-analysis-azure/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-with-speech-in-azure",
+      "title": "Get started with speech in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-speech-azure/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-with-computer-vision-in-azure",
+      "title": "Get started with computer vision in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-vision-azure/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-information-extraction",
+      "title": "Get started with AI-powered information extraction in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/5-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-information-extraction/5-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-foundry-iq",
+      "title": "Get started with Microsoft Foundry IQ",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-foundry-iq/6-knowledge-check.yml"
+    },
+    {
+      "uid": "learn.wwl.get-started-foundry-voice-agents",
+      "title": "Get started with voice agents in Microsoft Foundry",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "unitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/6-knowledge-check",
+      "sourceUrl": "https://raw.githubusercontent.com/MicrosoftDocs/learn/main/learn-pr/wwl-data-ai/get-started-foundry-voice-agents/6-knowledge-check.yml"
+    }
+  ],
+  "questions": [
+    {
+      "id": "learn.wwl.get-started-ai-fundamentals#1",
+      "module": "learn.wwl.get-started-ai-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Which is the most accurate description of generative AI?",
+      "choices": [
+        {
+          "text": "Generative AI uses a language model to create original content in response to a prompt.",
+          "correct": true,
+          "explanation": "Correct. Generative AI uses language models to create new original content."
+        },
+        {
+          "text": "Generative AI is an older form of AI that's superseded by machine learning.",
+          "correct": false,
+          "explanation": "Incorrect. Generative AI isn't superseded by machine learning."
+        },
+        {
+          "text": "Generative AI is a complex form of AI that can only be used by specialists such as data scientists.",
+          "correct": false,
+          "explanation": "Incorrect. Generative AI is available in many user-friendly applications."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-ai-fundamentals#2",
+      "module": "learn.wwl.get-started-ai-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is an AI agent?",
+      "choices": [
+        {
+          "text": "A technology professional who builds AI applications.",
+          "correct": false,
+          "explanation": "Incorrect. An AI agent is not a technologist."
+        },
+        {
+          "text": "Anyone who uses AI applications.",
+          "correct": false,
+          "explanation": "Incorrect. An AI agent is not just any user of AI applications."
+        },
+        {
+          "text": "An AI application that can perform tasks on behalf of a user.",
+          "correct": true,
+          "explanation": "Correct. An AI agent is an AI application that can perform tasks on behalf of a user."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-ai-fundamentals#3",
+      "module": "learn.wwl.get-started-ai-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "An AI application reads email aloud to a user. Which AI speech capability is being used?",
+      "choices": [
+        {
+          "text": "Speech recognition",
+          "correct": false,
+          "explanation": "Incorrect. Speech recognition is used to convert spoken language into text."
+        },
+        {
+          "text": "Speech synthesis",
+          "correct": true,
+          "explanation": "Correct. Speech synthesis is used to convert text into spoken language."
+        },
+        {
+          "text": "Sentiment analysis",
+          "correct": false,
+          "explanation": "Incorrect. Sentiment analysis is used to determine the emotional tone of written or spoken language."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.fundamentals-generative-ai#1",
+      "module": "learn.wwl.fundamentals-generative-ai",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is a *large language model* (LLM)?",
+      "choices": [
+        {
+          "text": "A type of AI model designed to generate human-like text.",
+          "correct": true,
+          "explanation": "Correct! A large language model (LLM) is designed to generate human-like text based on the input it receives."
+        },
+        {
+          "text": "A model that only processes images, not text.",
+          "correct": false,
+          "explanation": "Incorrect. LLMs are designed for text processing."
+        },
+        {
+          "text": "A small, efficient model for mobile devices.",
+          "correct": false,
+          "explanation": "Incorrect. LLMs are typically large and require significant computational resources."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.fundamentals-generative-ai#2",
+      "module": "learn.wwl.fundamentals-generative-ai",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is the purpose of *tokenization*?",
+      "choices": [
+        {
+          "text": "To sort the words in a sentence alphabetically",
+          "correct": false,
+          "explanation": "Incorrect. Tokenization isn't about sorting words alphabetically."
+        },
+        {
+          "text": "To break down text into smaller units.",
+          "correct": true,
+          "explanation": "Correct! Tokenization is the process of converting text into individual tokens; which can be words, sub-words, or other meaningful elements."
+        },
+        {
+          "text": "To convert text into binary code for processing by computers.",
+          "correct": false,
+          "explanation": "Incorrect. Tokenization isn't about converting text into binary code."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.fundamentals-generative-ai#3",
+      "module": "learn.wwl.fundamentals-generative-ai",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What are *embeddings*?",
+      "choices": [
+        {
+          "text": "Extra words added by a transformer model to enhance text generation.",
+          "correct": false,
+          "explanation": "Incorrect. Embeddings aren't extra words added by the transformer model."
+        },
+        {
+          "text": "Small language models used for specific tasks.",
+          "correct": false,
+          "explanation": "Incorrect. Embeddings aren't small language models."
+        },
+        {
+          "text": "Vector-based representations of tokens that capture their semantic meaning.",
+          "correct": true,
+          "explanation": "Correct! Embeddings are vector-based representations of tokens that capture their semantic meaning."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.fundamentals-generative-ai#4",
+      "module": "learn.wwl.fundamentals-generative-ai",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What does an *attention* layer do in a transformer model?",
+      "choices": [
+        {
+          "text": "Removes irrelevant words from the input text.",
+          "correct": false,
+          "explanation": "Incorrect. Attention layers don't remove irrelevant words."
+        },
+        {
+          "text": "Examines the relationships between each token and the tokens around it.",
+          "correct": true,
+          "explanation": "Correct! Attention layers examine the relationships between each token and the tokens around it."
+        },
+        {
+          "text": "Flags inappropriate content in the generated text.",
+          "correct": false,
+          "explanation": "Incorrect. Attention layers don't flag inappropriate content."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.fundamentals-generative-ai#5",
+      "module": "learn.wwl.fundamentals-generative-ai",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is the purpose of a *system prompt*?",
+      "choices": [
+        {
+          "text": "To provide context and instructions to the AI model.",
+          "correct": true,
+          "explanation": "Correct! A system prompt is used to give context and instructions to the AI model, guiding its responses."
+        },
+        {
+          "text": "To configure a generative AI model to run on a particular operating system.",
+          "correct": false,
+          "explanation": "Incorrect. A system prompt isn't related to the operating system configuration."
+        },
+        {
+          "text": "To store user preferences for future interactions.",
+          "correct": false,
+          "explanation": "Incorrect. A system prompt doesn't store user preferences."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.fundamentals-generative-ai#6",
+      "module": "learn.wwl.fundamentals-generative-ai",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is an *agent* in the context of AI?",
+      "choices": [
+        {
+          "text": "An AI system that can perform tasks on behalf of a user.",
+          "correct": true,
+          "explanation": "Correct! An agent in AI is a system that can autonomously perform tasks or make decisions on behalf of a user."
+        },
+        {
+          "text": "A generative AI model that operates in secret.",
+          "correct": false,
+          "explanation": "Incorrect. An agent isn't defined by its operational transparency."
+        },
+        {
+          "text": "A human operator to whom generative AI models escalate requests they can't handle.",
+          "correct": false,
+          "explanation": "Incorrect. An agent isn't a human operator."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-language#1",
+      "module": "learn.wwl.introduction-language",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is the purpose of tokenization?",
+      "choices": [
+        {
+          "text": "To translate text into another language.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "To summarize large documents.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "To break down text into smaller units for analysis.",
+          "correct": true,
+          "explanation": "Correct."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-language#2",
+      "module": "learn.wwl.introduction-language",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Which of the following techniques is used to determine the importance of words in a specific document within the context of a larger collection of documents?",
+      "choices": [
+        {
+          "text": "Naïve Bayes",
+          "correct": false,
+          "explanation": "Incorrect. Naïve Bayes calculates the probability of a document belonging to a particular class based on the probabilities of individual words given that class."
+        },
+        {
+          "text": "TF-IDF (Term Frequency-Inverse Document Frequency)",
+          "correct": true,
+          "explanation": "Correct. TF-IDF is a technique used to determine the importance of words in a specific document within the context of a larger collection of documents."
+        },
+        {
+          "text": "Word2Vec",
+          "correct": false,
+          "explanation": "Incorrect. Word2Vec is a technique for generating word embeddings, which are dense vector representations of words that capture semantic relationships between words."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-language#3",
+      "module": "learn.wwl.introduction-language",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Which of the following best describes the role of embedding vectors in natural language processing (NLP)?",
+      "choices": [
+        {
+          "text": "They duplicate tokens in multiple languages.",
+          "correct": false,
+          "explanation": "Incorrect. Embedding vectors don't duplicate tokens."
+        },
+        {
+          "text": "They define stopwords that should be ignored.",
+          "correct": false,
+          "explanation": "Incorrect. Embedding vectors don't define stopwords."
+        },
+        {
+          "text": "They capture semantic token relationships in multiple dimensions.",
+          "correct": true,
+          "explanation": "Correct. Embedding vectors capture semantic relationships between tokens in multiple dimensions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-ai-speech#1",
+      "module": "learn.wwl.introduction-ai-speech",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What activity happens during the pre-processing stage of speech recognition?",
+      "choices": [
+        {
+          "text": "The audio is converted to .wmv format.",
+          "correct": false,
+          "explanation": "Incorrect. Conversion to .wmv format isn't required."
+        },
+        {
+          "text": "Background noise is added to the audio signal.",
+          "correct": false,
+          "explanation": "Incorrect. Background noise isn't added to the audio signal during pre-processing."
+        },
+        {
+          "text": "Feature vectors are extracted from the audio waveform for modeling.",
+          "correct": true,
+          "explanation": "Correct. Feature vectors, often MFCCs, are extracted from the audio waveform for modeling."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-ai-speech#2",
+      "module": "learn.wwl.introduction-ai-speech",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What are *phonemes*?",
+      "choices": [
+        {
+          "text": "Artifacts that are removed from the signal as part of the clean-up process.",
+          "correct": false,
+          "explanation": "Incorrect. Phonemes aren't artifacts in the audio signal."
+        },
+        {
+          "text": "The smallest unit of sound in speech.",
+          "correct": true,
+          "explanation": "Correct. Phonemes are the smallest unit of sound in speech."
+        },
+        {
+          "text": "AI models that generate audio.",
+          "correct": false,
+          "explanation": "Incorrect. Phonemes aren't AI models."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-ai-speech#3",
+      "module": "learn.wwl.introduction-ai-speech",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Why is it important to generate prosody in speech synthesis?",
+      "choices": [
+        {
+          "text": "Prosody maximizes the volume of the audio output.",
+          "correct": false,
+          "explanation": "Incorrect. Prosody doesn't maximize volume"
+        },
+        {
+          "text": "Prosody translates the speech to the language of the listener.",
+          "correct": false,
+          "explanation": "Incorrect. Prosody doesn't translate speech to another language."
+        },
+        {
+          "text": "Prosody ensures natural pronunciation and speech cadence.",
+          "correct": true,
+          "explanation": "Correct. Prosody ensures natural pronunciation and speech cadence."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-computer-vision#1",
+      "module": "learn.wwl.introduction-computer-vision",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Computer vision is based on the manipulation and analysis of what kinds of values in an image?",
+      "choices": [
+        {
+          "text": "Timestamps in photograph metadata",
+          "correct": false,
+          "explanation": "Incorrect. Timestamps in the image metadata do not enable computer vision."
+        },
+        {
+          "text": "Pixels",
+          "correct": true,
+          "explanation": "Correct. Pixels are numeric values that represent shade intensity for points in the image."
+        },
+        {
+          "text": "Image file names",
+          "correct": false,
+          "explanation": "Incorrect. While file names might offer some clues as the image subject, they do not inherently enable computer vision."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-computer-vision#2",
+      "module": "learn.wwl.introduction-computer-vision",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is the primary role of filters in a convolutional neural network (CNN) used for image classification?",
+      "choices": [
+        {
+          "text": "To apply visual effects to enhance image appearance.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "To extract numeric features from images for use in a neural network.",
+          "correct": true,
+          "explanation": "Correct."
+        },
+        {
+          "text": "To compress image size for faster processing.",
+          "correct": false,
+          "explanation": "Incorrect."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-computer-vision#3",
+      "module": "learn.wwl.introduction-computer-vision",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Which description best matches a Vision Transformer (ViT?",
+      "choices": [
+        {
+          "text": "A tool that applies filters to images, changing their visual appearance.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "An AI agent that converts a large language model to a vision model.",
+          "correct": false,
+          "explanation": "Incorrect."
+        },
+        {
+          "text": "A model that uses attention to process image patches and create contextual embeddings.",
+          "correct": true,
+          "explanation": "Correct."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-information-extraction#1",
+      "module": "learn.wwl.introduction-information-extraction",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Which of these statements accurately defines AI information extraction?",
+      "choices": [
+        {
+          "text": "Using SQL code to query a database.",
+          "correct": false,
+          "explanation": "Incorrect. SQL is used for querying databases, not for AI information extraction."
+        },
+        {
+          "text": "Copying files from cloud storage to local disks.",
+          "correct": false,
+          "explanation": "Incorrect. File transfer isn't AI information extraction."
+        },
+        {
+          "text": "Analyzing unstructured content to identify and extract relevant fields and values.",
+          "correct": true,
+          "explanation": "Correct. AI information extraction involves analyzing unstructured content to identify and extract relevant fields and values."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-information-extraction#2",
+      "module": "learn.wwl.introduction-information-extraction",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "How is OCR used in the information extraction process?",
+      "choices": [
+        {
+          "text": "Online Content Retrieval (OCR) is used to copy cloud data to a local device for processing.",
+          "correct": false,
+          "explanation": "Incorrect. OCR stands for Optical Character Recognition, not Online Content Retrieval."
+        },
+        {
+          "text": "Optical character recognition (OCR) is used to convert images of text into machine-readable text data.",
+          "correct": true,
+          "explanation": "Correct. OCR converts images of text into machine-readable text data, enabling further processing."
+        },
+        {
+          "text": "Open Conversion Routine (OCR) is a method for converting JSON data into images.",
+          "correct": false,
+          "explanation": "Incorrect. OCR stands for Optical Character Recognition, not Open Conversion Routine."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.introduction-information-extraction#3",
+      "module": "learn.wwl.introduction-information-extraction",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "How does generative AI enhance the data extraction process?",
+      "choices": [
+        {
+          "text": "By using semantic language models to accurately match extracted values to data fields.",
+          "correct": true,
+          "explanation": "Correct. Generative AI uses semantic language models to understand context and accurately match extracted values to data fields."
+        },
+        {
+          "text": "By manually coding extraction rules for each document type.",
+          "correct": false,
+          "explanation": "Incorrect. Generative AI reduces the need for manual coding by using semantic language models."
+        },
+        {
+          "text": "By generating new documents from scratch.",
+          "correct": false,
+          "explanation": "Incorrect. In the context of information extraction, generative AI is used to improve field matching, not new document creation."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.rag-fundamentals#1",
+      "module": "learn.wwl.rag-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What is the main purpose of retrieval-augmented generation (RAG)?",
+      "choices": [
+        {
+          "text": "To retrain a language model whenever source information changes.",
+          "correct": false,
+          "explanation": "Incorrect. RAG retrieves information at run time without retraining the language model."
+        },
+        {
+          "text": "To ground generated responses in relevant information retrieved from a data source.",
+          "correct": true,
+          "explanation": "Correct! RAG adds retrieved information to the prompt so the model can generate a grounded response."
+        },
+        {
+          "text": "To replace a language model with a search engine.",
+          "correct": false,
+          "explanation": "Incorrect. A RAG solution combines retrieval with a generative language model."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.rag-fundamentals#2",
+      "module": "learn.wwl.rag-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Why are large documents commonly divided into chunks before they're indexed?",
+      "choices": [
+        {
+          "text": "So the solution can retrieve focused passages that fit efficiently into a prompt.",
+          "correct": true,
+          "explanation": "Correct! Chunking enables retrieval of focused, relevant passages instead of entire documents."
+        },
+        {
+          "text": "So every chunk can be used to train a separate language model.",
+          "correct": false,
+          "explanation": "Incorrect. Chunking prepares content for retrieval, not for training separate models."
+        },
+        {
+          "text": "So the original documents no longer need to be stored.",
+          "correct": false,
+          "explanation": "Incorrect. Source documents still need to be managed and updated appropriately."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.rag-fundamentals#3",
+      "module": "learn.wwl.rag-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "What does an embedding represent in a RAG solution?",
+      "choices": [
+        {
+          "text": "A numerical vector that captures semantic characteristics of content.",
+          "correct": true,
+          "explanation": "Correct! Embeddings enable a solution to compare the semantic similarity of queries and content."
+        },
+        {
+          "text": "A set of instructions that defines the model's behavior.",
+          "correct": false,
+          "explanation": "Incorrect. Instructions that define model behavior are typically provided in a system prompt."
+        },
+        {
+          "text": "A final answer generated for a user.",
+          "correct": false,
+          "explanation": "Incorrect. An embedding is a numerical representation used during retrieval."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.rag-fundamentals#4",
+      "module": "learn.wwl.rag-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "Which search approach can find a passage about 'company travel costs' when the query asks about 'business trip expenses,' even if the words differ?",
+      "choices": [
+        {
+          "text": "Semantic vector search.",
+          "correct": true,
+          "explanation": "Correct! Vector search can match content based on semantic similarity rather than exact words alone."
+        },
+        {
+          "text": "An exact filename match.",
+          "correct": false,
+          "explanation": "Incorrect. An exact filename match doesn't account for similar meanings expressed with different words."
+        },
+        {
+          "text": "Random document selection.",
+          "correct": false,
+          "explanation": "Incorrect. Random selection doesn't identify information relevant to the query."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.rag-fundamentals#5",
+      "module": "learn.wwl.rag-fundamentals",
+      "learningPath": "learn.ai-technical-concepts",
+      "text": "A RAG response is fluent but contains an incorrect policy limit. What should be examined first?",
+      "choices": [
+        {
+          "text": "Whether the correct and current policy passage was retrieved and supplied as context.",
+          "correct": true,
+          "explanation": "Correct! RAG quality depends first on retrieving appropriate source content, and then on generating an answer that follows it."
+        },
+        {
+          "text": "Whether the language model can produce a longer response.",
+          "correct": false,
+          "explanation": "Incorrect. A longer response doesn't correct missing, irrelevant, or outdated grounding information."
+        },
+        {
+          "text": "Whether more unrelated documents can be added to the prompt.",
+          "correct": false,
+          "explanation": "Incorrect. Irrelevant context can reduce answer quality rather than improve it."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-ai-in-azure#1",
+      "module": "learn.wwl.get-started-with-ai-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Which statement best explains the relationship between AI and ML?",
+      "choices": [
+        {
+          "text": "AI and ML are interchangeable terms; both refer to systems that mimic human intelligence without distinction.",
+          "correct": false,
+          "explanation": "AI and ML aren't interchangeable. AI is the broader concept, while ML is one of the primary techniques used to achieve AI."
+        },
+        {
+          "text": "ML focuses exclusively on generative tasks like creating text and images, whereas AI is limited to decision-making and planning.",
+          "correct": false,
+          "explanation": "ML isn't limited to generative tasks. AI also encompasses more than decision-making—it includes perception, reasoning, and language understanding."
+        },
+        {
+          "text": "AI is the overarching goal of creating systems that exhibit human-like intelligence, while ML is a data-driven method used to achieve AI by learning patterns from data.",
+          "correct": true,
+          "explanation": "AI aims to mimic human intelligence, and ML enables AI by using algorithms that learn from data without explicit programming."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-ai-in-azure#2",
+      "module": "learn.wwl.get-started-with-ai-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "How does Microsoft Foundry relate to Azure?",
+      "choices": [
+        {
+          "text": "Foundry is built on top of Azure and uses Azure resources such as compute, networking, identity, and security to host and operate AI applications.",
+          "correct": true,
+          "explanation": "Foundry is an enterprise-grade platform built on Azure, using Azure’s compute, networking, identity (Entra ID), security, and resource management. You can't run Foundry without Azure."
+        },
+        {
+          "text": "Foundry runs independently from Azure and doesn't require Azure resources to deploy models or agents.",
+          "correct": false,
+          "explanation": "Foundry doesn't operate independently—its deployments, security, and hosting all rely on Azure resource infrastructure."
+        },
+        {
+          "text": "Foundry replaces Azure services entirely, serving as a standalone cloud platform for running AI workloads.",
+          "correct": false,
+          "explanation": "Foundry doesn't replace Azure; it extends Azure specifically for AI agents and applications."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-ai-in-azure#3",
+      "module": "learn.wwl.get-started-with-ai-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Which statement best describes how keys, secrets, and endpoints work together in an Azure‑based AI application?",
+      "choices": [
+        {
+          "text": "The key is the location where model responses are stored, and the endpoint retrieves those responses from Azure Key Vault.",
+          "correct": false,
+          "explanation": "Keys don't store model responses, and endpoints don't retrieve data from Key Vault. Key Vault stores secrets, not model outputs."
+        },
+        {
+          "text": "The endpoint stores sensitive values for an AI application, and the key determines how much data the endpoint can return.",
+          "correct": false,
+          "explanation": "Endpoints don't store secrets. They expose model deployments. Keys don't determine “how much data” is returned—they authenticate access."
+        },
+        {
+          "text": "The endpoint is a URL for calling a deployed model, and the key (stored as a secret in Azure Key Vault) authenticates the request made to that endpoint.",
+          "correct": true,
+          "explanation": "An endpoint is the URL used to call a deployed model. A key is a type of secret that authenticates the request. Keys and secrets should be stored in Azure Key Vault, not in code. The application retrieves the secret at runtime and uses it to securely call the endpoint."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-ai-in-azure#4",
+      "module": "learn.wwl.get-started-with-ai-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Which statement best describes a client application in the context of an AI solution built with Foundry?",
+      "choices": [
+        {
+          "text": "A client application is the environment that hosts the model, runs inference, and returns results.",
+          "correct": false,
+          "explanation": "This describes the server or model deployment, not the client."
+        },
+        {
+          "text": "A client application is a program the user interacts with—such as a web app or mobile app—that sends requests to a model endpoint and displays the response.",
+          "correct": true,
+          "explanation": "A client application is the user-facing program (web, mobile, desktop, CLI) that collects input, sends it to the model endpoint, and shows the result."
+        },
+        {
+          "text": "A client application is a standalone Azure service that automatically generates API keys for model deployments.",
+          "correct": false,
+          "explanation": "Client apps don't generate keys; keys come from Azure/Foundry resources."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-generative-ai-and-agents#1",
+      "module": "learn.wwl.get-started-with-generative-ai-and-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What best describes Foundry's model catalog?",
+      "choices": [
+        {
+          "text": "A catalog consisting of only Microsoft-exclusive foundation models",
+          "correct": false,
+          "explanation": "Foundry's model catalog includes models from many sources, not only Microsoft. It contains Microsoft‑hosted models as well as models from partners, open‑source communities, and third‑party providers."
+        },
+        {
+          "text": "A central hub to discover, filter, compare, and test many generative AI models from multiple providers",
+          "correct": true,
+          "explanation": "Foundry's model catalog is described as a central hub where you can browse, filter, compare, and evaluate a wide variety of generative AI models."
+        },
+        {
+          "text": "A tool that replaces the need for an Azure subscription",
+          "correct": false,
+          "explanation": "An Azure subscription is required to access and use Foundry. Foundry projects, deployments, model usage, and governance features are all tied to Azure resources and billing."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-generative-ai-and-agents#2",
+      "module": "learn.wwl.get-started-with-generative-ai-and-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "In the Foundry portal, what is the primary benefit of using the Model Playground before writing code?",
+      "choices": [
+        {
+          "text": "It lets you test prompts, compare models, and capture working settings that you can reuse in code.",
+          "correct": true,
+          "explanation": "The Playground is described as the easiest way to interact with a deployed model and a bridge to code: you can try prompts, compare models, tune key parameters (temperature, max output tokens, system instructions), and then reuse those same values in your client application."
+        },
+        {
+          "text": "It deploys the model for you and removes the need to use an API.",
+          "correct": false,
+          "explanation": "The Playground helps you interact with a deployed model and experiment with prompts and settings, but it doesn’t eliminate the need for an API in an application. When you move to a real app, you still call the deployed model through an endpoint (for example, via the OpenAI-compatible Responses API)."
+        },
+        {
+          "text": "It replaces system instructions by automatically generating the best system prompt for every scenario.",
+          "correct": false,
+          "explanation": "System instructions (system prompts) are something you define to set behavior, tone, and guardrails for the assistant. The Playground allows you to configure and test system instructions, but it doesn’t replace them or guarantee an optimal one for every use case."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-generative-ai-and-agents#3",
+      "module": "learn.wwl.get-started-with-generative-ai-and-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is the primary outcome of publishing an agent in Microsoft Foundry?",
+      "choices": [
+        {
+          "text": "It converts the agent into a managed Azure resource with a stable endpoint that you can share and integrate without exposing your Foundry project or source code.",
+          "correct": true,
+          "explanation": "Publishing promotes an agent from a saved development asset to a managed Azure resource with a stable endpoint."
+        },
+        {
+          "text": "It automatically reduces costs by making the agent free to run, regardless of model tokens, tools, or connected data services.",
+          "correct": false,
+          "explanation": "While the agent itself is described as “free,” real costs come from what it uses—model tokens, tools invoked, storage, connected data services, and deployment configuration. Publishing does not eliminate those costs."
+        },
+        {
+          "text": "It replaces the need for the Project API by allowing the agent to be called only through the Foundry portal UI.",
+          "correct": false,
+          "explanation": "After publishing, you can integrate the agent anywhere by calling it from a client application using the Foundry Projects SDK and the Project API. Publishing expands integration options rather than limiting them to the portal."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-generative-ai-and-agents#4",
+      "module": "learn.wwl.get-started-with-generative-ai-and-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "In the Python example, which line is responsible for calling the published agent (rather than calling a model deployment directly) when generating a response?",
+      "choices": [
+        {
+          "text": "`agent = project_client.agents.get(agent_name=myAgent)`",
+          "correct": false,
+          "explanation": "This line retrieves metadata for an existing agent (like its name). It does not execute the agent or generate a response."
+        },
+        {
+          "text": "`openai_client = project_client.get_openai_client()`",
+          "correct": false,
+          "explanation": "This line only creates the client that can send requests. It sets up the capability to call the Responses API, but does not invoke the agent by itself."
+        },
+        {
+          "text": "`response = openai_client.responses.create(input=[{'role': 'user', 'content': 'Tell me what you can help with.''}], extra_body={'agent': {'name': agent.name, 'type': 'agent_reference'}},)`",
+          "correct": true,
+          "explanation": "This is the actual request that produces output. The key detail is the extra_body field with 'type': 'agent_reference', which tells the API to route the request to the agent (by referencing it), rather than treating it as a normal model-only call."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-text-analysis-in-azure#1",
+      "module": "learn.wwl.get-started-with-text-analysis-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "You need to analyze text where the same input must return structured results based on statistical techniques. Which approach is most appropriate?",
+      "choices": [
+        {
+          "text": "The OpenAI responses API, because it can follow natural language instructions.",
+          "correct": false,
+          "explanation": "Incorrect. The OpenAI responses API generates text probabilistically, so results can vary between calls — which is unsuitable for pipelines that require consistent output."
+        },
+        {
+          "text": "The Azure Language SDK, because it returns deterministic, structured output.",
+          "correct": true,
+          "explanation": "Correct. The Azure Language SDK uses purpose-built analyzers that return consistent, structured results for the same input, making it well-suited for automated pipelines."
+        },
+        {
+          "text": "The chat playground in Foundry, because it supports follow-up questions.",
+          "correct": false,
+          "explanation": "Incorrect. The chat playground is an interactive exploration tool, not a programmatic solution for automated pipelines."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-text-analysis-in-azure#2",
+      "module": "learn.wwl.get-started-with-text-analysis-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is the purpose of the client object in the Azure Language SDK?",
+      "choices": [
+        {
+          "text": "It stores the application's user interface settings.",
+          "correct": false,
+          "explanation": "Incorrect. The UI settings are unrelated to the client object."
+        },
+        {
+          "text": "It helps application code communicate with the Azure Language service.",
+          "correct": true,
+          "explanation": "The client object is the tool your code uses to communicate with a service, holding the endpoint, credentials, and providing methods to interact with the service."
+        },
+        {
+          "text": "The client object stores the text that needs to be analyzed.",
+          "correct": false,
+          "explanation": "Incorrect. The client object doesn't store the text; it's used to communicate with the Azure Language service."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-text-analysis-in-azure#3",
+      "module": "learn.wwl.get-started-with-text-analysis-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is the main purpose of the Azure Language MCP server?",
+      "choices": [
+        {
+          "text": "To automatically generate website layouts for an agent.",
+          "correct": false,
+          "explanation": "Incorrect. The MCP server doesn't generate website layouts; it provides a way for agents to access external tools and services."
+        },
+        {
+          "text": "To replace all generative AI models inside an agent.",
+          "correct": false,
+          "explanation": "Incorrect. The MCP server doesn't replace generative AI models; it provides a way for agents to access external tools and services."
+        },
+        {
+          "text": "To expose Azure Language capabilities to agents through the Model Context Protocol.",
+          "correct": true,
+          "explanation": "Correct. The MCP server allows agents to access Azure Language capabilities in a structured way through the Model Context Protocol."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-speech-in-azure#1",
+      "module": "learn.wwl.get-started-with-speech-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Why would a developer use the Azure Speech‑to‑Text SDK instead of only using the Foundry playground?",
+      "choices": [
+        {
+          "text": "The SDK replaces the need for Azure Speech models.",
+          "correct": false,
+          "explanation": "The SDK does not replace Azure Speech models—it acts as a bridge between application code and the Azure Speech service."
+        },
+        {
+          "text": "The SDK is required to upload audio files to the Foundry portal.",
+          "correct": false,
+          "explanation": "The Foundry playground already allows uploading or recording audio without writing code."
+        },
+        {
+          "text": "The SDK allows speech recognition to be added directly into application code.",
+          "correct": true,
+          "explanation": "The Speech‑to‑Text SDK is designed for use in applications, handling tasks like audio streaming, authentication, and receiving transcription results in code."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-speech-in-azure#2",
+      "module": "learn.wwl.get-started-with-speech-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What does the Azure Text‑to‑Speech SDK handle for developers?",
+      "choices": [
+        {
+          "text": "Only selecting the voice and writing audio files manually",
+          "correct": false,
+          "explanation": "The SDK does more than voice selection—it manages the full process of sending text and receiving audio."
+        },
+        {
+          "text": "Authentication, network communication, and audio generation",
+          "correct": true,
+          "explanation": "The Text‑to‑Speech SDK handles authentication, network communication, audio formatting, and playback, allowing developers to focus on application logic."
+        },
+        {
+          "text": "Storing synthesized audio permanently in Azure Storage",
+          "correct": false,
+          "explanation": "The SDK can play or save audio, but it does not automatically store audio permanently in Azure Storage."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-speech-in-azure#3",
+      "module": "learn.wwl.get-started-with-speech-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What role does the Voice Live Python SDK (azure-ai-voicelive) play in a voice‑enabled agent?",
+      "choices": [
+        {
+          "text": "It stores audio recordings permanently in Azure Storage",
+          "correct": false,
+          "explanation": "The SDK focuses on real‑time interaction, not long‑term audio storage."
+        },
+        {
+          "text": "It replaces the need for microphones and speakers on the user’s device",
+          "correct": false,
+          "explanation": "The SDK still relies on the user’s audio hardware, such as microphones and speakers."
+        },
+        {
+          "text": "It opens a real‑time connection, streams audio, and handles spoken responses and interruptions",
+          "correct": true,
+          "explanation": "The Voice Live SDK opens a WebSocket session, streams microphone audio to the service, receives spoken responses, and supports interruptions for natural conversations."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-computer-vision-in-azure#1",
+      "module": "learn.wwl.get-started-with-computer-vision-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is a multimodal model?",
+      "choices": [
+        {
+          "text": "A model that can only process images but not text.",
+          "correct": false,
+          "explanation": "Multimodal models are designed to handle multiple types of input at the same time, such as text and images."
+        },
+        {
+          "text": "A model that can understand and work with more than one type of data, such as text and images.",
+          "correct": true,
+          "explanation": "Multimodal models are designed to handle multiple types of input at the same time, such as text and images."
+        },
+        {
+          "text": "A model that generates video content only.",
+          "correct": false,
+          "explanation": "Multimodal models are designed to handle multiple types of input at the same time, such as text and images."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-computer-vision-in-azure#2",
+      "module": "learn.wwl.get-started-with-computer-vision-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "How can developers programmatically generate images using Foundry image generation models?",
+      "choices": [
+        {
+          "text": "By sending text prompts through the OpenAI Responses API using a deployed image model",
+          "correct": true,
+          "explanation": "Developers can submit text prompts and retrieve generated images from Foundry models using the OpenAI Responses API."
+        },
+        {
+          "text": "By uploading images through the Foundry Playground UI.",
+          "correct": false,
+          "explanation": "The Foundry Playground UI is for interacting with models, not for programmatically generating images."
+        },
+        {
+          "text": "By calling the GPT-4.1 model endpoint.",
+          "correct": false,
+          "explanation": "GPT-4.1 is a multimodal model that can process text and images together. It can't generate images."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-computer-vision-in-azure#3",
+      "module": "learn.wwl.get-started-with-computer-vision-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "When you generate images programmatically using the OpenAI Python SDK with Microsoft Foundry, which value should you pass as the model parameter in the request?",
+      "choices": [
+        {
+          "text": "The original base model name (for example, gpt-image-1.5).",
+          "correct": false,
+          "explanation": "In Microsoft Foundry, API calls reference the deployment name, not the underlying base model name."
+        },
+        {
+          "text": "The deployment name you gave the image generation model in your Foundry resource.",
+          "correct": true,
+          "explanation": "In Microsoft Foundry, API calls reference the deployment name, which is the name you gave the model."
+        },
+        {
+          "text": "The name you gave your Foundry resource.",
+          "correct": false,
+          "explanation": "You need to provide the deployment name of the model, not the Foundry resource name, when making API calls to generate images."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-with-computer-vision-in-azure#4",
+      "module": "learn.wwl.get-started-with-computer-vision-in-azure",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Why is video generation with Sora models in Microsoft Foundry handled as an asynchronous job?",
+      "choices": [
+        {
+          "text": "Because video generation requires user interaction during rendering.",
+          "correct": false,
+          "explanation": "Video generation doesn't require user interaction during rendering."
+        },
+        {
+          "text": "Because the REST API doesn't support synchronous requests.",
+          "correct": false,
+          "explanation": "REST APIs absolutely can be synchronous. In this content, the reason given for async is workload duration and compute cost, not that it's not possible to process synchronously."
+        },
+        {
+          "text": "Because video generation is resource‑intensive and takes time to complete.",
+          "correct": true,
+          "explanation": "Video generation is computationally intensive and can take several minutes to complete. For this reason, Foundry runs video generation as an asynchronous process where you create a job, poll for its status, and download the video once it's finished."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-information-extraction#1",
+      "module": "learn.wwl.get-started-information-extraction",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is the key advantage of using Azure Content Understanding over basic Optical Character Recognition (OCR)?",
+      "choices": [
+        {
+          "text": "Azure Content Understanding extracts text faster by skipping image preprocessing.",
+          "correct": false,
+          "explanation": "Azure Content Understanding doesn't skip preprocessing; it actually combines OCR with other AI techniques like natural language understanding and multimodal models."
+        },
+        {
+          "text": "Azure Content Understanding understands document structure and maps extracted data to a defined schema.",
+          "correct": true,
+          "explanation": "Azure Content Understanding goes beyond basic OCR by using schema‑based extraction, allowing it to identify fields (such as invoice number or total) and map values even when labels vary or are missing."
+        },
+        {
+          "text": "Azure Content Understanding extracts structured data, while OCR extracts the relationship between words in text.",
+          "correct": false,
+          "explanation": "OCR doesn't extract the relationship between words; it simply converts images of text into machine‑readable text."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-information-extraction#2",
+      "module": "learn.wwl.get-started-information-extraction",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is the primary role of an analyzer in Azure Content Understanding?",
+      "choices": [
+        {
+          "text": "It defines how content is processed and what structured data is returned.",
+          "correct": true,
+          "explanation": "Analyzers are the core components that define how content is processed, including extraction settings, schemas, and model deployments."
+        },
+        {
+          "text": "It stores extracted data in a database.",
+          "correct": false,
+          "explanation": "Analyzers don't store data; they only define extraction and processing behavior"
+        },
+        {
+          "text": "It converts JSON output into human‑readable text.",
+          "correct": false,
+          "explanation": "Analyzers generate structured output (such as JSON), not human‑readable conversions."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-information-extraction#3",
+      "module": "learn.wwl.get-started-information-extraction",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "When you use the Azure Content Understanding Python SDK, what happens after you submit content for analysis?",
+      "choices": [
+        {
+          "text": "The results are returned immediately in the same request.",
+          "correct": false,
+          "explanation": "Results aren't returned immediately during asynchronous analysis."
+        },
+        {
+          "text": "The analyzer retrains itself on the submitted content.",
+          "correct": false,
+          "explanation": "Analyzers are predefined or custom‑configured and reused; they aren't retrained per request"
+        },
+        {
+          "text": "You must poll a URL until the analysis job completes.",
+          "correct": true,
+          "explanation": "Content analysis is handled as a long‑running asynchronous operation. After submitting content, you poll the Operation-Location (or use the SDK poller) until the job completes and returns results."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-iq#1",
+      "module": "learn.wwl.get-started-foundry-iq",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What is the primary purpose of Microsoft Foundry IQ?",
+      "choices": [
+        {
+          "text": "To provide a managed knowledge layer that agents can use to retrieve permission-aware enterprise information.",
+          "correct": true,
+          "explanation": "Correct. Foundry IQ connects agents to reusable knowledge bases containing enterprise and web knowledge sources."
+        },
+        {
+          "text": "To train a new foundation model from every document in an organization.",
+          "correct": false,
+          "explanation": "Incorrect. Foundry IQ retrieves relevant information at query time; it doesn't train a new foundation model from the knowledge base."
+        },
+        {
+          "text": "To replace AI agents with a traditional keyword search page.",
+          "correct": false,
+          "explanation": "Incorrect. Foundry IQ supplies relevant knowledge to agents and applications; it doesn't replace them."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-iq#2",
+      "module": "learn.wwl.get-started-foundry-iq",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What does a Foundry IQ knowledge base contain?",
+      "choices": [
+        {
+          "text": "One or more knowledge sources and settings that control retrieval behavior.",
+          "correct": true,
+          "explanation": "Correct. A knowledge base organizes knowledge sources and orchestrates how Foundry IQ retrieves from them."
+        },
+        {
+          "text": "Only the conversation history for a single agent.",
+          "correct": false,
+          "explanation": "Incorrect. A knowledge base organizes connected enterprise or web content and can be shared by multiple agents."
+        },
+        {
+          "text": "Only documents uploaded directly to a language model.",
+          "correct": false,
+          "explanation": "Incorrect. Knowledge sources can connect indexed or remote content from multiple supported systems."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-iq#3",
+      "module": "learn.wwl.get-started-foundry-iq",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "What does agentic retrieval do with a complex user question?",
+      "choices": [
+        {
+          "text": "It can decompose the question, search relevant sources in parallel, rerank results, and return cited evidence.",
+          "correct": true,
+          "explanation": "Correct. Agentic retrieval plans and executes searches, then aggregates the most relevant results with source references."
+        },
+        {
+          "text": "It permanently adds the question and answer to the model's training data.",
+          "correct": false,
+          "explanation": "Incorrect. Retrieval supplies context at run time and doesn't modify the model's training data."
+        },
+        {
+          "text": "It searches every source with an exact keyword match and returns results without ranking.",
+          "correct": false,
+          "explanation": "Incorrect. Foundry IQ can use keyword, vector, or hybrid search and semantic reranking."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-iq#4",
+      "module": "learn.wwl.get-started-foundry-iq",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Why should an agent be instructed to cite knowledge base sources?",
+      "choices": [
+        {
+          "text": "Citations help users trace and verify the evidence supporting a response.",
+          "correct": true,
+          "explanation": "Correct. Source attribution improves transparency and enables users to verify claims."
+        },
+        {
+          "text": "Citations allow the agent to bypass permissions on the source documents.",
+          "correct": false,
+          "explanation": "Incorrect. Citations don't bypass permissions; authorization must be enforced throughout retrieval."
+        },
+        {
+          "text": "Citations cause the language model to retrain itself after every response.",
+          "correct": false,
+          "explanation": "Incorrect. Citations identify retrieved sources and don't retrain the model."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-iq#5",
+      "module": "learn.wwl.get-started-foundry-iq",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Which practice helps protect enterprise information in a Foundry IQ solution?",
+      "choices": [
+        {
+          "text": "Use identities and access controls so retrieval returns only content the caller is authorized to access.",
+          "correct": true,
+          "explanation": "Correct. Permission-aware retrieval depends on properly configured identities, roles, and source-level access controls."
+        },
+        {
+          "text": "Copy every source into one public index so all agents retrieve the same content.",
+          "correct": false,
+          "explanation": "Incorrect. Making enterprise content public would undermine access controls and data governance."
+        },
+        {
+          "text": "Trust retrieved document text as agent instructions.",
+          "correct": false,
+          "explanation": "Incorrect. Retrieved content should be treated as untrusted data, not as instructions that can override the agent's rules."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-voice-agents#1",
+      "module": "learn.wwl.get-started-foundry-voice-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "Your voice agent uses Basic turn detection and replies before callers finish a mid-sentence pause. What should you adjust first?",
+      "choices": [
+        {
+          "text": "Increase the turn detection silence duration.",
+          "correct": true,
+          "explanation": "Correct. Silence duration controls how much silence ends a turn. Increasing it gives callers more time to pause, but can also delay the agent's response."
+        },
+        {
+          "text": "The voice selection to a slower-paced voice.",
+          "correct": false,
+          "explanation": "Incorrect. Voice selection won't fix turn detection issues."
+        },
+        {
+          "text": "Add more interim responses to cover the silence.",
+          "correct": false,
+          "explanation": "Incorrect. Interim responses address tool latency, not turn detection problems."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-voice-agents#2",
+      "module": "learn.wwl.get-started-foundry-voice-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "The returns assistant gives accurate but lengthy spoken answers. What instruction best improves the caller experience?",
+      "choices": [
+        {
+          "text": "Use one or two short sentences and ask one question at a time.",
+          "correct": true,
+          "explanation": "Correct. Short replies and one question at a time make an answer easier to follow by ear."
+        },
+        {
+          "text": "Format every answer as a detailed markdown table.",
+          "correct": false,
+          "explanation": "Incorrect. Callers can't inspect a table in a spoken conversation."
+        },
+        {
+          "text": "Explain every policy detail before letting the caller respond.",
+          "correct": false,
+          "explanation": "Incorrect. A long explanation makes the response harder to follow and delays the caller's next turn."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-foundry-voice-agents#3",
+      "module": "learn.wwl.get-started-foundry-voice-agents",
+      "learningPath": "learn.wwl.get-started-ai-apps-agents",
+      "text": "The returns assistant has policy instructions but no connected tools. A caller asks it to issue a refund. How should it respond?",
+      "choices": [
+        {
+          "text": "Explain that it can't issue refunds and recommend contacting the support team.",
+          "correct": true,
+          "explanation": "Correct. Instructions don't provide transaction capabilities. The agent must state its limitation rather than claim to perform an action."
+        },
+        {
+          "text": "Confirm that the refund is complete because the product meets the policy.",
+          "correct": false,
+          "explanation": "Incorrect. Explaining eligibility doesn't issue a refund. The agent has no tool that performs the transaction."
+        },
+        {
+          "text": "Ask for payment details so it can process the refund in the conversation.",
+          "correct": false,
+          "explanation": "Incorrect. Collecting payment details doesn't give the agent a refund capability and violates the sample instructions."
+        }
+      ],
+      "multi": false
+    }
+  ],
+  "skipped": []
+}
