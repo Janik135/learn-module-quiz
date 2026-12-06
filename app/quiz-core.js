@@ -65,6 +65,25 @@
     return false;
   }
 
+  /** Score of an answered session, overall and per learning path (in data order). */
+  function summarize(session, learningPaths) {
+    var answered = session.items.filter(function (i) { return i.answer; });
+    var correct = answered.filter(function (i) { return i.answer.correct; }).length;
+    var byPath = learningPaths.map(function (lp) {
+      var items = answered.filter(function (i) { return i.question.learningPath === lp.uid; });
+      return {
+        uid: lp.uid, title: lp.title, total: items.length,
+        correct: items.filter(function (i) { return i.answer.correct; }).length,
+      };
+    }).filter(function (p) { return p.total > 0; });
+    return {
+      correct: correct,
+      total: answered.length,
+      percent: answered.length ? Math.round((100 * correct) / answered.length) : 0,
+      byPath: byPath,
+    };
+  }
+
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -78,7 +97,7 @@
 
   return {
     rng: rng, shuffle: shuffle, createSession: createSession,
-    isCorrect: isCorrect, answer: answer, next: next,
+    isCorrect: isCorrect, answer: answer, next: next, summarize: summarize,
     escapeHtml: escapeHtml, renderInline: renderInline,
   };
 });

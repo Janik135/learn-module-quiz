@@ -21,7 +21,7 @@
       '<div class="card"><div class="actions" style="margin-top:0">' +
       '<button class="primary" data-testid="start">Start quiz</button></div></div>';
     app.querySelector('[data-testid=start]').onclick = function () {
-      session = Q.createSession(DATA.questions, { random: random });
+      session = Q.createSession(DATA.questions, { random: random, count: Number(params.get('count')) || 0 });
       renderQuestion();
     };
   }
@@ -97,7 +97,26 @@
   function onAnswered() {}
 
   function finish() {
-    renderStart();
+    renderResults(Q.summarize(session, DATA.learningPaths));
+  }
+
+  function renderResults(r) {
+    var rows = r.byPath.map(function (p) {
+      return '<tr data-testid="path-row"><td>' + esc(p.title) + '</td>' +
+        '<td class="num">' + p.correct + ' / ' + p.total + '</td>' +
+        '<td class="num">' + Math.round((100 * p.correct) / p.total) + '%</td></tr>';
+    }).join('');
+    app.innerHTML =
+      '<h1>Results</h1>' +
+      '<div class="card" data-testid="results">' +
+      '<div class="score" data-testid="score">' + r.correct + ' / ' + r.total + '</div>' +
+      '<p class="lead" data-testid="percent">' + r.percent + '% correct</p>' +
+      '<table><thead><tr><th>Learning path</th><th class="num">Correct</th><th class="num">Score</th></tr></thead>' +
+      '<tbody>' + rows + '</tbody></table>' +
+      '<div class="actions"><button class="primary" data-testid="restart">New quiz</button></div>' +
+      '</div>';
+    session = null;
+    app.querySelector('[data-testid=restart]').onclick = renderStart;
   }
 
   // Enter submits the answer, or goes to the next question.

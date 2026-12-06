@@ -77,3 +77,13 @@ test('answer records once per question and next advances until finished', () => 
   assert.equal(s.finished, true);
   assert.deepEqual(s.items.map((i) => i.answer.correct), [true, false]);
 });
+
+// --- F05: summary -----------------------------------------------------------
+test('summarize counts overall and per learning path, skipping empty paths', () => {
+  const qs = [q('a'), q('b'), { ...q('c'), learningPath: 'lp2' }];
+  const s = createSession(qs, { random: rng(2) });
+  for (const item of s.items) { QuizCore.answer(s, [item.question.id === 'b' ? 1 : 0]); QuizCore.next(s); }
+  const r = QuizCore.summarize(s, [{ uid: 'lp', title: 'One' }, { uid: 'lp2', title: 'Two' }, { uid: 'lp3', title: 'Three' }]);
+  assert.deepEqual({ c: r.correct, t: r.total, p: r.percent }, { c: 2, t: 3, p: 67 });
+  assert.deepEqual(r.byPath.map((p) => [p.title, p.correct, p.total]), [['One', 1, 2], ['Two', 1, 1]]);
+});

@@ -6,35 +6,35 @@
       "behavior": "Import pipeline resolves course AI-200T00 -> its learning paths -> modules -> knowledge-check unit YAML path, and parses a unit YAML into questions with choices, isCorrect flags and explanations.",
       "verification": "node --test tests/unit/import-parse.test.mjs",
       "state": "passing",
-      "evidence": "`node --test tests/unit/import-parse.test.mjs` exited 0 on 2026-11-29T19:25:08.386Z (base commit 04fb97f)"
+      "evidence": "`node --test tests/unit/import-parse.test.mjs` exited 0 on 2026-11-29T19:26:42.742Z (base commit a947363)"
     },
     {
       "id": "F02",
       "behavior": "`npm run import` writes data/questions.json and app/questions.js covering all 28 AI-200 modules; every question has >= 2 choices and >= 1 correct choice.",
       "verification": "node scripts/validate-data.mjs",
       "state": "passing",
-      "evidence": "`node scripts/validate-data.mjs` exited 0 on 2026-11-29T19:25:08.525Z (base commit 04fb97f)"
+      "evidence": "`node scripts/validate-data.mjs` exited 0 on 2026-11-29T19:26:42.880Z (base commit a947363)"
     },
     {
       "id": "F03",
       "behavior": "Starting a quiz shows one question at a time from the selected pool in shuffled order with shuffled choices; `?seed=N` makes the order reproducible.",
       "verification": "node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/shuffle.spec.mjs",
       "state": "passing",
-      "evidence": "`node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/shuffle.spec.mjs` exited 0 on 2026-11-29T19:25:17.572Z (base commit 04fb97f)"
+      "evidence": "`node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/shuffle.spec.mjs` exited 0 on 2026-11-29T19:26:55.121Z (base commit a947363)"
     },
     {
       "id": "F04",
       "behavior": "Submitting an answer marks it correct or incorrect, highlights the correct choice(s) and shows the explanations; the next button advances.",
       "verification": "npx playwright test tests/e2e/answer.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/answer.spec.mjs` exited 0 on 2026-11-29T19:25:26.165Z (base commit 04fb97f)"
+      "evidence": "`npx playwright test tests/e2e/answer.spec.mjs` exited 0 on 2026-11-29T19:27:07.192Z (base commit a947363)"
     },
     {
       "id": "F05",
       "behavior": "After the last question a results screen shows the score (correct / total, percent) and a per-learning-path breakdown.",
       "verification": "npx playwright test tests/e2e/results.spec.mjs",
-      "state": "not_started",
-      "evidence": null
+      "state": "passing",
+      "evidence": "`npx playwright test tests/e2e/results.spec.mjs` exited 0 on 2026-11-29T19:27:11.457Z (base commit a947363)"
     },
     {
       "id": "F06",
