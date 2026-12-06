@@ -87,3 +87,15 @@ test('summarize counts overall and per learning path, skipping empty paths', () 
   assert.deepEqual({ c: r.correct, t: r.total, p: r.percent }, { c: 2, t: 3, p: 67 });
   assert.deepEqual(r.byPath.map((p) => [p.title, p.correct, p.total]), [['One', 1, 2], ['Two', 1, 1]]);
 });
+
+// --- F06: scope -------------------------------------------------------------
+test('selectPool filters by all / path / module / ids', () => {
+  const qs = [q('a'), { ...q('b'), learningPath: 'lp2', module: 'm2' }, { ...q('c'), module: 'm3' }];
+  const ids = (xs) => xs.map((x) => x.id);
+  assert.deepEqual(ids(QuizCore.selectPool(qs, 'all')), ['a', 'b', 'c']);
+  assert.deepEqual(ids(QuizCore.selectPool(qs, 'path:lp')), ['a', 'c']);
+  assert.deepEqual(ids(QuizCore.selectPool(qs, 'module:m3')), ['c']);
+  assert.deepEqual(ids(QuizCore.selectPool(qs, 'ids:c,a')), ['a', 'c']);
+  assert.deepEqual(ids(QuizCore.selectPool(qs, 'ids:')), []);
+  assert.throws(() => QuizCore.selectPool(qs, 'nope'), /unknown scope/);
+});

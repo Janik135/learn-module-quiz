@@ -84,6 +84,24 @@
     };
   }
 
+  /**
+   * Questions for a scope: 'all', 'path:<learningPath uid>', 'module:<module uid>',
+   * or 'ids:<id>,<id>' (an explicit list, e.g. saved mistakes).
+   */
+  function selectPool(questions, scope) {
+    var sep = scope.indexOf(':');
+    var kind = sep < 0 ? scope : scope.slice(0, sep);
+    var value = sep < 0 ? '' : scope.slice(sep + 1);
+    if (kind === 'all') return questions.slice();
+    if (kind === 'path') return questions.filter(function (q) { return q.learningPath === value; });
+    if (kind === 'module') return questions.filter(function (q) { return q.module === value; });
+    if (kind === 'ids') {
+      var wanted = value ? value.split(',') : [];
+      return questions.filter(function (q) { return wanted.indexOf(q.id) >= 0; });
+    }
+    throw new Error('unknown scope ' + scope);
+  }
+
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -97,7 +115,7 @@
 
   return {
     rng: rng, shuffle: shuffle, createSession: createSession,
-    isCorrect: isCorrect, answer: answer, next: next, summarize: summarize,
+    isCorrect: isCorrect, answer: answer, next: next, summarize: summarize, selectPool: selectPool,
     escapeHtml: escapeHtml, renderInline: renderInline,
   };
 });

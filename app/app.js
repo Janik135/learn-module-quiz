@@ -12,18 +12,65 @@
   var esc = Q.escapeHtml;
   var md = Q.renderInline;
 
+  var lastScope = 'all';
+  var lastCount = Number(params.get('count')) || 0; // 0 = all questions in the scope
+
+  function scopeOptions() {
+    var html = '<option value="all">All learning paths (' + DATA.questions.length + ')</option>';
+    DATA.learningPaths.forEach(function (lp) {
+      var n = Q.selectPool(DATA.questions, 'path:' + lp.uid).length;
+      html += '<optgroup label="' + esc(lp.title) + '">' +
+        '<option value="path:' + esc(lp.uid) + '">' + esc(lp.title) + ', all modules (' + n + ')</option>';
+      DATA.modules.filter(function (m) { return m.learningPath === lp.uid; }).forEach(function (m) {
+        var k = Q.selectPool(DATA.questions, 'module:' + m.uid).length;
+        html += '<option value="module:' + esc(m.uid) + '"> ' + esc(m.title) + ' (' + k + ')</option>';
+      });
+      html += '</optgroup>';
+    });
+    return html;
+  }
+
   function renderStart() {
     session = null;
     app.innerHTML =
       '<h1>AI-200 practice quiz</h1>' +
       '<p class="lead">' + DATA.questions.length + ' module assessment questions from ' +
       DATA.modules.length + ' Microsoft Learn modules, shuffled every time.</p>' +
-      '<div class="card"><div class="actions" style="margin-top:0">' +
+      '<div class="card">' +
+      '<div class="field"><label for="scope">Questions from</label>' +
+      '<select id="scope" data-testid="scope">' + scopeOptions() + '</select></div>' +
+      '<div class="field"><label for="count">Number of questions</label>' +
+      '<input id="count" data-testid="count" type="number" min="1" style="width:8em">' +
+      '<span class="lead" style="margin:0" data-testid="available"></span></div>' +
+      '<div class="actions">' +
       '<button class="primary" data-testid="start">Start quiz</button></div></div>';
+
+    var scopeEl = app.querySelector('[data-testid=scope]');
+    var countEl = app.querySelector('[data-testid=count]');
+    var availEl = app.querySelector('[data-testid=available]');
+    scopeEl.value = lastScope;
+    if (scopeEl.value !== lastScope) scopeEl.value = 'all';
+    function refresh(resetCount) {
+      var n = Q.selectPool(DATA.questions, scopeEl.value).length;
+      countEl.max = String(n);
+      if (resetCount || !countEl.value) countEl.value = String(lastCount && lastCount < n ? lastCount : n);
+      availEl.textContent = n + ' available';
+    }
+    scopeEl.onchange = function () { lastCount = 0; refresh(true); };
+    refresh(true);
+
     app.querySelector('[data-testid=start]').onclick = function () {
-      session = Q.createSession(DATA.questions, { random: random, count: Number(params.get('count')) || 0 });
-      renderQuestion();
+      startQuiz(scopeEl.value, Number(countEl.value));
     };
+  }
+
+  function startQuiz(scope, count) {
+    var pool = Q.selectPool(DATA.questions, scope);
+    if (!pool.length) return;
+    lastScope = scope;
+    lastCount = count > 0 && count < pool.length ? count : 0;
+    session = Q.createSession(pool, { random: random, count: Math.max(1, Math.min(count || pool.length, pool.length)) });
+    renderQuestion();
   }
 
   function renderQuestion() {
