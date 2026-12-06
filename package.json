@@ -1,0 +1,26 @@
+{
+  "name": "ai200-quiz",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline, shuffled practice quiz built from the Microsoft Learn module assessments of the AI-200 learning paths.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "npm install",
+    "import": "node scripts/import.mjs",
+    "test": "node --test \"tests/unit/**/*.test.mjs\"",
+    "validate": "node scripts/validate-data.mjs",
+    "e2e": "playwright test",
+    "check": "npm test && npm run e2e",
+    "features": "node scripts/verify-features.mjs",
+    "start": "node scripts/open-app.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
