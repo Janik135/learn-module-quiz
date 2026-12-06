@@ -1,0 +1,79 @@
+# Refreshes the question data weekly, verifies everything, and deploys app/ to GitHub Pages.
+# Deploys only when `npm run check` passes; refreshed data is committed back to main.
+name: Refresh and deploy
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # Mondays 04:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      PW_CHANNEL: chromium
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npx playwright install --with-deps chromium
+
+      - name: Refresh question data
+        if: github.event_name != 'push'
+        shell: bash
+        run: |
+          set +e
+          npm run import
+          code=$?
+          set -e
+          # Exit code 2 = some exams hit temporary errors and kept their previous data.
+          if [ "$code" -eq 2 ]; then echo "::warning::Import incomplete; affected exams kept previous data."; exit 0; fi
+          exit $code
+
+      - name: Verify (unit, data, workflow, E2E)
+        run: npm run check
+
+      - name: Commit refreshed data
+        if: github.event_name != 'push'
+        shell: bash
+        run: |
+          if [ -n "$(git status --porcelain data app/data)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data app/data
+            git commit -m "chore(data): weekly refresh from Microsoft Learn"
+            git push
+          else
+            echo "No data changes."
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

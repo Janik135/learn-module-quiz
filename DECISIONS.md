@@ -19,3 +19,22 @@
 
 ## 2026-11-29: Node + node:test + Playwright on the installed Edge
 - No Python on this machine; Node 24 is installed. `channel: 'msedge'` avoids downloading browsers.
+
+## 2026-11-30: All exam-prep courses, pre-downloaded snapshot refreshed weekly
+- Scope: catalog courses numbered like `AZ-104T00` (60 courses); exams with zero usable questions are dropped (41 remain).
+- Not fetched live in the browser: module markdown pages send no CORS header (needed to find the
+  assessment file), and Learn rate-limits (HTTP 429 seen during a single import). A weekly GitHub
+  Actions import + `npm run check` + Pages deploy keeps data fresh; a failed run keeps the last good site.
+- Per-exam files loaded on demand keep the first page small (~10 KB manifest; exams 5-210 KB).
+
+## 2026-11-30: Import failure policy
+- 404 / no assessment unit = permanent -> `skipped` list. 429 / 5xx / network = temporary -> exam not
+  written (exit 2). An exam losing >25% of its questions keeps the previous data. Reason: a throttled
+  run once silently dropped GH-*, DP-900, DP-800 and AZ-140 to zero.
+
+## 2026-11-30: Name and branding
+- "Learn Module Quiz", no Microsoft logos, explicit "not affiliated" note (trademark caution).
+  Content reuse is covered by CC BY 4.0 with attribution.
+
+## 2026-11-30: CI browser
+- Local E2E uses the installed Edge; CI sets `PW_CHANNEL=chromium` and installs Playwright's Chromium.

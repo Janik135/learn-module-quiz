@@ -7,7 +7,8 @@ export default defineConfig({
   workers: 4,
   reporter: [['list']],
   use: {
-    channel: 'msedge',
+    // Local default: the installed Edge. CI sets PW_CHANNEL=chromium (see .github/workflows/pages.yml).
+    channel: process.env.PW_CHANNEL ?? 'msedge',
     headless: true,
   },
 });

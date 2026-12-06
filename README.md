@@ -1,25 +1,40 @@
-# AI-200 Practice Quiz
+# Learn Module Quiz
 
-Offline practice quiz for **Exam AI-200: Developing AI Cloud Solutions on Azure**
-(Microsoft Certified: Azure AI Cloud Developer Associate).
+Shuffled practice quizzes for Microsoft certification exams, built from the **module assessment
+questions** of each exam's official learning paths on Microsoft Learn.
 
-It collects every module assessment question from the 9 learning paths of course AI-200T00,
-then quizzes you with shuffled questions and answers, shows the explanations, and keeps a list
-of your mistakes to practise again.
+- 41 exams (AZ-104, AZ-900, AI-200, SC-900, DP-600, GH-300, …), about 2,500 questions
+- Shuffled questions and answers, explanations for every choice, link to the source module
+- Pick an exam, a learning path or a single module, and how many questions
+- Results per learning path; wrong answers are saved so you can practise just your mistakes
+- Runs entirely in the browser; data refreshed weekly from Microsoft Learn
 
-## Use it
+> These are the knowledge checks from Microsoft Learn modules, not exam questions.
+> They help you review the learning paths; they are not a substitute for the official
+> [practice assessments](https://learn.microsoft.com/credentials/certifications/practice-assessments-for-microsoft-certifications).
+
+## Coverage
+Only modules whose source is in the public [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn)
+repo can be included. Dynamics 365, Power Platform and most Microsoft 365 exams are therefore
+missing or partial, and some modules have no assessment at all. The app shows the coverage per exam.
+
+## Run locally
 ```
 npm run setup
-npm start        # opens app/index.html in your browser
+npm start          # opens app/index.html from disk
+npm run serve      # or serve it at http://localhost:8080
 ```
-Or just double-click `app/index.html`. No server or network needed.
 
 ## Refresh the questions
 ```
-npm run import
+npm run import                 # all exams (~2 minutes)
+npm run import -- AZ-104 AI-200  # selected exams
+npm run check                  # unit tests, data validation, E2E tests
 ```
+A GitHub Actions workflow does this weekly and deploys `app/` to GitHub Pages when everything passes.
 
 ## Attribution
 Questions and explanations are from [Microsoft Learn](https://learn.microsoft.com/training/)
 ([MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn)), licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This project is not affiliated with Microsoft.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This project is not affiliated with
+or endorsed by Microsoft. Code: MIT.
