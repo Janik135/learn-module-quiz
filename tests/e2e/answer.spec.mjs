@@ -1,9 +1,9 @@
 // F04: answer feedback (verdict, highlighted correct choice, explanations, next).
 import { test, expect } from '@playwright/test';
-import { readFileSync } from 'node:fs';
-import { appUrl } from './helpers.mjs';
 
-const data = JSON.parse(readFileSync('data/questions.json', 'utf8'));
+import { appUrl, loadExam } from './helpers.mjs';
+
+const data = loadExam();
 const byId = Object.fromEntries(data.questions.map((q) => [q.id, q]));
 
 async function start(page, seed = 5) {

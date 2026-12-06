@@ -1,9 +1,9 @@
 // F05: results screen with score and per-learning-path breakdown.
 import { test, expect } from '@playwright/test';
-import { readFileSync } from 'node:fs';
-import { appUrl } from './helpers.mjs';
 
-const data = JSON.parse(readFileSync('data/questions.json', 'utf8'));
+import { appUrl, loadExam } from './helpers.mjs';
+
+const data = loadExam();
 const byId = Object.fromEntries(data.questions.map((q) => [q.id, q]));
 const pathTitle = Object.fromEntries(data.learningPaths.map((l) => [l.uid, l.title]));
 

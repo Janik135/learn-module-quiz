@@ -1,30 +1,89 @@
 // DOM rendering. The only file that touches the DOM or localStorage (docs/ARCHITECTURE.md).
 (function () {
   'use strict';
-  var DATA = window.AI200_DATA;
+  var EXAMS = window.LEARN_QUIZ_EXAMS || [];
   var Q = window.QuizCore;
   var app = document.getElementById('app');
   var params = new URLSearchParams(location.search);
   var seedParam = params.get('seed');
   var random = Q.rng(seedParam !== null ? Number(seedParam) : Math.floor(Math.random() * 2 ** 32));
-  var session = null;
-
   var esc = Q.escapeHtml;
   var md = Q.renderInline;
+
+  var EXAM_KEY = 'learn-quiz.exam';
+  var DEFAULT_EXAM = 'AI-200';
+  var DATA = null;            // data of the selected exam
   var moduleById = {};
-  DATA.modules.forEach(function (m) { moduleById[m.uid] = m; });
   var pathById = {};
-  DATA.learningPaths.forEach(function (lp) { pathById[lp.uid] = lp; });
-
-  document.getElementById('footer').innerHTML =
-    '<p data-testid="attribution">Questions and explanations: ' +
-    '<a href="https://learn.microsoft.com/training/" target="_blank" rel="noopener">Microsoft Learn</a> ' +
-    '(<a href="https://github.com/MicrosoftDocs/learn" target="_blank" rel="noopener">MicrosoftDocs/learn</a>), ' +
-    'licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. ' +
-    'Imported ' + esc(DATA.generatedAt.slice(0, 10)) + '. Not affiliated with Microsoft.</p>';
-
+  var knownIds = [];
+  var session = null;
   var lastScope = 'all';
   var lastCount = Number(params.get('count')) || 0; // 0 = all questions in the scope
+
+  function store(key, value) {
+    try {
+      if (value === undefined) return localStorage.getItem(key);
+      localStorage.setItem(key, value);
+    } catch (e) { /* storage unavailable (private mode, file:// policies) */ }
+    return null;
+  }
+
+  function examEntry(code) {
+    for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i].exam === code) return EXAMS[i];
+    return null;
+  }
+
+  function initialExam() {
+    var candidates = [(params.get('exam') || '').toUpperCase(), store(EXAM_KEY), DEFAULT_EXAM];
+    for (var i = 0; i < candidates.length; i++) if (candidates[i] && examEntry(candidates[i])) return candidates[i];
+    return EXAMS.length ? EXAMS[0].exam : null;
+  }
+
+  /** Loads app/data/<EXAM>.js once via a script tag (works on file:// and over HTTP). */
+  function loadExam(code, done) {
+    var cache = window.LEARN_QUIZ_DATA || {};
+    if (cache[code]) { done(cache[code]); return; }
+    app.innerHTML = '<p class="lead" data-testid="loading">Loading ' + esc(code) + ' …</p>';
+    var s = document.createElement('script');
+    s.src = 'data/' + encodeURIComponent(code) + '.js';
+    s.onload = function () { done((window.LEARN_QUIZ_DATA || {})[code]); };
+    s.onerror = function () {
+      app.innerHTML = '<div class="card"><p data-testid="load-error">Could not load the questions for ' + esc(code) +
+        '. Check that <code>app/data/' + esc(code) + '.js</code> exists (run <code>npm run import</code>).</p></div>';
+    };
+    document.head.appendChild(s);
+  }
+
+  function selectExam(code, then) {
+    loadExam(code, function (data) {
+      DATA = data;
+      moduleById = {}; pathById = {};
+      DATA.modules.forEach(function (m) { moduleById[m.uid] = m; });
+      DATA.learningPaths.forEach(function (lp) { pathById[lp.uid] = lp; });
+      knownIds = DATA.questions.map(function (q) { return q.id; });
+      store(EXAM_KEY, code);
+      migrateLegacyMistakes();
+      document.title = code + ' practice quiz · Learn Module Quiz';
+      renderFooter();
+      then();
+    });
+  }
+
+  function renderFooter() {
+    document.getElementById('footer').innerHTML =
+      '<p data-testid="attribution">Questions and explanations: ' +
+      '<a href="https://learn.microsoft.com/training/" target="_blank" rel="noopener">Microsoft Learn</a> ' +
+      '(<a href="https://github.com/MicrosoftDocs/learn" target="_blank" rel="noopener">MicrosoftDocs/learn</a>), ' +
+      'licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. ' +
+      (DATA ? 'Imported ' + esc(DATA.generatedAt.slice(0, 10)) + '. ' : '') + 'Not affiliated with Microsoft.</p>';
+  }
+
+  function examOptions(current) {
+    return EXAMS.map(function (e) {
+      return '<option value="' + esc(e.exam) + '"' + (e.exam === current ? ' selected' : '') + '>' +
+        esc(e.exam) + ' · ' + esc(e.title) + ' (' + e.questions + ' questions)</option>';
+    }).join('');
+  }
 
   function scopeOptions() {
     var html = '<option value="all">All learning paths (' + DATA.questions.length + ')</option>';
@@ -43,11 +102,17 @@
 
   function renderStart() {
     session = null;
+    var entry = examEntry(DATA.exam);
+    var partial = entry && entry.modulesTotal > entry.modules;
     app.innerHTML =
-      '<h1>AI-200 practice quiz</h1>' +
-      '<p class="lead">' + DATA.questions.length + ' module assessment questions from ' +
-      DATA.modules.length + ' Microsoft Learn modules, shuffled every time.</p>' +
+      '<h1 data-testid="title">' + esc(DATA.exam) + ' practice quiz</h1>' +
+      '<p class="lead">' + esc(DATA.title) + '. ' + DATA.questions.length + ' module assessment questions from ' +
+      DATA.modules.length + ' Microsoft Learn modules, shuffled every time.' +
+      (partial ? ' <span data-testid="coverage">Covers ' + entry.modules + ' of ' + entry.modulesTotal +
+        ' modules; the others have no public assessment.</span>' : '') + '</p>' +
       '<div class="card">' +
+      '<div class="field"><label for="exam">Exam</label>' +
+      '<select id="exam" data-testid="exam">' + examOptions(DATA.exam) + '</select></div>' +
       '<div class="field"><label for="scope">Questions from</label>' +
       '<select id="scope" data-testid="scope">' + scopeOptions() + '</select></div>' +
       '<div class="field"><label for="count">Number of questions</label>' +
@@ -58,9 +123,15 @@
       (loadMistakes().length ? '<button data-testid="clear-mistakes">Clear mistakes</button>' : '') +
       '</div></div>';
 
+    var examEl = app.querySelector('[data-testid=exam]');
     var scopeEl = app.querySelector('[data-testid=scope]');
     var countEl = app.querySelector('[data-testid=count]');
     var availEl = app.querySelector('[data-testid=available]');
+    examEl.onchange = function () {
+      lastScope = 'all';
+      lastCount = 0;
+      selectExam(examEl.value, renderStart);
+    };
     scopeEl.value = lastScope;
     if (scopeEl.value !== lastScope) scopeEl.value = 'all';
     function refresh(resetCount) {
@@ -81,8 +152,7 @@
   function startQuiz(scope, count) {
     var pool = Q.selectPool(DATA.questions, scope);
     if (!pool.length) return;
-    var isMistakes = scope.indexOf('ids:') === 0;
-    if (isMistakes) {
+    if (scope.indexOf('ids:') === 0) {
       session = Q.createSession(pool, { random: random });
       renderQuestion();
       return;
@@ -105,7 +175,7 @@
     }).join('');
     app.innerHTML =
       '<div class="meta"><span data-testid="progress">Question ' + (session.index + 1) + ' of ' + total + '</span>' +
-      '<span class="pill">' + esc(pathById[q.learningPath].title) + '</span></div>' +
+      '<span class="pill">' + esc(DATA.exam) + ' · ' + esc(pathById[q.learningPath].title) + '</span></div>' +
       '<div class="bar"><span style="width:' + (100 * session.index / total) + '%"></span></div>' +
       '<div class="card" data-testid="question" data-question-id="' + esc(q.id) + '">' +
       '<p class="qtext" data-testid="question-text">' + md(q.text) + '</p>' +
@@ -165,19 +235,25 @@
       : '<p class="verdict bad" data-testid="verdict">Incorrect</p>';
   }
 
-  // --- Mistakes (persisted in localStorage) ----------------------------------
-  var MISTAKES_KEY = 'ai200-quiz.mistakes.v1';
-  var knownIds = DATA.questions.map(function (q) { return q.id; });
+  // --- Mistakes (persisted in localStorage, one list per exam) ----------------
+  var LEGACY_MISTAKES_KEY = 'ai200-quiz.mistakes.v1';
+  function mistakesKey() { return 'learn-quiz.mistakes.' + DATA.exam; }
 
+  /** One-time move of the pre-multi-exam AI-200 list to its per-exam key. */
+  function migrateLegacyMistakes() {
+    if (DATA.exam !== 'AI-200') return;
+    var legacy = store(LEGACY_MISTAKES_KEY);
+    if (!legacy) return;
+    if (!store(mistakesKey())) store(mistakesKey(), legacy);
+    try { localStorage.removeItem(LEGACY_MISTAKES_KEY); } catch (e) { /* ignore */ }
+  }
   function loadMistakes() {
     try {
-      var list = JSON.parse(localStorage.getItem(MISTAKES_KEY) || '[]');
+      var list = JSON.parse(store(mistakesKey()) || '[]');
       return Array.isArray(list) ? list.filter(function (id) { return knownIds.indexOf(id) >= 0; }) : [];
     } catch (e) { return []; }
   }
-  function saveMistakes(list) {
-    try { localStorage.setItem(MISTAKES_KEY, JSON.stringify(list)); } catch (e) { /* storage unavailable */ }
-  }
+  function saveMistakes(list) { store(mistakesKey(), JSON.stringify(list)); }
   function onAnswered(item, correct) {
     saveMistakes(Q.updateMistakes(loadMistakes(), item.question.id, correct, knownIds));
   }
@@ -204,7 +280,7 @@
         '<td class="num">' + Math.round((100 * p.correct) / p.total) + '%</td></tr>';
     }).join('');
     app.innerHTML =
-      '<h1>Results</h1>' +
+      '<h1>' + esc(DATA.exam) + ' results</h1>' +
       '<div class="card" data-testid="results">' +
       '<div class="score" data-testid="score">' + r.correct + ' / ' + r.total + '</div>' +
       '<p class="lead" data-testid="percent">' + r.percent + '% correct</p>' +
@@ -225,5 +301,11 @@
     if (btn && document.activeElement !== btn) { e.preventDefault(); btn.click(); }
   });
 
-  renderStart();
+  renderFooter();
+  var first = initialExam();
+  if (!first) {
+    app.innerHTML = '<div class="card"><p data-testid="load-error">No exam data found. Run <code>npm run import</code>.</p></div>';
+  } else {
+    selectExam(first, renderStart);
+  }
 })();

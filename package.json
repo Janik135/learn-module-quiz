@@ -1,8 +1,8 @@
 {
-  "name": "ai200-quiz",
+  "name": "learn-module-quiz",
   "version": "0.1.0",
   "private": true,
-  "description": "Offline, shuffled practice quiz built from the Microsoft Learn module assessments of the AI-200 learning paths.",
+  "description": "Shuffled practice quizzes built from the Microsoft Learn module assessments of each certification exam's learning paths.",
   "license": "MIT",
   "engines": {
     "node": ">=20"

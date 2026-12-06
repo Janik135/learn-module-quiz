@@ -1,25 +1,33 @@
 # Architecture
 
 ```
-Microsoft Learn catalog API ──► scripts/import.mjs ──► data/questions.json  (canonical, reviewed in diffs)
-module markdown pages                │                └► app/questions.js   (same data as window.AI200_DATA)
-raw YAML in MicrosoftDocs/learn ─────┘
-                                                  app/index.html
-                                                    ├─ app/questions.js   data
-                                                    ├─ app/quiz-core.js   pure logic (no DOM)
-                                                    └─ app/app.js         DOM rendering + localStorage
+Learn catalog API ──────────┐
+module markdown pages ──────┼─► scripts/import.mjs ─► data/exams/<EXAM>.json + index.json  (canonical)
+raw YAML MicrosoftDocs/learn┘                      └► app/data/<EXAM>.js + index.js         (browser)
+
+app/index.html
+  ├─ app/data/index.js    manifest: window.LEARN_QUIZ_EXAMS
+  ├─ app/quiz-core.js     pure logic (no DOM)
+  ├─ app/app.js           DOM + localStorage; injects <script src="data/<EXAM>.js"> on demand
+  └─ app/data/<EXAM>.js   window.LEARN_QUIZ_DATA[EXAM]
 ```
 
 ## Layers (dependencies point one way)
-1. `src/learn.mjs`: pure parsing helpers for the import (catalog, markdown, YAML). No network.
+1. `src/learn.mjs`: pure parsing helpers for the import (catalog, markdown, YAML, exam selection). No I/O.
 2. `scripts/import.mjs`: network + file writes; uses `src/learn.mjs`.
-3. `app/quiz-core.js`: pure quiz logic (seeded shuffle, sessions, scoring, mistake list ops).
-   UMD-style: a global `QuizCore` in the browser, `require()`-able in Node for unit tests.
-4. `app/app.js`: the only file that touches the DOM or `localStorage`. Uses `QuizCore` and `AI200_DATA`.
+3. `app/quiz-core.js`: pure quiz logic (seeded shuffle, sessions, grading, scoring, scopes, mistakes).
+   UMD-style: global `QuizCore` in the browser, `require()`-able in Node for unit tests.
+4. `app/app.js`: the only file that touches the DOM or `localStorage`.
 
-`app/quiz-core.js` must not touch the DOM; `src/` must not do network or file I/O.
+## Browser state (localStorage)
+- `learn-quiz.exam`: last selected exam.
+- `learn-quiz.mistakes.<EXAM>`: question ids answered wrong, per exam.
+- `ai200-quiz.mistakes.v1`: legacy single-exam key, migrated to `learn-quiz.mistakes.AI-200` once.
+
+## URL parameters
+`?exam=AZ-104` preselects an exam · `?count=N` default question count · `?seed=N` deterministic order (tests).
 
 ## Tests
 - `tests/unit/*.test.mjs`: Node's built-in runner; pure functions only, fixtures in `tests/fixtures/`.
-- `tests/e2e/*.spec.mjs`: Playwright in Edge against `file://…/app/index.html`.
-  Use `?seed=N` for a deterministic order. Elements are located via `data-testid`.
+- `tests/e2e/*.spec.mjs`: Playwright in Edge against `file://…/app/index.html` (and HTTP for F11).
+  Single-exam specs use AI-200 via `tests/e2e/helpers.mjs`. Elements are located via `data-testid`.

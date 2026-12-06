@@ -3,20 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-200 Practice Quiz</title>
+  <title>Learn Module Quiz</title>
+  <meta name="description" content="Shuffled practice quizzes from the Microsoft Learn module assessments of each certification exam's learning paths.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <span class="brand">AI-200 <span class="brand-sub">Practice Quiz</span></span>
+      <span class="brand">Learn Module Quiz <span class="brand-sub">certification practice</span></span>
     </div>
   </header>
   <main class="wrap" id="app" aria-live="polite"></main>
   <footer class="wrap foot" id="footer"></footer>
 
-  <!-- Classic scripts only: the app must work from file:// (see AGENTS.md). -->
-  <script src="questions.js"></script>
+  <!-- Classic scripts only: the app must work from file:// (see AGENTS.md).
+       Exam data (data/<EXAM>.js) is loaded on demand by app.js. -->
+  <script src="data/index.js"></script>
   <script src="quiz-core.js"></script>
   <script src="app.js"></script>
 </body>
