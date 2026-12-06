@@ -102,6 +102,16 @@
     throw new Error('unknown scope ' + scope);
   }
 
+  /**
+   * Mistake list after answering a question: a wrong answer adds its id, a correct
+   * answer removes it. Returns a new array; ids not in `knownIds` are dropped.
+   */
+  function updateMistakes(list, id, correct, knownIds) {
+    var out = list.filter(function (x) { return x !== id && (!knownIds || knownIds.indexOf(x) >= 0); });
+    if (!correct) out.push(id);
+    return out;
+  }
+
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -116,6 +126,7 @@
   return {
     rng: rng, shuffle: shuffle, createSession: createSession,
     isCorrect: isCorrect, answer: answer, next: next, summarize: summarize, selectPool: selectPool,
+    updateMistakes: updateMistakes,
     escapeHtml: escapeHtml, renderInline: renderInline,
   };
 });

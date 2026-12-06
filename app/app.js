@@ -43,7 +43,9 @@
       '<input id="count" data-testid="count" type="number" min="1" style="width:8em">' +
       '<span class="lead" style="margin:0" data-testid="available"></span></div>' +
       '<div class="actions">' +
-      '<button class="primary" data-testid="start">Start quiz</button></div></div>';
+      '<button class="primary" data-testid="start">Start quiz</button>' + mistakesButton() +
+      (loadMistakes().length ? '<button data-testid="clear-mistakes">Clear mistakes</button>' : '') +
+      '</div></div>';
 
     var scopeEl = app.querySelector('[data-testid=scope]');
     var countEl = app.querySelector('[data-testid=count]');
@@ -62,11 +64,18 @@
     app.querySelector('[data-testid=start]').onclick = function () {
       startQuiz(scopeEl.value, Number(countEl.value));
     };
+    wireMistakes();
   }
 
   function startQuiz(scope, count) {
     var pool = Q.selectPool(DATA.questions, scope);
     if (!pool.length) return;
+    var isMistakes = scope.indexOf('ids:') === 0;
+    if (isMistakes) {
+      session = Q.createSession(pool, { random: random });
+      renderQuestion();
+      return;
+    }
     lastScope = scope;
     lastCount = count > 0 && count < pool.length ? count : 0;
     session = Q.createSession(pool, { random: random, count: Math.max(1, Math.min(count || pool.length, pool.length)) });
@@ -140,8 +149,33 @@
       : '<p class="verdict bad" data-testid="verdict">Incorrect</p>';
   }
 
-  // Hook for later features (mistake tracking).
-  function onAnswered() {}
+  // --- Mistakes (persisted in localStorage) ----------------------------------
+  var MISTAKES_KEY = 'ai200-quiz.mistakes.v1';
+  var knownIds = DATA.questions.map(function (q) { return q.id; });
+
+  function loadMistakes() {
+    try {
+      var list = JSON.parse(localStorage.getItem(MISTAKES_KEY) || '[]');
+      return Array.isArray(list) ? list.filter(function (id) { return knownIds.indexOf(id) >= 0; }) : [];
+    } catch (e) { return []; }
+  }
+  function saveMistakes(list) {
+    try { localStorage.setItem(MISTAKES_KEY, JSON.stringify(list)); } catch (e) { /* storage unavailable */ }
+  }
+  function onAnswered(item, correct) {
+    saveMistakes(Q.updateMistakes(loadMistakes(), item.question.id, correct, knownIds));
+  }
+  function mistakesButton() {
+    var n = loadMistakes().length;
+    return '<button data-testid="practice-mistakes"' + (n ? '' : ' disabled') + '>' +
+      'Practice mistakes (<span data-testid="mistakes-count">' + n + '</span>)</button>';
+  }
+  function wireMistakes() {
+    var btn = app.querySelector('[data-testid=practice-mistakes]');
+    if (btn) btn.onclick = function () { startQuiz('ids:' + loadMistakes().join(','), 0); };
+    var clear = app.querySelector('[data-testid=clear-mistakes]');
+    if (clear) clear.onclick = function () { saveMistakes([]); renderStart(); };
+  }
 
   function finish() {
     renderResults(Q.summarize(session, DATA.learningPaths));
@@ -160,10 +194,12 @@
       '<p class="lead" data-testid="percent">' + r.percent + '% correct</p>' +
       '<table><thead><tr><th>Learning path</th><th class="num">Correct</th><th class="num">Score</th></tr></thead>' +
       '<tbody>' + rows + '</tbody></table>' +
-      '<div class="actions"><button class="primary" data-testid="restart">New quiz</button></div>' +
+      '<div class="actions"><button class="primary" data-testid="restart">New quiz</button>' +
+      mistakesButton() + '</div>' +
       '</div>';
     session = null;
     app.querySelector('[data-testid=restart]').onclick = renderStart;
+    wireMistakes();
   }
 
   // Enter submits the answer, or goes to the next question.

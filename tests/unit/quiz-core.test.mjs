@@ -99,3 +99,15 @@ test('selectPool filters by all / path / module / ids', () => {
   assert.deepEqual(ids(QuizCore.selectPool(qs, 'ids:')), []);
   assert.throws(() => QuizCore.selectPool(qs, 'nope'), /unknown scope/);
 });
+
+// --- F07: mistakes ----------------------------------------------------------
+test('updateMistakes adds wrong answers once, removes fixed ones, drops unknown ids', () => {
+  let m = [];
+  m = QuizCore.updateMistakes(m, 'a', false);
+  m = QuizCore.updateMistakes(m, 'a', false);
+  m = QuizCore.updateMistakes(m, 'b', false);
+  assert.deepEqual(m, ['a', 'b']);
+  m = QuizCore.updateMistakes(m, 'a', true);
+  assert.deepEqual(m, ['b']);
+  assert.deepEqual(QuizCore.updateMistakes(['gone', 'b'], 'c', false, ['b', 'c']), ['b', 'c']);
+});
