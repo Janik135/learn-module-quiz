@@ -83,3 +83,16 @@ test('exams with partial coverage say so', async ({ page }) => {
   await page.goto(appUrl({ exam: partial.exam }));
   await expect(page.getByTestId('coverage')).toHaveText(`Covers ${partial.modules} of ${partial.modulesTotal} modules; the others have no public assessment.`);
 });
+
+test('long exam titles do not overflow the card, on desktop and phone widths', async ({ page }) => {
+  const longest = [...manifest].sort((a, b) => b.title.length - a.title.length)[0];
+  for (const width of [900, 380]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(appUrl({ exam: longest.exam }));
+    const [selectRight, cardRight] = await page.evaluate(() => [
+      Math.max(...[...document.querySelectorAll('.card select')].map((s) => s.getBoundingClientRect().right)),
+      document.querySelector('.card').getBoundingClientRect().right,
+    ]);
+    expect(selectRight, `selects fit inside the card at ${width}px`).toBeLessThanOrEqual(cardRight);
+  }
+});

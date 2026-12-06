@@ -6,84 +6,84 @@
       "behavior": "Import pipeline resolves course AI-200T00 -> its learning paths -> modules -> knowledge-check unit YAML path, and parses a unit YAML into questions with choices, isCorrect flags and explanations.",
       "verification": "node --test tests/unit/import-parse.test.mjs",
       "state": "passing",
-      "evidence": "`node --test tests/unit/import-parse.test.mjs` exited 0 on 2026-11-30T10:30:25.355Z (base commit 13aa7c3)"
+      "evidence": "`node --test tests/unit/import-parse.test.mjs` exited 0 on 2026-11-30T10:33:26.153Z (base commit a15a392)"
     },
     {
       "id": "F02",
       "behavior": "`npm run import` writes per-exam data (data/exams/<EXAM>.json, app/data/<EXAM>.js) and the manifest app/data/index.js; every exam has questions and every question has >= 2 choices and >= 1 correct choice.",
       "verification": "node scripts/validate-data.mjs",
       "state": "passing",
-      "evidence": "`node scripts/validate-data.mjs` exited 0 on 2026-11-30T10:30:25.688Z (base commit 13aa7c3)"
+      "evidence": "`node scripts/validate-data.mjs` exited 0 on 2026-11-30T10:33:26.543Z (base commit a15a392)"
     },
     {
       "id": "F03",
       "behavior": "Starting a quiz shows one question at a time from the selected pool in shuffled order with shuffled choices; `?seed=N` makes the order reproducible.",
       "verification": "node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/shuffle.spec.mjs",
       "state": "passing",
-      "evidence": "`node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/shuffle.spec.mjs` exited 0 on 2026-11-30T10:30:40.618Z (base commit 13aa7c3)"
+      "evidence": "`node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/shuffle.spec.mjs` exited 0 on 2026-11-30T10:33:35.644Z (base commit a15a392)"
     },
     {
       "id": "F04",
       "behavior": "Submitting an answer marks it correct or incorrect, highlights the correct choice(s) and shows the explanations; the next button advances.",
       "verification": "npx playwright test tests/e2e/answer.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/answer.spec.mjs` exited 0 on 2026-11-30T10:30:51.563Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/answer.spec.mjs` exited 0 on 2026-11-30T10:33:43.822Z (base commit a15a392)"
     },
     {
       "id": "F05",
       "behavior": "After the last question a results screen shows the score (correct / total, percent) and a per-learning-path breakdown.",
       "verification": "npx playwright test tests/e2e/results.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/results.spec.mjs` exited 0 on 2026-11-30T10:30:56.950Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/results.spec.mjs` exited 0 on 2026-11-30T10:33:49.735Z (base commit a15a392)"
     },
     {
       "id": "F06",
       "behavior": "Start screen lets the user pick the scope (all, one learning path, or one module) and the number of questions.",
       "verification": "npx playwright test tests/e2e/scope.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/scope.spec.mjs` exited 0 on 2026-11-30T10:31:10.170Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/scope.spec.mjs` exited 0 on 2026-11-30T10:34:01.025Z (base commit a15a392)"
     },
     {
       "id": "F07",
       "behavior": "Wrongly answered questions are saved in localStorage across reloads; a 'Practice mistakes' quiz uses only them, and answering one correctly removes it.",
       "verification": "npx playwright test tests/e2e/mistakes.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/mistakes.spec.mjs` exited 0 on 2026-11-30T10:31:21.423Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/mistakes.spec.mjs` exited 0 on 2026-11-30T10:34:11.684Z (base commit a15a392)"
     },
     {
       "id": "F08",
       "behavior": "The app shows CC BY 4.0 attribution to Microsoft Learn and a link to each question's source module.",
       "verification": "npx playwright test tests/e2e/attribution.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/attribution.spec.mjs` exited 0 on 2026-11-30T10:31:26.702Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/attribution.spec.mjs` exited 0 on 2026-11-30T10:34:16.492Z (base commit a15a392)"
     },
     {
       "id": "F09",
       "behavior": "`npm run import` covers every exam-prep course in the Learn catalog (course code like AZ-104T00) or only the exams passed as arguments; modules shared between exams are fetched once; a failing module is recorded in the exam's skipped list instead of aborting; an exam that would lose >25% of its questions is not overwritten.",
       "verification": "node --test tests/unit/import-all.test.mjs",
       "state": "passing",
-      "evidence": "`node --test tests/unit/import-all.test.mjs` exited 0 on 2026-11-30T10:31:27.046Z (base commit 13aa7c3)"
+      "evidence": "`node --test tests/unit/import-all.test.mjs` exited 0 on 2026-11-30T10:34:16.769Z (base commit a15a392)"
     },
     {
       "id": "F10",
       "behavior": "Start screen has an exam picker (with question counts); the chosen exam's data loads on demand, ?exam=CODE preselects it, the last exam is remembered, and saved mistakes are kept per exam.",
       "verification": "npx playwright test tests/e2e/exams.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/exams.spec.mjs` exited 0 on 2026-11-30T10:31:40.166Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/exams.spec.mjs` exited 0 on 2026-11-30T10:34:29.735Z (base commit a15a392)"
     },
     {
       "id": "F11",
       "behavior": "The app works when served over HTTP (as on GitHub Pages), not only from file://.",
       "verification": "npx playwright test tests/e2e/http.spec.mjs",
       "state": "passing",
-      "evidence": "`npx playwright test tests/e2e/http.spec.mjs` exited 0 on 2026-11-30T10:31:45.552Z (base commit 13aa7c3)"
+      "evidence": "`npx playwright test tests/e2e/http.spec.mjs` exited 0 on 2026-11-30T10:34:35.127Z (base commit a15a392)"
     },
     {
       "id": "F12",
       "behavior": "A GitHub Actions workflow refreshes the data weekly (and on demand), runs npm run check, and deploys app/ to GitHub Pages only if the check passes.",
       "verification": "node scripts/check-workflow.mjs",
       "state": "passing",
-      "evidence": "`node scripts/check-workflow.mjs` exited 0 on 2026-11-30T10:31:45.805Z (base commit 13aa7c3)"
+      "evidence": "`node scripts/check-workflow.mjs` exited 0 on 2026-11-30T10:34:35.315Z (base commit a15a392)"
     }
   ]
 }
