@@ -43,8 +43,69 @@
       '<p class="qtext" data-testid="question-text">' + md(q.text) + '</p>' +
       (q.multi ? '<p class="lead" style="margin:-8px 0 12px">Select all that apply.</p>' : '') +
       '<div class="choices">' + choices + '</div>' +
-      '</div>';
+      '<div data-testid="feedback"></div>' +
+      '<div class="actions">' +
+      '<button class="primary" data-testid="submit" disabled>Check answer</button>' +
+      '<button class="primary" data-testid="next" hidden>' +
+      (session.index === total - 1 ? 'See results' : 'Next question') + '</button>' +
+      '</div></div>';
+
+    var inputs = app.querySelectorAll('input[name=choice]');
+    var submit = app.querySelector('[data-testid=submit]');
+    var nextBtn = app.querySelector('[data-testid=next]');
+    inputs.forEach(function (input) {
+      input.onchange = function () {
+        submit.disabled = !app.querySelector('input[name=choice]:checked');
+      };
+    });
+    submit.onclick = function () {
+      var selected = Array.prototype.filter.call(inputs, function (i) { return i.checked; })
+        .map(function (i) { return Number(i.value); });
+      if (!selected.length) return;
+      onAnswered(item, Q.answer(session, selected));
+      showFeedback(item);
+      submit.hidden = true;
+      nextBtn.hidden = false;
+      nextBtn.focus();
+    };
+    nextBtn.onclick = function () {
+      if (Q.next(session)) renderQuestion();
+      else finish();
+    };
   }
+
+  function showFeedback(item) {
+    var q = item.question;
+    app.querySelectorAll('[data-testid=choice]').forEach(function (label) {
+      var ci = Number(label.dataset.choiceIndex);
+      var c = q.choices[ci];
+      var picked = item.answer.selected.indexOf(ci) >= 0;
+      label.querySelector('input').disabled = true;
+      if (c.correct) label.classList.add('correct');
+      else if (picked) label.classList.add('wrong');
+      if (c.explanation) {
+        label.querySelector('span').insertAdjacentHTML('beforeend',
+          '<span class="expl" data-testid="explanation">' + md(c.explanation) + '</span>');
+      }
+    });
+    app.querySelector('[data-testid=feedback]').innerHTML = item.answer.correct
+      ? '<p class="verdict ok" data-testid="verdict">Correct</p>'
+      : '<p class="verdict bad" data-testid="verdict">Incorrect</p>';
+  }
+
+  // Hook for later features (mistake tracking).
+  function onAnswered() {}
+
+  function finish() {
+    renderStart();
+  }
+
+  // Enter submits the answer, or goes to the next question.
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' || !session) return;
+    var btn = app.querySelector('[data-testid=submit]:not([hidden]):not([disabled]), [data-testid=next]:not([hidden])');
+    if (btn && document.activeElement !== btn) { e.preventDefault(); btn.click(); }
+  });
 
   renderStart();
 })();

@@ -54,3 +54,26 @@ test('renderInline escapes HTML placeholders and renders inline code', () => {
   assert.equal(renderInline('Use `kubectl logs <pod-name>` & retry'), 'Use <code>kubectl logs &lt;pod-name&gt;</code> &amp; retry');
   assert.equal(renderInline('<script>x</script>'), '&lt;script&gt;x&lt;/script&gt;');
 });
+
+// --- F04: grading -----------------------------------------------------------
+test('isCorrect needs exactly the correct set, for single and multi answers', () => {
+  const single = q('s', 3, [1]);
+  assert.equal(QuizCore.isCorrect(single, [1]), true);
+  assert.equal(QuizCore.isCorrect(single, [0]), false);
+  assert.equal(QuizCore.isCorrect(single, []), false);
+  const multi = q('m', 4, [0, 2]);
+  assert.equal(QuizCore.isCorrect(multi, [2, 0]), true);
+  assert.equal(QuizCore.isCorrect(multi, [0]), false);
+  assert.equal(QuizCore.isCorrect(multi, [0, 1, 2]), false);
+});
+
+test('answer records once per question and next advances until finished', () => {
+  const s = createSession([q('a'), q('b')], { random: rng(1) });
+  assert.equal(QuizCore.answer(s, [0]), true);
+  assert.throws(() => QuizCore.answer(s, [1]), /already answered/);
+  assert.equal(QuizCore.next(s), true);
+  assert.equal(QuizCore.answer(s, [2]), false);
+  assert.equal(QuizCore.next(s), false);
+  assert.equal(s.finished, true);
+  assert.deepEqual(s.items.map((i) => i.answer.correct), [true, false]);
+});

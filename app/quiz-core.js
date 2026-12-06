@@ -43,6 +43,28 @@
     };
   }
 
+  /** True when the selected choice indexes are exactly the correct ones. */
+  function isCorrect(question, selected) {
+    var want = question.choices.map(function (c, i) { return c.correct ? i : -1; }).filter(function (i) { return i >= 0; });
+    var got = selected.slice().sort(function (a, b) { return a - b; });
+    return want.length === got.length && want.every(function (v, i) { return v === got[i]; });
+  }
+
+  /** Records the answer on the current item; returns whether it was correct. */
+  function answer(session, selected) {
+    var item = session.items[session.index];
+    if (item.answer) throw new Error('question already answered');
+    item.answer = { selected: selected.slice(), correct: isCorrect(item.question, selected) };
+    return item.answer.correct;
+  }
+
+  /** Moves to the next item; returns false when the session is finished. */
+  function next(session) {
+    if (session.index < session.items.length - 1) { session.index++; return true; }
+    session.finished = true;
+    return false;
+  }
+
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -54,5 +76,9 @@
     return escapeHtml(s).replace(/`([^`]+)`/g, '<code>$1</code>');
   }
 
-  return { rng: rng, shuffle: shuffle, createSession: createSession, escapeHtml: escapeHtml, renderInline: renderInline };
+  return {
+    rng: rng, shuffle: shuffle, createSession: createSession,
+    isCorrect: isCorrect, answer: answer, next: next,
+    escapeHtml: escapeHtml, renderInline: renderInline,
+  };
 });
