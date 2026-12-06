@@ -1,16 +1,18 @@
 # Progress
 
 ## Current state
-- Initialization session complete: tooling, docs, feature list, smoke tests.
-- Unit runner (node:test) and E2E runner (Playwright on Edge) both have a passing smoke test.
-- `npm run check`: passing (unit + e2e; data validation is added with F02).
-
-## Features
-See `feature_list.json` (source of truth). All features are `not_started`.
+- All 8 features in `feature_list.json` are `passing` (verified by `npm run features`).
+- Data: 138 questions, 28 modules, 9 learning paths (course AI-200T00), imported 2026-11-29.
+- `npm run check`: unit tests, data validation and 17 Edge E2E tests all green.
+- Repo is local only (not pushed).
 
 ## Known issues
-- None.
+- None open. Microsoft can add, remove or rename modules; `npm run validate` then fails on
+  the expected counts and says what to update.
 
-## Next steps
-1. F01: import parsing helpers in `src/learn.mjs` with fixture-based unit tests.
-2. F02: `scripts/import.mjs` + `scripts/validate-data.mjs`; run the import and commit the data.
+## Next steps (ideas, not committed scope)
+1. Add a feature row before starting any of these, one at a time:
+   - timed "exam mode" (no feedback until the end)
+   - per-module statistics across sessions
+   - other exams: parameterize COURSE_UID in `scripts/import.mjs`
+2. Re-run `npm run import` before the exam to pick up updated questions.

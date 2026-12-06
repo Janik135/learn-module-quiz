@@ -11,6 +11,17 @@
 
   var esc = Q.escapeHtml;
   var md = Q.renderInline;
+  var moduleById = {};
+  DATA.modules.forEach(function (m) { moduleById[m.uid] = m; });
+  var pathById = {};
+  DATA.learningPaths.forEach(function (lp) { pathById[lp.uid] = lp; });
+
+  document.getElementById('footer').innerHTML =
+    '<p data-testid="attribution">Questions and explanations: ' +
+    '<a href="https://learn.microsoft.com/training/" target="_blank" rel="noopener">Microsoft Learn</a> ' +
+    '(<a href="https://github.com/MicrosoftDocs/learn" target="_blank" rel="noopener">MicrosoftDocs/learn</a>), ' +
+    'licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. ' +
+    'Imported ' + esc(DATA.generatedAt.slice(0, 10)) + '. Not affiliated with Microsoft.</p>';
 
   var lastScope = 'all';
   var lastCount = Number(params.get('count')) || 0; // 0 = all questions in the scope
@@ -93,7 +104,8 @@
         '<span><span class="ctext">' + md(q.choices[ci].text) + '</span></span></label>';
     }).join('');
     app.innerHTML =
-      '<div class="meta"><span data-testid="progress">Question ' + (session.index + 1) + ' of ' + total + '</span></div>' +
+      '<div class="meta"><span data-testid="progress">Question ' + (session.index + 1) + ' of ' + total + '</span>' +
+      '<span class="pill">' + esc(pathById[q.learningPath].title) + '</span></div>' +
       '<div class="bar"><span style="width:' + (100 * session.index / total) + '%"></span></div>' +
       '<div class="card" data-testid="question" data-question-id="' + esc(q.id) + '">' +
       '<p class="qtext" data-testid="question-text">' + md(q.text) + '</p>' +
@@ -104,7 +116,10 @@
       '<button class="primary" data-testid="submit" disabled>Check answer</button>' +
       '<button class="primary" data-testid="next" hidden>' +
       (session.index === total - 1 ? 'See results' : 'Next question') + '</button>' +
-      '</div></div>';
+      '</div>' +
+      '<p class="src">Module: <a data-testid="source-link" target="_blank" rel="noopener" href="' +
+      esc(moduleById[q.module].unitUrl) + '">' + esc(moduleById[q.module].title) + '</a></p>' +
+      '</div>';
 
     var inputs = app.querySelectorAll('input[name=choice]');
     var submit = app.querySelector('[data-testid=submit]');
@@ -127,6 +142,7 @@
     nextBtn.onclick = function () {
       if (Q.next(session)) renderQuestion();
       else finish();
+      window.scrollTo(0, 0);
     };
   }
 
