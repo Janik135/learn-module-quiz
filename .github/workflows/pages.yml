@@ -24,7 +24,11 @@ jobs:
     env:
       PW_CHANNEL: chromium
     steps:
+      # DEPLOY_KEY is a write deploy key: the main ruleset requires the `test` check, which only
+      # deploy keys and admins may bypass, so the data commit below must be pushed with it.
       - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.DEPLOY_KEY }}
 
       - uses: actions/setup-node@v4
         with:
@@ -58,7 +62,8 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data app/data
-            git commit -m "chore(data): weekly refresh from Microsoft Learn"
+            # [skip ci]: this run deploys the new data itself; no second run for the push.
+            git commit -m "chore(data): weekly refresh from Microsoft Learn [skip ci]"
             git push
           else
             echo "No data changes."

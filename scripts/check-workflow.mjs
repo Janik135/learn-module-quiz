@@ -36,6 +36,13 @@ else if (!/push/.test(steps[importAt].if ?? '')) fail('import must be skipped on
 if (checkAt < 0) fail('build job never runs `npm run check`. FIX: add a verify step before the upload.');
 if (checkAt >= 0 && importAt >= 0 && checkAt < importAt) fail('`npm run check` must run after the import.');
 if (commitAt >= 0 && commitAt < checkAt) fail('data is pushed before it is verified. FIX: move the commit step after `npm run check`.');
+const checkout = steps.find((s) => String(s.uses ?? '').startsWith('actions/checkout'));
+if (!/secrets\.DEPLOY_KEY/.test(checkout?.with?.['ssh-key'] ?? '')) {
+  fail('checkout must use the deploy key, or the main ruleset rejects the data commit. FIX: add `with: ssh-key: ${{ secrets.DEPLOY_KEY }}` to actions/checkout.');
+}
+if (commitAt >= 0 && !/git commit -m "[^"]*\[skip ci\]/.test(steps[commitAt].run)) {
+  fail('the data commit would start a second deploy run. FIX: add [skip ci] to its commit message.');
+}
 if (uploadAt < 0) fail('no actions/upload-pages-artifact step.');
 else {
   if (uploadAt < checkAt) fail('the site is uploaded before `npm run check`. FIX: upload after the verify step.');
