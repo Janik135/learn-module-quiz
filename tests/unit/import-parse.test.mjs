@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   studyGuideLearningPathUids, parseLearningPath, parseModule, knowledgeCheckUnitIndex,
-  parseModuleMarkdown, knowledgeCheckYamlUrl, parseKnowledgeCheckYaml, cleanUrl,
+  parseModulePage, knowledgeCheckYamlUrl, parseKnowledgeCheckYaml, cleanUrl,
 } from '../../src/learn.mjs';
 
 const fx = (name) => readFileSync(new URL(`../fixtures/${name}`, import.meta.url), 'utf8');
@@ -40,11 +40,21 @@ test('knowledge-check unit is found by uid suffix', () => {
   assert.equal(knowledgeCheckUnitIndex(['a.intro', 'a.summary']), -1);
 });
 
-test('module markdown yields the repo folder and ordered unit slugs', () => {
-  const md = parseModuleMarkdown(fx('module-page.md'));
-  assert.equal(md.sourceDir, 'learn-pr/wwl-data-ai/manage-app-secrets-key-vault');
-  assert.equal(md.unitSlugs.length, 8);
-  assert.equal(md.unitSlugs[6], '7-knowledge-check');
+test('module HTML page yields the repo folder and ordered unit slugs', () => {
+  const page = parseModulePage(fx('module-page.html'));
+  assert.equal(page.sourceDir, 'learn-pr/wwl-data-ai/manage-app-secrets-key-vault');
+  assert.equal(page.unitSlugs.length, 8);
+  assert.equal(page.unitSlugs[6], '7-knowledge-check');
+});
+
+test('module page without a source_path meta tag fails with a fix hint', () => {
+  assert.throws(() => parseModulePage('<html><a href="1-intro">x</a></html>'), /source_path.*FIX/s);
+});
+
+test('unit slugs are deduplicated and keep their order', () => {
+  const html = '<meta name="source_path" content="learn-pr/x/m/index.yml" />'
+    + '<a href="1-intro">a</a><a href="2-check">b</a><a href="1-intro">c</a><a href="/other/3-no">d</a>';
+  assert.deepEqual(parseModulePage(html), { sourceDir: 'learn-pr/x/m', unitSlugs: ['1-intro', '2-check'] });
 });
 
 test('yaml url points at raw MicrosoftDocs/learn main', () => {

@@ -2,7 +2,7 @@
 
 ```
 Learn catalog API ──────────┐
-module markdown pages ──────┼─► scripts/import.mjs ─► data/exams/<EXAM>.json + index.json  (canonical)
+module HTML pages ──────────┼─► scripts/import.mjs ─► data/exams/<EXAM>.json + index.json  (canonical)
 raw YAML MicrosoftDocs/learn┘                      └► app/data/<EXAM>.js + index.js         (browser)
 
 app/index.html
@@ -13,7 +13,7 @@ app/index.html
 ```
 
 ## Layers (dependencies point one way)
-1. `src/learn.mjs`: pure parsing helpers for the import (catalog, markdown, YAML, exam selection). No I/O.
+1. `src/learn.mjs`: pure parsing helpers for the import (catalog, module page, YAML, exam selection). No I/O.
 2. `scripts/import.mjs`: network + file writes; uses `src/learn.mjs`.
 3. `app/quiz-core.js`: pure quiz logic (seeded shuffle, sessions, grading, scoring, scopes, mistakes).
    UMD-style: global `QuizCore` in the browser, `require()`-able in Node for unit tests.

@@ -5,7 +5,7 @@
 import { writeFileSync, mkdirSync, existsSync, readFileSync, readdirSync } from 'node:fs';
 import {
   examCourses, selectExams, shouldReplace, parseLearningPath, parseModule,
-  parseModuleMarkdown, pickKnowledgeCheckSlug, knowledgeCheckYamlUrl, parseKnowledgeCheckYaml,
+  parseModulePage, pickKnowledgeCheckSlug, knowledgeCheckYamlUrl, parseKnowledgeCheckYaml,
 } from '../src/learn.mjs';
 
 const CATALOG = 'https://learn.microsoft.com/api/catalog/?locale=en-us';
@@ -51,10 +51,10 @@ async function pool(items, worker) {
 /** Fetches one module's assessment questions. Never throws: returns { questions } or { error }. */
 async function loadModule(m) {
   try {
-    const md = parseModuleMarkdown(await get(`${m.url}?accept=text/markdown`));
-    const slug = pickKnowledgeCheckSlug(m.units, md.unitSlugs);
+    const page = parseModulePage(await get(m.url));
+    const slug = pickKnowledgeCheckSlug(m.units, page.unitSlugs);
     if (!slug) return { error: 'no module assessment unit' };
-    const yamlUrl = knowledgeCheckYamlUrl(md.sourceDir, slug);
+    const yamlUrl = knowledgeCheckYamlUrl(page.sourceDir, slug);
     const questions = parseKnowledgeCheckYaml(await get(yamlUrl), { module: m.uid, learningPath: '' });
     return { questions, unitUrl: `${m.url}${slug}`, sourceUrl: yamlUrl };
   } catch (e) {

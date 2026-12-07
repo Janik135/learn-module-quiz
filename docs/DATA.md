@@ -27,8 +27,8 @@ Manifest entries: `exam, course, title, generatedAt, questions, modules, modules
 ## Import pipeline (`npm run import [-- EXAM ...]`)
 1. One catalog request (`type=courses,learningPaths,modules`). Exam courses are course numbers
    like `AZ-104T00` (`src/learn.mjs` `examCourses`); their `study_guide` lists the learning paths.
-2. Each distinct module once (shared across exams): `<module url>?accept=text/markdown` gives
-   `source_path` and the unit slugs; `pickKnowledgeCheckSlug` finds the assessment unit.
+2. Each distinct module once (shared across exams): the module's HTML page gives
+   `<meta name="source_path">` and the unit slugs (relative `href="7-knowledge-check"` links); `pickKnowledgeCheckSlug` finds the assessment unit.
 3. `https://raw.githubusercontent.com/MicrosoftDocs/learn/main/<folder>/<slug>.yml` -> `quiz.questions`.
 
 ## Coverage limits (expected, not bugs)

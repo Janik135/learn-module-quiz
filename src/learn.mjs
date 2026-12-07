@@ -38,12 +38,18 @@ export function knowledgeCheckUnitIndex(units) {
   return -1;
 }
 
-/** From a module's `?accept=text/markdown` page: repo folder and ordered unit slugs. */
-export function parseModuleMarkdown(md) {
-  const source = /^source_path:\s*(\S+)\s*$/m.exec(md);
-  if (!source) throw new Error('module markdown has no source_path front matter');
+/**
+ * From a module's HTML page: repo folder (`<meta name="source_path">`) and the unit slugs,
+ * in order, from the relative unit links (`href="7-knowledge-check"`).
+ */
+export function parseModulePage(html) {
+  const source = /<meta\s+name="source_path"\s+content="([^"]+)"/.exec(html);
+  if (!source) {
+    throw new Error('module page has no <meta name="source_path">. FIX: Learn changed its page layout; '
+      + 'open the module URL, find where the learn-pr/... index.yml path now appears, and update parseModulePage in src/learn.mjs.');
+  }
   const sourceDir = source[1].replace(/\/index\.yml$/, '');
-  const unitSlugs = [...md.matchAll(/^- \[[^\]]*\]\((\d+-[a-z0-9-]+)\)/gm)].map((m) => m[1]);
+  const unitSlugs = [...new Set([...html.matchAll(/href="(\d+-[a-z0-9-]+)"/g)].map((m) => m[1]))];
   return { sourceDir, unitSlugs };
 }
 

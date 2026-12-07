@@ -10,7 +10,7 @@
 - `https://learn.microsoft.com/api/catalog/` maps course `ai-200t00` -> `study_guide` learning paths
   -> modules -> units. The exam/certification entries have an empty `study_guide`, so the course is the anchor.
 - The module's `?accept=text/markdown` page gives `source_path` (the repo folder) and the unit
-  slugs in order, which yields the YAML file name for the knowledge-check unit.
+  slugs in order, which yields the YAML file name for the knowledge-check unit. Superseded on 2026-12-07, see below.
 
 ## 2026-11-29: Static page that works from file://
 - Reason: zero setup to study; works offline. Data ships as `app/questions.js` (a global), since
@@ -22,10 +22,15 @@
 
 ## 2026-11-30: All exam-prep courses, pre-downloaded snapshot refreshed weekly
 - Scope: catalog courses numbered like `AZ-104T00` (60 courses); exams with zero usable questions are dropped (41 remain).
-- Not fetched live in the browser: module markdown pages send no CORS header (needed to find the
+- Not fetched live in the browser: module pages send no CORS header (needed to find the
   assessment file), and Learn rate-limits (HTTP 429 seen during a single import). A weekly GitHub
   Actions import + `npm run check` + Pages deploy keeps data fresh; a failed run keeps the last good site.
 - Per-exam files loaded on demand keep the first page small (~10 KB manifest; exams 5-210 KB).
+
+## 2026-12-07: Read the module's HTML page instead of its markdown
+- Learn dropped `source_path` from the `?accept=text/markdown` front matter (seen 2026-12-07; every
+  module failed in the first CI import, and the size guard kept the previous data). The HTML page still
+  has `<meta name="source_path">` and the unit links, so one request per module is still enough.
 
 ## 2026-11-30: Import failure policy
 - 404 / no assessment unit = permanent -> `skipped` list. 429 / 5xx / network = temporary -> exam not
