@@ -47,5 +47,7 @@
 ## 2026-12-07: Pull request checks in a separate, read-only workflow
 - `ci.yml` runs `npm run check` on pull requests with `contents: read`; `pages.yml` keeps the write
   permissions for the data commit and the deploy, so code from other people's pull requests never runs with them.
-- A ruleset on `main` requires the `test` check for pull requests. Repo admins and the GitHub Actions app
-  may bypass it, so direct pushes and the weekly data commit still work; `pages.yml` checks those before deploying.
+- A ruleset on `main` requires the `test` check and blocks deletion and force pushes. Repo admins and
+  deploy keys may bypass it. GitHub does not allow the Actions app as a bypass actor on personal repos, so
+  `pages.yml` pushes the weekly data commit with a write deploy key (secret `DEPLOY_KEY`) and `[skip ci]`.
+  Pull requests from forks get no secrets, so the key is only available to runs on `main`.
