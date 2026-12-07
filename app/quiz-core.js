@@ -119,8 +119,19 @@
   }
 
   /** Escape HTML, then render `inline code`, the only markdown the source YAML uses. */
+  // Light markdown: `code`, **bold**, *italic* / _italic_. Emphasis is not applied inside code,
+  // and needs a non-word character outside its markers, so MY_VAR and 2 * 3 stay as they are.
+  function renderEmphasis(s) {
+    return s
+      .replace(/\*\*([^*\s](?:[^*]*[^*\s])?)\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^\w*])\*([^*\s](?:[^*]*[^*\s])?)\*(?![\w*])/g, '$1<em>$2</em>')
+      .replace(/(^|[^\w])_([^_\s](?:[^_]*[^_\s])?)_(?!\w)/g, '$1<em>$2</em>');
+  }
+
   function renderInline(s) {
-    return escapeHtml(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+    return escapeHtml(s).split(/(`[^`]+`)/).map(function (part, i) {
+      return i % 2 ? '<code>' + part.slice(1, -1) + '</code>' : renderEmphasis(part);
+    }).join('');
   }
 
   return {

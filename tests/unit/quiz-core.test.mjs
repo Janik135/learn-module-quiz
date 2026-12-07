@@ -55,6 +55,15 @@ test('renderInline escapes HTML placeholders and renders inline code', () => {
   assert.equal(renderInline('<script>x</script>'), '&lt;script&gt;x&lt;/script&gt;');
 });
 
+test('renderInline renders bold and italic, but not inside code or identifiers', () => {
+  assert.equal(renderInline('Check **C:\\Folder1** now'), 'Check <strong>C:\\Folder1</strong> now');
+  assert.equal(renderInline('the CPU _capacity_ of'), 'the CPU <em>capacity</em> of');
+  assert.equal(renderInline('What are *embeddings*?'), 'What are <em>embeddings</em>?');
+  assert.equal(renderInline('Set AZURE_CLIENT_ID and MY_VAR'), 'Set AZURE_CLIENT_ID and MY_VAR');
+  assert.equal(renderInline('Run `a_b_c *x*` here'), 'Run <code>a_b_c *x*</code> here');
+  assert.equal(renderInline('2 * 3 * 4'), '2 * 3 * 4');
+});
+
 // --- F04: grading -----------------------------------------------------------
 test('isCorrect needs exactly the correct set, for single and multi answers', () => {
   const single = q('s', 3, [1]);

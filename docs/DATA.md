@@ -15,7 +15,7 @@
   "questions": [{
     "id": "<module uid>#<n>",          // stable; key for saved mistakes
     "module": "<uid>", "learningPath": "<uid>",
-    "text": "light markdown: `inline code`",
+    "text": "light markdown: `inline code`, **bold**, *italic*",
     "choices": [{ "text": "…", "correct": true, "explanation": "…" }],
     "multi": false
   }],
