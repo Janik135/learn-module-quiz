@@ -38,7 +38,8 @@ A GitHub Actions workflow does this weekly and deploys `app/` to GitHub Pages wh
 ## Contributing
 Read [AGENTS.md](AGENTS.md) first. It lists the constraints, the commands and links to
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DATA.md](docs/DATA.md).
-Each feature in `feature_list.json` has a verification command; `npm run check` must pass before a change is merged.
+Each feature in `feature_list.json` has a verification command. Pull requests run `npm run check`
+(`.github/workflows/ci.yml`), and it must pass before a pull request can be merged.
 `DECISIONS.md` records why things are the way they are.
 
 ## Attribution

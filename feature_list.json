@@ -69,7 +69,7 @@
     },
     {
       "id": "F12",
-      "behavior": "A GitHub Actions workflow refreshes the data weekly (and on demand), runs npm run check, and deploys app/ to GitHub Pages only if the check passes.",
+      "behavior": "A GitHub Actions workflow refreshes the data weekly (and on demand), runs npm run check, and deploys app/ to GitHub Pages only if the check passes. Pull requests run npm run check read-only (ci.yml, job `test`), which the main branch ruleset requires before merging.",
       "verification": "node scripts/check-workflow.mjs",
       "state": "passing"
     }

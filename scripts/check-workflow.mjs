@@ -51,8 +51,39 @@ else {
   if (!(deploy.steps ?? []).some((s) => String(s.uses ?? '').startsWith('actions/deploy-pages'))) fail('deploy job must use actions/deploy-pages.');
 }
 
-if (errors.length) {
-  console.error(errors.map((e) => `ERROR: ${FILE}: ${e}`).join('\n'));
+// ci.yml: pull requests run the same verification, read-only. The job name `test` is the
+// required status check in the main branch ruleset, so renaming it blocks every pull request.
+const CI_FILE = '.github/workflows/ci.yml';
+const ciErrors = [];
+let ci;
+try {
+  ci = yaml.load(readFileSync(CI_FILE, 'utf8'));
+} catch (e) {
+  ciErrors.push(`cannot read or parse: ${e.message}. FIX: restore ${CI_FILE}.`);
+}
+if (ci) {
+  const ciOn = ci.on ?? ci[true];
+  if (!ciOn || !('pull_request' in ciOn)) ciErrors.push('no pull_request trigger. FIX: add on.pull_request.');
+  const ciPerms = ci.permissions ?? {};
+  if (ciPerms.contents !== 'read' || Object.values(ciPerms).some((v) => v === 'write')) {
+    ciErrors.push('pull request code must run read-only. FIX: set permissions to `contents: read` only.');
+  }
+  const job = ci.jobs?.test;
+  if (!job) ciErrors.push('no `test` job. FIX: name the job `test`; the branch ruleset requires that check.');
+  else {
+    const ciSteps = job.steps ?? [];
+    if (!ciSteps.some((s) => runs(s, 'npm run check'))) ciErrors.push('the `test` job must run `npm run check`.');
+    if (job.env?.PW_CHANNEL !== 'chromium') ciErrors.push('set jobs.test.env.PW_CHANNEL to chromium (CI has no Edge).');
+    if (!ciSteps.some((s) => runs(s, 'playwright install') && s.run.includes('chromium'))) ciErrors.push('install the Playwright chromium browser.');
+    if (ciSteps.some((s) => /upload-pages-artifact|deploy-pages/.test(String(s.uses ?? '')) || runs(s, 'git push'))) {
+      ciErrors.push('CI must not deploy or push. FIX: remove the deploy/push step; pages.yml does that.');
+    }
+  }
+}
+
+const all = [...errors.map((e) => `${FILE}: ${e}`), ...ciErrors.map((e) => `${CI_FILE}: ${e}`)];
+if (all.length) {
+  console.error(all.map((e) => `ERROR: ${e}`).join('\n'));
   process.exit(1);
 }
-console.log(`OK: ${FILE}`);
+console.log(`OK: ${FILE}, ${CI_FILE}`);

@@ -43,3 +43,9 @@
 
 ## 2026-11-30: CI browser
 - Local E2E uses the installed Edge; CI sets `PW_CHANNEL=chromium` and installs Playwright's Chromium.
+
+## 2026-12-07: Pull request checks in a separate, read-only workflow
+- `ci.yml` runs `npm run check` on pull requests with `contents: read`; `pages.yml` keeps the write
+  permissions for the data commit and the deploy, so code from other people's pull requests never runs with them.
+- A ruleset on `main` requires the `test` check for pull requests. Repo admins and the GitHub Actions app
+  may bypass it, so direct pushes and the weekly data commit still work; `pages.yml` checks those before deploying.
