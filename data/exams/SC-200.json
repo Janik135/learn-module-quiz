@@ -2,7 +2,7 @@
   "exam": "SC-200",
   "course": "SC-200T00",
   "title": "Defend against cyberthreats with Microsoft's security operations platform",
-  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "generatedAt": "2026-12-07T17:09:50.112Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -778,22 +778,22 @@
       "id": "learn-wwl.security-copilot-getting-started#1",
       "module": "learn-wwl.security-copilot-getting-started",
       "learningPath": "learn.wwl.sc-200-mitigate-threats-using-microsoft-copilot-for-security",
-      "text": "What are the steps required to onboard organizations and users to Microsoft Security Copilot?",
+      "text": "An organization isn't eligible for automatically provisioned Microsoft Security Copilot capacity and uses manual onboarding. What steps must an admin complete?",
       "choices": [
         {
           "text": "Enable Copilot plugins, and procure Microsoft Entra Premium 1 licensing.",
           "correct": false,
-          "explanation": "Incorrect. To onboard the organization and users, an admin must Provision SCUs, set up the default environment, and assign role permission."
+          "explanation": "Incorrect. For manual onboarding, an admin provisions and allocates security compute units (SCUs), sets up the default environment, and assigns role permissions."
         },
         {
           "text": "Procure Microsoft Entra Premium 1 licensing.",
           "correct": false,
-          "explanation": "Incorrect. Microsoft Entra Premium 1 licensing isn't required. To onboard the organization and users to Copilot, the admin must provision and allocate security compute units (SCUs), set up the default environment, and assign role permissions to user."
+          "explanation": "Incorrect. Microsoft Entra Premium 1 licensing isn't required. Manual onboarding requires provisioning and allocating SCUs, setting up the default environment, and assigning role permissions."
         },
         {
-          "text": "Provision SCUs, set up the default environment, and assign role permission.",
+          "text": "Provision and allocate SCUs, set up the default environment, and assign role permissions.",
           "correct": true,
-          "explanation": "Correct. The admin must provision and allocate security compute units (SCUs), set up the default environment, and assign role permissions to user."
+          "explanation": "Correct. These are the manual onboarding steps. Eligible customers with automatically provisioned capacity follow a different onboarding workflow."
         }
       ],
       "multi": false

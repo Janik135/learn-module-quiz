@@ -2,7 +2,7 @@
   "exam": "DP-604",
   "course": "DP-604T00",
   "title": "Implement a data science and machine learning solution for AI with Microsoft Fabric",
-  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "generatedAt": "2026-12-07T17:09:50.112Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -162,22 +162,22 @@
       "id": "learn.wwl.get-started-data-science-fabric#1",
       "module": "learn.wwl.get-started-data-science-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "You have access to a historical dataset that contains the monthly expenses of the marketing department. You want to generate predictions of the expenses for the coming month. What task do you need to perform to predict the expenses for the coming month?",
+      "text": "A supermarket needs to predict next week's bread sales from historical weekly sales. Which machine learning task best matches this requirement?",
       "choices": [
         {
           "text": "Classification",
           "correct": false,
-          "explanation": "Incorrect. Classification is used when you want to predict a categorical value."
+          "explanation": "Incorrect. Classification predicts categories rather than future values in a time series."
         },
         {
           "text": "Regression",
           "correct": false,
-          "explanation": "Incorrect. Regression is used when you want to predict numerical values."
+          "explanation": "Incorrect. Regression predicts numerical values, but forecasting specifically addresses future values based on time-series observations."
         },
         {
           "text": "Forecasting",
           "correct": true,
-          "explanation": "Correct. Forecasting is used when you want to predict future numerical values based on time-series data."
+          "explanation": "Correct. Forecasting uses time-series observations to predict future sales."
         }
       ],
       "multi": false
@@ -186,22 +186,22 @@
       "id": "learn.wwl.get-started-data-science-fabric#2",
       "module": "learn.wwl.get-started-data-science-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "Which feature in Microsoft Fabric should you use to review the results of MLflow's tracking through a user interface?",
+      "text": "A data scientist trains several models with different settings and needs to compare their logged evaluation metrics. Which Fabric item organizes the related runs for this comparison?",
       "choices": [
         {
           "text": "Notebooks",
           "correct": false,
-          "explanation": "Incorrect. You can use MLflow in a notebook to review tracked metrics. However, when working with notebooks you need to write code and don't use a user interface."
+          "explanation": "Incorrect. Notebooks execute training code and can retrieve tracking data, but they aren't the tracking item that organizes related runs."
         },
         {
           "text": "Experiments",
           "correct": true,
-          "explanation": "Correct. Microsoft Fabric's experiments offers a visual user interface to explore the metrics."
+          "explanation": "Correct. Experiments organize related runs and provide an interface for comparing their parameters and metrics."
         },
         {
           "text": "Models",
           "correct": false,
-          "explanation": "Incorrect. Metrics are only shown when a model is saved."
+          "explanation": "Incorrect. Registered models manage model versions for consumption rather than organize a collection of training runs."
         }
       ],
       "multi": false
@@ -210,22 +210,70 @@
       "id": "learn.wwl.get-started-data-science-fabric#3",
       "module": "learn.wwl.get-started-data-science-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "Which feature in Microsoft Fabric should you use to accelerate data exploration and cleansing?",
+      "text": "A data scientist needs to visually inspect a Spark DataFrame and generate reusable PySpark code to clean it. Which Fabric tool best meets this need?",
       "choices": [
         {
           "text": "Dataflows",
           "correct": false,
-          "explanation": "Incorrect. Dataflows are used for data ingestion and transformation."
+          "explanation": "Incorrect. Dataflows provide a separate data preparation experience rather than generate PySpark cleaning code from a notebook's active DataFrame."
         },
         {
           "text": "Data Wrangler",
           "correct": true,
-          "explanation": "Correct. Use Data Wrangler to visualize and clean your data."
+          "explanation": "Correct. Data Wrangler previews Spark DataFrames through pandas samples and exports the selected cleaning steps as PySpark code."
         },
         {
           "text": "Lakehouse",
           "correct": false,
-          "explanation": "Incorrect. Store your files in the lakehouse."
+          "explanation": "Incorrect. A lakehouse stores or references data. It doesn't generate cleaning code from a notebook's active DataFrame."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-data-science-fabric#4",
+      "module": "learn.wwl.get-started-data-science-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "A data scientist wants Fabric to compare models for a selected prediction task and generate a training notebook that can be customized. Which approach best meets this need?",
+      "choices": [
+        {
+          "text": "Use low-code AutoML to generate a training notebook.",
+          "correct": true,
+          "explanation": "Correct. The AutoML interface generates a configurable notebook that trains models and tracks the results with MLflow."
+        },
+        {
+          "text": "Use Data Wrangler to generate data preparation code.",
+          "correct": false,
+          "explanation": "Incorrect. Data Wrangler generates data exploration and transformation code rather than a model-training search."
+        },
+        {
+          "text": "Use a model endpoint to generate online predictions.",
+          "correct": false,
+          "explanation": "Incorrect. An endpoint serves predictions from an existing model rather than compare models during training."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.get-started-data-science-fabric#5",
+      "module": "learn.wwl.get-started-data-science-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "Store managers need a forecast for all stores once a week in a Power BI report. A compatible model is already registered in Fabric. Which approach best matches this requirement?",
+      "choices": [
+        {
+          "text": "Activate a model endpoint for online scoring.",
+          "correct": false,
+          "explanation": "Incorrect. An endpoint serves application requests in real time, which isn't required for a weekly dataset used in reporting."
+        },
+        {
+          "text": "Create an MLflow experiment for metric tracking.",
+          "correct": false,
+          "explanation": "Incorrect. An experiment records training results. It doesn't generate and save forecasts for new data."
+        },
+        {
+          "text": "Use PREDICT in a scheduled batch-scoring notebook.",
+          "correct": true,
+          "explanation": "Correct. A scheduled notebook can generate batch predictions and save them in a lakehouse table for reporting without activating an online endpoint."
         }
       ],
       "multi": false
@@ -234,22 +282,22 @@
       "id": "learn-wwl.explore-data-for-data-science-microsoft-fabric#1",
       "module": "learn-wwl.explore-data-for-data-science-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "What are the four Apache Spark languages supported by Microsoft Fabric notebooks?",
+      "text": "An analyst loads a lakehouse dataset into a Spark DataFrame. The full dataset exceeds driver memory, but the analyst needs pandas for a small exploratory plot. Which approach is appropriate?",
       "choices": [
         {
-          "text": "PySpark (Python), Spark (Scala), Spark SQL, and SparkR.",
+          "text": "Filter or aggregate in Spark, then convert a bounded result to pandas.",
           "correct": true,
-          "explanation": "Correct. Microsoft Fabric notebooks currently support four Apache Spark languages, which are PySpark (Python), Spark (Scala), Spark SQL, and SparkR."
+          "explanation": "Spark reduces the data before toPandas collects it into driver memory. The analyst must still check that the resulting data fits in memory."
         },
         {
-          "text": "Python, Java, Scala, and R.",
+          "text": "Convert the full dataset to pandas, then filter the local DataFrame.",
           "correct": false,
-          "explanation": "Incorrect. While these are all programming languages, they aren't the specific Apache Spark languages supported by Microsoft Fabric notebooks."
+          "explanation": "toPandas collects the full result before filtering, so the operation can exhaust driver memory."
         },
         {
-          "text": "PySpark (Python), Spark (Scala), Java, and C#.",
+          "text": "Increase the display row limit, then convert the full dataset to pandas.",
           "correct": false,
-          "explanation": "Incorrect. Java and C# aren't among the Apache Spark languages supported by Microsoft Fabric notebooks."
+          "explanation": "The display row limit controls the preview, not the amount of data collected by toPandas."
         }
       ],
       "multi": false
@@ -258,22 +306,22 @@
       "id": "learn-wwl.explore-data-for-data-science-microsoft-fabric#2",
       "module": "learn-wwl.explore-data-for-data-science-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "What is the range of a uniform distribution?",
+      "text": "A quality analyst simulates failed inspections in groups of 200 independent checks, each with the same failure probability. What does each value drawn from the corresponding binomial distribution represent?",
       "choices": [
         {
-          "text": "The range is from 0 to 1.",
+          "text": "The failure indicator for one individual inspection.",
           "correct": false,
-          "explanation": "Incorrect. While a uniform distribution can have a range from 0 to 1, it's not always the case. The range can be any interval [a, b]."
+          "explanation": "A single 0/1 outcome is a Bernoulli variable. The simulation instead counts failures across 200 trials."
         },
         {
-          "text": "The range is the interval [a, b].",
+          "text": "The count of failed inspections in one group of 200.",
           "correct": true,
-          "explanation": "Correct. The range of a uniform distribution is the interval [a, b], where 'a' is the minimum value and 'b' is the maximum value."
+          "explanation": "A binomial variable counts successes, here defined as failures, across a fixed number of independent trials with a constant probability."
         },
         {
-          "text": "The range is all real numbers.",
+          "text": "The elapsed time between two failed inspections.",
           "correct": false,
-          "explanation": "Incorrect. The range of a uniform distribution isn't all real numbers, but rather a specific interval [a, b]."
+          "explanation": "A binomial variable represents a count of outcomes, not elapsed time between events."
         }
       ],
       "multi": false
@@ -282,22 +330,22 @@
       "id": "learn-wwl.explore-data-for-data-science-microsoft-fabric#3",
       "module": "learn-wwl.explore-data-for-data-science-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "What does it mean when data is Missing at Random (MAR)?",
+      "text": "A sensor omits readings when measurements exceed its upper limit. Which response best addresses this missing-data pattern?",
       "choices": [
         {
-          "text": "MAR means the missingness of data is related to some other variables' values but not the missing data itself.",
+          "text": "Investigate the missing high readings and account for the collection limit.",
           "correct": true,
-          "explanation": "Correct. When data is Missing at Random (MAR), the missingness of data is related to some other variables' values but not the missing data itself. For example, if women are more likely to disclose their number of daily steps than men, then the daily steps data is MAR."
+          "explanation": "Missingness depends on the unobserved measurement. Treating the observed readings as a representative sample can hide high values and bias the analysis."
         },
         {
-          "text": "MAR means the missingness of data isn't related to any other variable's values and is random.",
+          "text": "Discard the missing readings and assume the remaining values are representative.",
           "correct": false,
-          "explanation": "Incorrect. This description applies to Missing Completely at Random (MCAR), not Missing at Random (MAR)."
+          "explanation": "Deletion removes the highest measurements systematically, so the remaining sample can misrepresent the measurement distribution."
         },
         {
-          "text": "MAR means the missingness of data is related to the values of the missing data itself.",
+          "text": "Replace missing readings with the mean and assume the upper tail is recovered.",
           "correct": false,
-          "explanation": "Incorrect. This description applies to Missing Not at Random (MNAR), not Missing at Random (MAR)."
+          "explanation": "Mean imputation doesn't reconstruct measurements above the sensor limit or resolve the underlying collection problem."
         }
       ],
       "multi": false
@@ -306,22 +354,46 @@
       "id": "learn-wwl.explore-data-for-data-science-microsoft-fabric#4",
       "module": "learn-wwl.explore-data-for-data-science-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "What does the correlation coefficient indicate in a correlation analysis?",
+      "text": "A scientist uses PCA to visualize four penguin measurements in different units. Species is stored as a numeric category code. How should the scientist prepare the PCA inputs?",
       "choices": [
         {
-          "text": "The correlation coefficient indicates the strength and direction of the linear relationship between two quantitative variables.",
+          "text": "Use the raw measurements and include Species as another measurement.",
+          "correct": false,
+          "explanation": "Different scales can dominate the components, and a numeric category code isn't a continuous measurement feature."
+        },
+        {
+          "text": "Scale only Species and leave the four measurements in their original units.",
+          "correct": false,
+          "explanation": "Scaling a category code doesn't make it a measurement, and the original scale differences remain among the actual features."
+        },
+        {
+          "text": "Standardize the four measurements and reserve Species for coloring the plot.",
           "correct": true,
-          "explanation": "Correct. The correlation coefficient ranges from -1 to 1. A coefficient of 1 indicates a perfect positive linear correlation, -1 indicates a perfect negative linear correlation, and 0 indicates no linear correlation."
+          "explanation": "Standardization addresses differences in measurement scale. Excluding Species keeps the components based on measurements rather than the label."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn-wwl.explore-data-for-data-science-microsoft-fabric#5",
+      "module": "learn-wwl.explore-data-for-data-science-microsoft-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "An analyst uses a 1.5-IQR box plot for heights with a lower quartile of 65 inches and an upper quartile of 71.5 inches. Which of the observed values 55 and 75 inches is flagged as a potential outlier?",
+      "choices": [
+        {
+          "text": "55 inches only.",
+          "correct": true,
+          "explanation": "The IQR is 6.5, giving fences of 55.25 and 81.25 inches. Only 55 lies outside those fences."
         },
         {
-          "text": "The correlation coefficient indicates the nonlinear relationship between two quantitative variables.",
+          "text": "55 and 75 inches.",
           "correct": false,
-          "explanation": "Incorrect. The correlation coefficient specifically measures the strength and direction of the linear relationship between two quantitative variables, not nonlinear relationships."
+          "explanation": "Being near an end of the observed range doesn't automatically make a value an outlier. The value 75 is inside the upper fence."
         },
         {
-          "text": "The correlation coefficient indicates the causal relationship between two quantitative variables.",
+          "text": "75 inches only.",
           "correct": false,
-          "explanation": "Incorrect. Correlation doesn't imply causation. Just because two variables are correlated doesn't mean that changes in one variable cause changes in the other."
+          "explanation": "The value 75 is below the upper fence of 81.25 inches, while 55 is below the lower fence."
         }
       ],
       "multi": false
@@ -330,22 +402,22 @@
       "id": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric#1",
       "module": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "What type of data does Data Wrangler currently support?",
+      "text": "An analyst opens a large Spark DataFrame in Data Wrangler. The preview shows no missing values. Which conclusion is justified?",
       "choices": [
         {
-          "text": "Only Pandas DataFrames.",
+          "text": "The complete Spark DataFrame has no missing values.",
           "correct": false,
-          "explanation": "Incorrect. Data Wrangler supports Pandas DataFrames and Spark DataFrames."
+          "explanation": "The interactive grid profiles a pandas sample of the Spark data, so it doesn't establish the missing-value count for the entire dataset."
         },
         {
-          "text": "Only Spark DataFrames.",
-          "correct": false,
-          "explanation": "Incorrect. Data Wrangler supports Pandas DataFrames and Spark DataFrames."
-        },
-        {
-          "text": "Both Pandas and Spark DataFrames.",
+          "text": "The selected sample has no missing values, so the full data needs checking.",
           "correct": true,
-          "explanation": "Correct. Both Pandas and Spark DataFrames are supported."
+          "explanation": "Sample statistics describe the selected rows. Full-data Spark checks are needed before extending the conclusion to the whole dataset."
+        },
+        {
+          "text": "Data Wrangler has already removed all missing values from Spark.",
+          "correct": false,
+          "explanation": "Opening a preview doesn't clean the original Spark DataFrame or execute exported transformations."
         }
       ],
       "multi": false
@@ -354,22 +426,22 @@
       "id": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric#2",
       "module": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "How can you launch Data Wrangler from a Microsoft Fabric notebook?",
+      "text": "A notebook cell is still creating a pandas DataFrame, and Data Wrangler can't open. What should the analyst do?",
       "choices": [
         {
-          "text": "By selecting the DataFrame you wish to open in Data Wrangler from the \"Data\" tab under the notebook ribbon.",
+          "text": "Export the unfinished DataFrame to a CSV file first.",
+          "correct": false,
+          "explanation": "A CSV export isn't required, and the executing cell must still finish before Data Wrangler can open."
+        },
+        {
+          "text": "Move the DataFrame to another workspace before opening it.",
+          "correct": false,
+          "explanation": "Changing workspaces doesn't address a busy notebook kernel."
+        },
+        {
+          "text": "Wait for the cell to finish, then select the DataFrame from Home > Data Wrangler.",
           "correct": true,
-          "explanation": "Correct. Users can launch Data Wrangler directly from a Microsoft Fabric notebook to explore and transform any Pandas DataFrame."
-        },
-        {
-          "text": "By right-clicking on the DataFrame and selecting \"Open in Data Wrangler\".",
-          "correct": false,
-          "explanation": "Incorrect. The correct way to launch Data Wrangler from a notebook is by using the \"Data\" tab under the notebook ribbon."
-        },
-        {
-          "text": "By double-clicking on the DataFrame.",
-          "correct": false,
-          "explanation": "Incorrect. Double-clicking on the DataFrame won't launch Data Wrangler."
+          "explanation": "Data Wrangler requires an idle kernel. The Home dropdown lists active DataFrames after the cell completes."
         }
       ],
       "multi": false
@@ -378,22 +450,70 @@
       "id": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric#3",
       "module": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "What is the purpose of one-hot encoding in machine learning?",
+      "text": "An analyst applies a median fill operation in Data Wrangler, but the original notebook DataFrame still has missing values. What should the analyst do next?",
       "choices": [
         {
-          "text": "To handle missing values in the dataset.",
-          "correct": false,
-          "explanation": "Incorrect. One-hot encoding doesn't handle missing values. It's used for converting categorical data."
-        },
-        {
-          "text": "To convert categorical data into a format that can be provided to machine learning algorithms to improve prediction accuracy.",
+          "text": "Export the cleaning code, review it, and run it to produce a transformed DataFrame.",
           "correct": true,
-          "explanation": "Correct. One-hot encoding is a process of converting categorical data variables so they can be provided to machine learning algorithms to improve prediction accuracy."
+          "explanation": "Apply updates the working preview. The notebook changes only when the exported code runs, and the original variable isn't overwritten automatically."
         },
         {
-          "text": "To increase the dimensionality of the dataset.",
+          "text": "Close Data Wrangler and assume the original DataFrame now contains the filled values.",
           "correct": false,
-          "explanation": "Incorrect. While one-hot encoding does increase the dimensionality of the dataset, its primary purpose is to convert categorical data for machine learning algorithms. Increasing dimensionality is a side effect and can sometimes lead to the curse of dimensionality."
+          "explanation": "Closing the interface doesn't execute the transformation against the notebook DataFrame."
+        },
+        {
+          "text": "Rerun the data-loading cell and assume the preview steps are applied to the new data.",
+          "correct": false,
+          "explanation": "Loading the source data again doesn't run the cleaning function or apply the saved preview steps."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric#4",
+      "module": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "A pandas column contains values such as Italian|Fine dining, where a row can have multiple labels. Which transformation represents those labels separately?",
+      "choices": [
+        {
+          "text": "Use one category code for each complete text string.",
+          "correct": false,
+          "explanation": "A code for the whole string doesn't expose the individual labels shared across rows."
+        },
+        {
+          "text": "Use Multi-label binarizer with the pipe character as the delimiter.",
+          "correct": true,
+          "explanation": "Splitting on the delimiter creates an indicator for each label and allows multiple active indicators in a row."
+        },
+        {
+          "text": "Use min-max scaling on the complete category text.",
+          "correct": false,
+          "explanation": "Min-max scaling operates on numeric measurements, not sets of text labels."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric#5",
+      "module": "learn-wwl.preprocess-data-with-data-wrangler-microsoft-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "A model uses min-max parameters fitted on training data. A new scoring value exceeds the training maximum. How should the scoring pipeline handle the transformation consistently?",
+      "choices": [
+        {
+          "text": "Refit the minimum and maximum on every scoring batch.",
+          "correct": false,
+          "explanation": "Refitting changes the numerical representation between training and scoring, so the model receives inconsistently transformed features."
+        },
+        {
+          "text": "Reject the feature because scaled values must always remain below one.",
+          "correct": false,
+          "explanation": "A value above one is possible when a scoring value exceeds the training maximum and doesn't by itself mean the transformation is invalid."
+        },
+        {
+          "text": "Reuse the training parameters, accepting that the scaled value can exceed one.",
+          "correct": true,
+          "explanation": "The same fitted parameters preserve a consistent representation. Handling out-of-range values is a separate policy rather than a reason to refit on each batch."
         }
       ],
       "multi": false
@@ -402,22 +522,22 @@
       "id": "learn.wwl.train-track-model-fabric#1",
       "module": "learn.wwl.train-track-model-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "You have a prepared dataset that you loaded into a notebook. You want to train a classification model. What should you do before training the model?",
+      "text": "A data scientist compares two regression algorithms on a prepared dataset. Which approach gives a meaningful comparison of their performance on unseen data?",
       "choices": [
         {
-          "text": "Split the data.",
+          "text": "Train both models on the same training split and compare their R-squared scores on the same held-out split.",
           "correct": true,
-          "explanation": "Correct. When you train a model you need the dataset split into a training and test dataset, with the features and label separated."
+          "explanation": "Correct. A shared split keeps the comparison consistent, and held-out examples measure performance beyond the training data."
         },
         {
-          "text": "Score the model.",
+          "text": "Train both models on the complete dataset and compare their R-squared scores on that complete dataset.",
           "correct": false,
-          "explanation": "Incorrect. You need to train the model before you can use it to score."
+          "explanation": "Incorrect. Training-set scores can favor a model that overfits and don't measure performance on unseen examples."
         },
         {
-          "text": "Evaluate the model.",
+          "text": "Train each model on a different random split and compare their R-squared scores on their training splits.",
           "correct": false,
-          "explanation": "Incorrect. You need to train the model before you can evaluate the model."
+          "explanation": "Incorrect. Different splits add another source of variation, and training scores don't provide a held-out evaluation."
         }
       ],
       "multi": false
@@ -426,22 +546,22 @@
       "id": "learn.wwl.train-track-model-fabric#2",
       "module": "learn.wwl.train-track-model-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "Which feature in Microsoft Fabric allows you to write and run code to train models?",
+      "text": "An analyst needs to compare several training attempts for the same prediction task in Fabric. How should the data scientist organize the tracking?",
       "choices": [
         {
-          "text": "Notebooks",
+          "text": "Create a separate experiment for every parameter and store all results in one run.",
+          "correct": false,
+          "explanation": "Incorrect. Parameters describe a training attempt. Experiments group related runs rather than individual parameter values."
+        },
+        {
+          "text": "Create a separate model version for every metric and omit the experiment runs.",
+          "correct": false,
+          "explanation": "Incorrect. A model version identifies a registered model, not an individual metric. Runs capture training parameters and metrics."
+        },
+        {
+          "text": "Use one experiment for the task and a separate run for each training attempt.",
           "correct": true,
-          "explanation": "Correct. Use notebooks to write and run code."
-        },
-        {
-          "text": "Experiments",
-          "correct": false,
-          "explanation": "Incorrect. Experiments allow you to review your work."
-        },
-        {
-          "text": "Models",
-          "correct": false,
-          "explanation": "Incorrect. Models show the models you've trained and saved."
+          "explanation": "Correct. Related runs in the same experiment support consistent comparison of their parameters, metrics, and outputs."
         }
       ],
       "multi": false
@@ -450,22 +570,46 @@
       "id": "learn.wwl.train-track-model-fabric#3",
       "module": "learn.wwl.train-track-model-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "You want to log the accuracy of a model, which logging function should you use?",
+      "text": "A data scientist calculates an R-squared score on held-out data during an active MLflow run. Which call records this result as a numeric evaluation metric?",
       "choices": [
         {
-          "text": "`mlflow.log_param()`",
+          "text": "`mlflow.log_param('test_r2', test_r2)`",
           "correct": false,
-          "explanation": "Incorrect. `log_param()` logs a single key-value input parameter."
+          "explanation": "Incorrect. A parameter describes a configuration value, not a numeric evaluation result that MLflow compares as a metric."
         },
         {
-          "text": "`mlflow.log_metric()`",
+          "text": "`mlflow.log_metric('test_r2', test_r2)`",
           "correct": true,
-          "explanation": "Correct. `log_metric()` logs a single key-value metric."
+          "explanation": "Correct. The metric API records the numeric score under a named key for run comparison."
         },
         {
-          "text": "`mlflow.log_artifact()`",
+          "text": "`mlflow.log_artifact('test_r2')`",
           "correct": false,
-          "explanation": "Incorrect. `log_artifact()` logs a file."
+          "explanation": "Incorrect. The artifact API uploads a local file. It doesn't record a numeric score as a run metric."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.train-track-model-fabric#4",
+      "module": "learn.wwl.train-track-model-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "A team uses MLflow 3 in an upgraded Fabric workspace. A training run produces a LoggedModel, and the team wants a new version of an existing ML model item. What should the team do?",
+      "choices": [
+        {
+          "text": "Register the LoggedModel under the existing ML model name.",
+          "correct": true,
+          "explanation": "Correct. Registration creates a version of the named ML model item. A LoggedModel captures a logged model but isn't itself a registered model version."
+        },
+        {
+          "text": "Rename the experiment to match the existing ML model name.",
+          "correct": false,
+          "explanation": "Incorrect. Changing an experiment name doesn't register a model or create a model version."
+        },
+        {
+          "text": "Change the model_uuid field to the existing ML model name.",
+          "correct": false,
+          "explanation": "Incorrect. The model UUID identifies a logged model. Editing package metadata doesn't create a registered model version."
         }
       ],
       "multi": false
@@ -474,22 +618,22 @@
       "id": "learn.wwl.generate-batch-predictions-fabric#1",
       "module": "learn.wwl.generate-batch-predictions-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "How is the information about a machine learning model's expected inputs and outputs stored when tracking the model with MLflow in Microsoft Fabric?",
+      "text": "A data scientist logs a regression model that returns one floating-point prediction per row. Which signature matches named tabular features and the model's output?",
       "choices": [
         {
-          "text": "In the logged parameters stored with an experiment run.",
+          "text": "Named feature columns and an integer prediction column.",
           "correct": false,
-          "explanation": "Incorrect. The logged parameters in an experiment run represent the values of the training parameters."
+          "explanation": "An integer output signature doesn't describe floating-point regression predictions and can cause schema mismatches."
         },
         {
-          "text": "In the `MLmodel` file stored in the `model` folder.",
+          "text": "Named feature columns and a double prediction column.",
           "correct": true,
-          "explanation": "Correct. The `MLmodel` file contains the model's signature, which defines the model's expected inputs and outputs."
+          "explanation": "A column-based signature describes the named inputs, and a double output represents the scalar floating-point predictions."
         },
         {
-          "text": "In the `pickle` file stored in the `model` folder.",
+          "text": "Named feature columns and an array prediction column.",
           "correct": false,
-          "explanation": "Incorrect. The `pickle` file contains the model itself."
+          "explanation": "An array output represents multiple values per row, rather than the single value that this regressor returns."
         }
       ],
       "multi": false
@@ -498,22 +642,22 @@
       "id": "learn.wwl.generate-batch-predictions-fabric#2",
       "module": "learn.wwl.generate-batch-predictions-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "In Microsoft Fabric, when working with tabular data, what type of model signature would be best to use?",
+      "text": "An engineer prepares raw measurements for a model trained on standardized features. The column names and data types match the signature. What else must the engineer check?",
       "choices": [
         {
-          "text": "Column-based signature",
+          "text": "Apply the same preprocessing that the model uses during training.",
           "correct": true,
-          "explanation": "Correct. Column-based signatures make for easier alignment with input columns."
+          "explanation": "Schema compatibility doesn't guarantee matching feature values. Scoring must use the training transformations, either in the logged pipeline or in data preparation."
         },
         {
-          "text": "Tensor-based signature",
+          "text": "Fit new standardization parameters on each incoming scoring batch.",
           "correct": false,
-          "explanation": "Incorrect. Tensor-based signatures provide greater flexibility and introduce unnecessary complexity."
+          "explanation": "Refitting on a new batch changes the feature transformation. The model needs the preprocessing parameters from training."
         },
         {
-          "text": "Signature with params",
+          "text": "Change the signature to describe the raw scoring measurements.",
           "correct": false,
-          "explanation": "Incorrect. The params field in signatures is optional and not necessary for tabular data."
+          "explanation": "Editing signature metadata doesn't change the trained model or transform raw measurements into standardized features."
         }
       ],
       "multi": false
@@ -522,22 +666,46 @@
       "id": "learn.wwl.generate-batch-predictions-fabric#3",
       "module": "learn.wwl.generate-batch-predictions-fabric",
       "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
-      "text": "Which parameters need to be specified when creating the `MLFlowTransformer` object?",
+      "text": "A workspace contains several versions of a model. An engineer needs a repeatable scoring job with a new prediction column. Which MLFlowTransformer configuration meets this requirement?",
       "choices": [
         {
-          "text": "`inputData`, `outputCols`, `modelName` and `modelVersion`",
+          "text": "Set `inputCols`, `outputCols`, `modelName`, and a specific `modelVersion`.",
           "correct": false,
-          "explanation": "Incorrect. `inputData` isn't a required parameter for the `MLFlowTransformer` object."
+          "explanation": "The Transformer API uses the singular parameter outputCol to name the prediction column."
         },
         {
-          "text": "`inputCols`, `outputCols`, `modelName`, and `modelVersion`",
+          "text": "Set `inputCols`, `outputCol`, `modelName`, and the newest version on each run.",
+          "correct": false,
+          "explanation": "Automatically selecting the newest version can change the model between scoring runs. A repeatable job pins its intended version."
+        },
+        {
+          "text": "Set `inputCols`, `outputCol`, `modelName`, and a specific `modelVersion`.",
           "correct": true,
-          "explanation": "Correct. All four parameters are used when creating the `MLFlowTransformer` object."
+          "explanation": "These parameters identify the feature columns, name the prediction column, and select the registered model version for the job."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.generate-batch-predictions-fabric#4",
+      "module": "learn.wwl.generate-batch-predictions-fabric",
+      "learningPath": "learn.wwl.implement-data-science-machine-learning-fabric",
+      "text": "An analyst assigns `scored_df = model.transform(df)` and needs a Delta table with features and predictions. Which action preserves the scoring results?",
+      "choices": [
+        {
+          "text": "Save `df` to a separate Delta table after the transformation.",
+          "correct": false,
+          "explanation": "The original df doesn't gain a prediction column when transform returns a new DataFrame."
         },
         {
-          "text": "`inputData`, `predictions`, `modelName`, and `modelVersion`",
+          "text": "Save `scored_df` to a separate Delta table after the transformation.",
+          "correct": true,
+          "explanation": "The returned DataFrame contains the input columns and predictions. Saving it to a separate table preserves the source data."
+        },
+        {
+          "text": "Save the registered model artifacts to the input Delta table.",
           "correct": false,
-          "explanation": "Incorrect. `inputData` and `predictions` aren't parameters when creating the `MLFlowTransformer` object."
+          "explanation": "Model artifacts describe the model. They aren't the row-level scoring results that the analyst needs."
         }
       ],
       "multi": false

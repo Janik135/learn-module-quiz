@@ -2,7 +2,7 @@
   "exam": "DP-750",
   "course": "DP-750T00",
   "title": "Implement data engineering solutions using Azure Databricks",
-  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "generatedAt": "2026-12-07T17:09:50.112Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "uid": "learn.wwl.understand-azure-databricks-integrations",
-      "title": "Understand Azure Databricks Integrations",
+      "title": "Understand Azure Databricks integrations",
       "url": "https://learn.microsoft.com/en-us/training/modules/understand-azure-databricks-integrations/",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
       "unitUrl": "https://learn.microsoft.com/en-us/training/modules/understand-azure-databricks-integrations/9-knowledge-check",
@@ -153,22 +153,22 @@
       "id": "learn.wwl.explore-azure-databricks#1",
       "module": "learn.wwl.explore-azure-databricks",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What is the first step in using Azure Databricks?",
+      "text": "A team needs a shared environment for notebooks, compute, and data assets in Azure Databricks. What should the team provision first?",
       "choices": [
         {
-          "text": "Create a Spark Cluster",
+          "text": "A classic compute cluster",
           "correct": false,
-          "explanation": "Incorrect. Creating a Spark Cluster isn't the first step in using Azure Databricks."
+          "explanation": "Incorrect. A classic compute cluster runs data processing tasks within an existing workspace. It doesn't provide the shared environment for organizing all workspace assets."
         },
         {
-          "text": "Provision an Azure Databricks workspace",
+          "text": "An Azure Databricks workspace",
           "correct": true,
-          "explanation": "Correct. Before you start using Azure Databricks for data analysis, you must first provision an Azure Databricks workspace through the Azure portal. This workspace serves as the foundational environment for managing clusters, notebooks, and data."
+          "explanation": "Correct. An Azure Databricks workspace provides the shared environment for organizing notebooks, accessing data, and managing compute resources."
         },
         {
-          "text": "Upload data to Azure Blob Storage",
+          "text": "A Databricks SQL warehouse",
           "correct": false,
-          "explanation": "Incorrect. Upload data to Azure Blob Storage isn't the first step in using Azure Databricks."
+          "explanation": "Incorrect. A SQL warehouse provides compute for SQL queries within an existing workspace. It doesn't provide the shared environment for all workspace assets."
         }
       ],
       "multi": false
@@ -177,22 +177,22 @@
       "id": "learn.wwl.explore-azure-databricks#2",
       "module": "learn.wwl.explore-azure-databricks",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "Which Azure Databricks component is responsible for processing data?",
+      "text": "A team of analysts needs compute optimized for SQL queries and business intelligence reports. Which Azure Databricks resource should the team use?",
       "choices": [
         {
-          "text": "Workspace",
-          "correct": false,
-          "explanation": "Incorrect. In Azure Databricks, a workspace is an environment for accessing all the Databricks assets like notebooks, libraries, and experiments."
-        },
-        {
-          "text": "Notebook",
-          "correct": false,
-          "explanation": "Incorrect. In Azure Databricks, notebooks are interactive documents that contain runnable code, visualizations, and narrative text."
-        },
-        {
-          "text": "Cluster",
+          "text": "A SQL warehouse",
           "correct": true,
-          "explanation": "Correct. In Azure Databricks, a cluster is a set of computation resources where data processing tasks are executed. Clusters can be configured with different node types and sizes depending on the computational needs."
+          "explanation": "Correct. SQL warehouses provide compute optimized for SQL-based analytics and business intelligence queries."
+        },
+        {
+          "text": "A Lakeflow job",
+          "correct": false,
+          "explanation": "Incorrect. Lakeflow Jobs orchestrates tasks and schedules workflows. A job isn't the compute resource optimized for interactive SQL analytics."
+        },
+        {
+          "text": "An MLflow experiment",
+          "correct": false,
+          "explanation": "Incorrect. MLflow experiments track machine learning runs and their results. They don't provide compute for SQL-based analytics."
         }
       ],
       "multi": false
@@ -201,22 +201,70 @@
       "id": "learn.wwl.explore-azure-databricks#3",
       "module": "learn.wwl.explore-azure-databricks",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What should you do to minimize costs after finishing data analysis tasks in Azure Databricks?",
+      "text": "A data engineering team needs reliable concurrent writes to lakehouse tables and the ability to query earlier versions of the data. Which technology supports these requirements?",
       "choices": [
         {
-          "text": "Delete the notebook",
+          "text": "Unity Catalog",
           "correct": false,
-          "explanation": "Incorrect. Deleting the notebook doesn't minimize the costs."
+          "explanation": "Incorrect. Unity Catalog manages governance, access, and discovery for data assets. These governance features don't provide table transactions or data versioning."
         },
         {
-          "text": "Detach the notebook from the cluster",
+          "text": "Databricks Runtime",
           "correct": false,
-          "explanation": "Incorrect. Detaching the notebook from the cluster doesn't minimize the costs."
+          "explanation": "Incorrect. Databricks Runtime provides Apache Spark builds and additional libraries for processing data. It isn't the storage framework that provides table transactions and data versioning."
         },
         {
-          "text": "Terminate the cluster",
+          "text": "Delta Lake",
           "correct": true,
-          "explanation": "Correct. To minimize costs, it's crucial to terminate the Spark clusters in Azure Databricks when they aren't in use. Clusters consume resources and incur costs as long as they're running, regardless of activity."
+          "explanation": "Correct. Delta Lake supports ACID transactions for reliable reads and writes, along with data versioning for time travel queries."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-azure-databricks#4",
+      "module": "learn.wwl.explore-azure-databricks",
+      "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
+      "text": "A data engineer needs a notebook to process new data every night without manually running its cells. Which Azure Databricks feature should the engineer use?",
+      "choices": [
+        {
+          "text": "Catalog Explorer",
+          "correct": false,
+          "explanation": "Incorrect. Catalog Explorer helps users discover and inspect data assets. It doesn't schedule notebook execution."
+        },
+        {
+          "text": "Lakeflow Jobs",
+          "correct": true,
+          "explanation": "Correct. Lakeflow Jobs schedules and orchestrates tasks, including notebook execution, for repeatable data processing workflows."
+        },
+        {
+          "text": "Genie Code",
+          "correct": false,
+          "explanation": "Incorrect. Genie Code helps generate, explain, and fix code. It isn't the workflow orchestration feature for scheduling recurring notebook runs."
+        }
+      ],
+      "multi": false
+    },
+    {
+      "id": "learn.wwl.explore-azure-databricks#5",
+      "module": "learn.wwl.explore-azure-databricks",
+      "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
+      "text": "An organization needs to govern access to Azure Databricks data and discover metadata across its Databricks and other data systems. How do Unity Catalog and Microsoft Purview support these needs?",
+      "choices": [
+        {
+          "text": "Unity Catalog governs Databricks data access, and Microsoft Purview catalogs metadata across data systems.",
+          "correct": true,
+          "explanation": "Correct. Unity Catalog centralizes governance within Azure Databricks. Microsoft Purview scans Unity Catalog metadata into its Data Map to support discovery across data systems."
+        },
+        {
+          "text": "Unity Catalog catalogs metadata across data systems, and Microsoft Purview grants access to Databricks tables.",
+          "correct": false,
+          "explanation": "Incorrect. This reverses the roles of the two tools. Scanning metadata into the Microsoft Purview Data Map doesn't grant permissions to Unity Catalog tables."
+        },
+        {
+          "text": "Unity Catalog governs Databricks data access, and Microsoft Purview stores the underlying lakehouse table data.",
+          "correct": false,
+          "explanation": "Incorrect. The Microsoft Purview Data Map catalogs metadata about data assets. Scanning a lakehouse doesn't move its underlying table data into Microsoft Purview."
         }
       ],
       "multi": false
@@ -225,22 +273,22 @@
       "id": "learn.wwl.understand-azure-databricks-architecture#1",
       "module": "learn.wwl.understand-azure-databricks-architecture",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "Which component in Azure Databricks handles job scheduling and cluster management?",
+      "text": "A company needs its data processing compute to run in its own Azure subscription so that it can control the workspace virtual network. Which architecture meets this requirement?",
       "choices": [
         {
-          "text": "The compute plane",
+          "text": "Serverless compute with Databricks-managed infrastructure",
           "correct": false,
-          "explanation": "Incorrect. The compute plane is where data processing happens, not where orchestration and scheduling occur."
+          "explanation": "Serverless compute runs in Databricks-managed infrastructure rather than the company's Azure subscription."
         },
         {
-          "text": "The control plane",
+          "text": "Classic compute with resources in the company's subscription",
           "correct": true,
-          "explanation": "Correct. The control plane includes backend services that handle orchestration, job scheduling, and cluster management."
+          "explanation": "Classic compute places processing resources in the company's Azure subscription, where it has control over networking. The control plane continues to handle orchestration."
         },
         {
-          "text": "The workspace storage account",
+          "text": "Control plane services with the company's storage account",
           "correct": false,
-          "explanation": "Incorrect. The workspace storage account stores workspace system data and catalogs, not orchestration components."
+          "explanation": "Control plane services orchestrate workloads. Choosing a storage account doesn't place data processing compute in the company's subscription."
         }
       ],
       "multi": false
@@ -249,22 +297,22 @@
       "id": "learn.wwl.understand-azure-databricks-architecture#2",
       "module": "learn.wwl.understand-azure-databricks-architecture",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What is the relationship between storage credentials and external locations in Unity Catalog?",
+      "text": "A data engineering team analyzes existing lake files that another system also uses. The source team must retain responsibility for file cleanup when a table is dropped. Which approach meets this requirement?",
       "choices": [
         {
-          "text": "Each external location requires a unique storage credential",
-          "correct": false,
-          "explanation": "Incorrect. Multiple external locations can reference the same storage credential if they access storage in the same security boundary."
-        },
-        {
-          "text": "Storage credentials provide authentication while external locations specify the cloud storage path",
+          "text": "Register an external table through an external location",
           "correct": true,
-          "explanation": "Correct. Storage credentials encapsulate authentication mechanisms, and external locations combine these credentials with specific cloud storage paths."
+          "explanation": "An external table governs access from Azure Databricks while leaving the underlying files and their lifecycle under the source team's control. Dropping the table leaves those files in place."
         },
         {
-          "text": "External locations and storage credentials are the same Unity Catalog object",
+          "text": "Create a managed table in a cloud storage location",
           "correct": false,
-          "explanation": "Incorrect. Storage credentials and external locations are separate Unity Catalog objects with different purposes."
+          "explanation": "Unity Catalog manages the file lifecycle of a managed table, even when its files reside in the team's own cloud storage."
+        },
+        {
+          "text": "Create a managed table in a default storage catalog",
+          "correct": false,
+          "explanation": "A managed table in default storage gives Unity Catalog responsibility for its file lifecycle rather than leaving that responsibility with the source team."
         }
       ],
       "multi": false
@@ -273,22 +321,22 @@
       "id": "learn.wwl.understand-azure-databricks-architecture#3",
       "module": "learn.wwl.understand-azure-databricks-architecture",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "How does Unity Catalog determine where to store data for a managed table when no schema-level storage location is defined?",
+      "text": "A production catalog has a managed storage location in the required production container. Its reporting schema has no managed storage location. Where does Unity Catalog store a new managed table in that schema?",
       "choices": [
         {
-          "text": "It creates a new storage account in your Azure subscription",
+          "text": "In the workspace's storage account",
           "correct": false,
-          "explanation": "Incorrect. Unity Catalog follows a resolution hierarchy that checks catalog-level and metastore-level storage locations."
+          "explanation": "Workspace storage isn't the fallback when the containing catalog has a managed storage location."
         },
         {
-          "text": "It checks the catalog-level storage location, then falls back to the metastore-level location",
+          "text": "In the metastore's storage location",
+          "correct": false,
+          "explanation": "Metastore-level storage is a fallback when neither the schema nor the catalog has a managed storage location."
+        },
+        {
+          "text": "In the catalog's storage location",
           "correct": true,
-          "explanation": "Correct. Unity Catalog follows a hierarchy: schema level first, then catalog level, and finally metastore level as the fallback."
-        },
-        {
-          "text": "It stores the data in the workspace storage account",
-          "correct": false,
-          "explanation": "Incorrect. Managed tables use Unity Catalog managed storage locations, not the workspace storage account."
+          "explanation": "A schema without its own managed storage location inherits the containing catalog's location for new managed tables and volumes."
         }
       ],
       "multi": false
@@ -297,22 +345,22 @@
       "id": "learn.wwl.understand-azure-databricks-architecture#4",
       "module": "learn.wwl.understand-azure-databricks-architecture",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "Which statement about default storage in Azure Databricks is accurate?",
+      "text": "A team must store new reporting tables in a designated Azure storage container and wants Unity Catalog to manage file cleanup. Which storage design meets both requirements?",
       "choices": [
         {
-          "text": "Classic compute clusters can access catalogs stored in default storage",
+          "text": "External tables registered at a path in the designated container",
           "correct": false,
-          "explanation": "Incorrect. All access to catalogs in default storage requires serverless compute. Classic compute cannot read from or write to catalogs on default storage."
+          "explanation": "External tables preserve the team's responsibility for file cleanup, so they don't meet the lifecycle requirement."
         },
         {
-          "text": "Default storage is used only in serverless workspaces and is unavailable in classic workspaces",
+          "text": "Managed tables in a catalog configured to use default storage",
           "correct": false,
-          "explanation": "Incorrect. Default storage is used by both workspace types for internal Azure Databricks features such as Data Classification, Anomaly detection, and Clean Rooms. The restriction is that creating new catalogs in default storage requires a serverless workspace."
+          "explanation": "Default storage is Databricks-managed storage rather than the designated container in the team's Azure account."
         },
         {
-          "text": "Default storage is fully managed by Azure Databricks and requires no external storage configuration",
+          "text": "Managed tables in a catalog with managed storage in that container",
           "correct": true,
-          "explanation": "Correct. Default storage is a fully managed platform built into Azure Databricks that provides immediate storage without requiring you to configure cloud storage accounts or manage access credentials."
+          "explanation": "A catalog-level managed storage location selects the container for table data while Unity Catalog manages the file lifecycle, including cleanup after retention."
         }
       ],
       "multi": false
@@ -321,22 +369,22 @@
       "id": "learn.wwl.understand-azure-databricks-architecture#5",
       "module": "learn.wwl.understand-azure-databricks-architecture",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What happens to the underlying data files when a managed table in Unity Catalog is dropped?",
+      "text": "An analyst in a classic workspace needs to query a catalog created in default storage by a serverless workspace. The analyst already has the required Unity Catalog data privileges. What else is required for direct workspace access to the catalog?",
       "choices": [
         {
-          "text": "The data files are immediately deleted from cloud storage",
+          "text": "Bind the catalog to the classic workspace and use classic compute",
           "correct": false,
-          "explanation": "Incorrect. Unity Catalog retains the files for a 7-day recovery window before an asynchronous purge permanently deletes them."
+          "explanation": "Catalog binding permits access from the workspace, but classic compute can't directly query a catalog backed by default storage."
         },
         {
-          "text": "The data files are retained for a 7-day recovery window and then permanently deleted",
+          "text": "Bind the catalog to the classic workspace and use serverless compute",
           "correct": true,
-          "explanation": "Correct. When you drop a managed table, Unity Catalog retains the underlying data files for 7 days so you can recover the table, and then an asynchronous purge process permanently deletes them."
+          "explanation": "A classic workspace can query an existing default-storage catalog when it is bound to that workspace and the analyst uses serverless compute with the required privileges."
         },
         {
-          "text": "The data files remain in cloud storage and must be manually deleted",
+          "text": "Keep the catalog bound only to its creating workspace and use serverless compute",
           "correct": false,
-          "explanation": "Incorrect. Unity Catalog manages the lifecycle of managed table data, including automatic cleanup."
+          "explanation": "Serverless compute doesn't bypass catalog workspace bindings. The querying workspace also needs access to the catalog."
         }
       ],
       "multi": false
@@ -345,22 +393,22 @@
       "id": "learn.wwl.understand-azure-databricks-integrations#1",
       "module": "learn.wwl.understand-azure-databricks-integrations",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What is an important security consideration when using Microsoft Fabric to read data from Unity Catalog?",
+      "text": "The retailer's Fabric analysts access a supported Databricks table through a OneLake shortcut. Which statement describes this integration?",
       "choices": [
         {
-          "text": "Fabric can only access tables that are publicly accessible",
+          "text": "Fabric maintains a separate stored copy of the complete source table.",
           "correct": false,
-          "explanation": "Incorrect. Fabric uses Unity Catalog credentials to access tables, but downstream authorization works differently."
+          "explanation": "A shortcut references data in its existing location rather than creating another stored copy of the source table."
         },
         {
-          "text": "Unity Catalog governance policies don't apply to downstream Fabric users",
+          "text": "Fabric references the table's existing data rather than replicating it.",
           "correct": true,
-          "explanation": "Correct. Fabric engines perform authorization using the identity of the user who configured the connection, not the identity of users who query the data. Once a table is exposed in Fabric, any Fabric user with access to the connection can query it."
+          "explanation": "Shortcut access makes supported data available through a reference. A workload that writes a OneLake output represents a different pattern."
         },
         {
-          "text": "Fabric creates a complete copy of all Unity Catalog data",
+          "text": "Fabric receives a new aggregate dataset produced by a publishing workload.",
           "correct": false,
-          "explanation": "Incorrect. Fabric creates OneLake shortcuts that point to the Delta tables without copying data."
+          "explanation": "A curated output is data written for a destination, whereas a shortcut references an existing table."
         }
       ],
       "multi": false
@@ -369,22 +417,22 @@
       "id": "learn.wwl.understand-azure-databricks-integrations#2",
       "module": "learn.wwl.understand-azure-databricks-integrations",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "Which authentication method is required when using serverless compute to write data from Azure Databricks to OneLake?",
+      "text": "The retailer uses Power BI Import mode for a daily sales summary. Why does the summary depend on a refresh cycle?",
       "choices": [
         {
-          "text": "Microsoft Entra credential passthrough",
-          "correct": false,
-          "explanation": "Incorrect. Credential passthrough isn't supported with serverless compute."
-        },
-        {
-          "text": "Personal access tokens",
-          "correct": false,
-          "explanation": "Incorrect. Personal access tokens aren't the required method for serverless compute with OneLake."
-        },
-        {
-          "text": "Service principal",
+          "text": "Report visuals use data stored in the Power BI semantic model.",
           "correct": true,
-          "explanation": "Correct. Serverless compute requires service principal authentication when connecting to OneLake. Credential passthrough isn't supported with serverless compute."
+          "explanation": "Import loads a reporting dataset into the semantic model. Its freshness depends on when that stored data is refreshed."
+        },
+        {
+          "text": "Report interactions always query the current Databricks source tables.",
+          "correct": false,
+          "explanation": "Queries reaching the source during report use describe DirectQuery, not the stored-data model used by Import."
+        },
+        {
+          "text": "Report visuals read only table descriptions from a metadata catalog.",
+          "correct": false,
+          "explanation": "An imported semantic model contains business data for reporting, not only descriptions of source assets."
         }
       ],
       "multi": false
@@ -393,22 +441,22 @@
       "id": "learn.wwl.understand-azure-databricks-integrations#3",
       "module": "learn.wwl.understand-azure-databricks-integrations",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What is the primary advantage of connecting Power BI Desktop to a Databricks SQL warehouse instead of a cluster?",
+      "text": "Planners enter forecast adjustments in a form, and approval starts an existing Databricks job. Which description explains the platform roles?",
       "choices": [
         {
-          "text": "SQL warehouses support more data formats than clusters",
+          "text": "Power Automate provides the form, and Power BI connects approval to processing.",
           "correct": false,
-          "explanation": "Incorrect. The data format support is the same. The main advantage is related to performance and scaling."
+          "explanation": "Power Automate connects events to actions. Power BI supplies reporting rather than the approval-to-job workflow."
         },
         {
-          "text": "SQL warehouses provide optimized query performance and built-in serverless scaling",
+          "text": "Power BI provides the form, and Power Apps connects approval to processing.",
+          "correct": false,
+          "explanation": "Power BI is the reporting component. A business data-entry interface and an automated process serve different roles."
+        },
+        {
+          "text": "Power Apps provides the form, and Power Automate connects approval to processing.",
           "correct": true,
-          "explanation": "Correct. SQL warehouses are specifically designed for analytical queries with optimized performance and automatic scaling capabilities."
-        },
-        {
-          "text": "SQL warehouses are less expensive than clusters",
-          "correct": false,
-          "explanation": "Incorrect. While cost may vary based on configuration, the primary advantage is performance optimization for queries."
+          "explanation": "Power Apps supplies the business interface, Power Automate links the event to an action, and Databricks performs the processing workload."
         }
       ],
       "multi": false
@@ -417,22 +465,22 @@
       "id": "learn.wwl.understand-azure-databricks-integrations#4",
       "module": "learn.wwl.understand-azure-databricks-integrations",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "How does the Databricks extension for Visual Studio Code enable debugging of code running on remote clusters?",
+      "text": "The retailer's Copilot Studio and Foundry agents both use curated Genie analytics. Which concept does this illustrate?",
       "choices": [
         {
-          "text": "By downloading all data to the local machine for processing",
+          "text": "Each conversation platform requires its own separate copy of the sales tables.",
           "correct": false,
-          "explanation": "Incorrect. The extension doesn't download data locally for processing."
+          "explanation": "Using a different agent host doesn't inherently require a separate copy of the underlying Databricks data."
         },
         {
-          "text": "By using Databricks Connect to create a direct connection between the local Python environment and the remote cluster",
+          "text": "Different agent experiences can reuse the same underlying analytical capability.",
           "correct": true,
-          "explanation": "Correct. Databricks Connect creates a direct connection that allows the Python debugger in Visual Studio Code to control execution on the cluster, enabling breakpoints and variable inspection."
+          "explanation": "Genie provides analytics as a tool, while the platform hosting each agent manages its conversational experience."
         },
         {
-          "text": "By converting all Spark code to local pandas operations",
+          "text": "The conversation platform takes over the source system's data access permissions.",
           "correct": false,
-          "explanation": "Incorrect. The code continues to run on Azure Databricks compute using Spark APIs."
+          "explanation": "A tool integration doesn't remove source authorization. Databricks still evaluates the identity making the data request."
         }
       ],
       "multi": false
@@ -441,46 +489,22 @@
       "id": "learn.wwl.understand-azure-databricks-integrations#5",
       "module": "learn.wwl.understand-azure-databricks-integrations",
       "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "What protocol does Microsoft Foundry use to connect AI agents with Azure Databricks Genie spaces?",
+      "text": "The governance team wants to understand which datasets depend on the retailer's sales totals. Which capability addresses this need?",
       "choices": [
         {
-          "text": "GraphQL",
-          "correct": false,
-          "explanation": "Incorrect. The integration uses a different protocol designed for AI agent communication."
-        },
-        {
-          "text": "Model Context Protocol (MCP)",
+          "text": "Data lineage showing relationships between source and derived assets.",
           "correct": true,
-          "explanation": "Correct. The integration uses Model Context Protocol (MCP), an open standard that defines how AI agents communicate with external tools and data sources."
+          "explanation": "Lineage describes dependencies and supports impact analysis when source data changes."
         },
         {
-          "text": "REST API",
+          "text": "Query permissions showing which users can read the sales rows.",
           "correct": false,
-          "explanation": "Incorrect. While REST APIs may be involved, the specific protocol for this integration is MCP."
-        }
-      ],
-      "multi": false
-    },
-    {
-      "id": "learn.wwl.understand-azure-databricks-integrations#6",
-      "module": "learn.wwl.understand-azure-databricks-integrations",
-      "learningPath": "learn.wwl.azure-databricks-data-engineer-setup-configure-environment",
-      "text": "When connecting Power Platform to Azure Databricks, which compute resource type should be used?",
-      "choices": [
-        {
-          "text": "All-purpose clusters",
-          "correct": false,
-          "explanation": "Incorrect. Power Platform requires a specific type of compute resource optimized for analytical workloads."
+          "explanation": "Query permissions govern data access, not the relationships between source and derived datasets."
         },
         {
-          "text": "Job clusters",
+          "text": "Catalog descriptions showing the names and owners of the tables.",
           "correct": false,
-          "explanation": "Incorrect. Job clusters aren't the required compute type for Power Platform connections."
-        },
-        {
-          "text": "SQL warehouses",
-          "correct": true,
-          "explanation": "Correct. The Power Platform connector requires SQL warehouses because they provide optimized query performance and serverless scaling for analytical workloads."
+          "explanation": "Names and ownership support discovery. They don't by themselves describe dependencies between datasets."
         }
       ],
       "multi": false

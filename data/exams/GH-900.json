@@ -2,7 +2,7 @@
   "exam": "GH-900",
   "course": "GH-900T00",
   "title": "GitHub Foundations",
-  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "generatedAt": "2026-12-07T17:09:50.112Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -608,9 +608,9 @@
           "explanation": "GitHub Copilot is an AI pair programmer that you can use to get suggestions for whole lines or entire functions right inside your editor."
         },
         {
-          "text": "GitHub Copilot is OpenAI Codex, a new AI system that OpenAI created.",
+          "text": "GitHub Copilot is a single AI model that OpenAI created.",
           "correct": false,
-          "explanation": "GitHub Copilot is powered by OpenAI Codex, a new AI system that OpenAI created."
+          "explanation": "GitHub Copilot supports multiple AI models from providers such as OpenAI, Anthropic, and Google."
         },
         {
           "text": "GitHub Copilot is a JavaScript public repository and is one of the best-supported languages.",
@@ -637,12 +637,12 @@
           "explanation": "Although GitHub Copilot supports VS Code and Visual Studio, the platform supports more than just these two IDEs."
         },
         {
-          "text": "GitHub.com, VS Code, Visual Studio, Neovim, and JetBrains",
+          "text": "GitHub.com, VS Code, Visual Studio, JetBrains, Eclipse, Xcode, and Neovim",
           "correct": false,
           "explanation": "Although GitHub.com is supported, it doesn't need an extension."
         },
         {
-          "text": "VS Code, Visual Studio, Neovim, and JetBrains",
+          "text": "VS Code, Visual Studio, JetBrains, Eclipse, Xcode, and Neovim",
           "correct": true,
           "explanation": "Correct! All of the listed IDEs have supported GitHub extensions."
         }

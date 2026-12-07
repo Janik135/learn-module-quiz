@@ -2,7 +2,7 @@
   "exam": "DP-300",
   "course": "DP-300T00",
   "title": "Implement scalable database solutions using Azure SQL",
-  "generatedAt": "2026-11-30T10:18:51.214Z",
+  "generatedAt": "2026-12-07T17:09:50.112Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -323,7 +323,7 @@
           "explanation": "Incorrect. Azure SQL Database Hyperscale is the only option that supports 50 TB of data."
         },
         {
-          "text": "Serverless",
+          "text": "General Purpose serverless",
           "correct": false,
           "explanation": "Incorrect. Azure SQL Database Hyperscale is the only option that supports 50 TB of data."
         },
@@ -363,22 +363,22 @@
       "id": "learn.wwl.deploy-paas-solutions-with-azure-sql#4",
       "module": "learn.wwl.deploy-paas-solutions-with-azure-sql",
       "learningPath": "learn.wwl.plan-implement-data-platform-resources",
-      "text": "How often do differential backups occur with Azure SQL managed instance?",
+      "text": "How often do differential backups occur with Azure SQL Managed Instance?",
       "choices": [
         {
           "text": "Every 1 hour",
           "correct": false,
-          "explanation": "Incorrect. With Azure SQL managed instance, differential backups occur every 12 hours."
+          "explanation": "Incorrect. With Azure SQL Managed Instance, differential backups occur every 12 or 24 hours."
         },
         {
-          "text": "Every 12 hours",
+          "text": "Every 12 or 24 hours",
           "correct": true,
-          "explanation": "Correct. With Azure SQL managed instance, differential backups occur every 12 hours."
+          "explanation": "Correct. With Azure SQL Managed Instance, differential backups occur every 12 or 24 hours."
         },
         {
-          "text": "Every 24 hours",
+          "text": "Every 48 hours",
           "correct": false,
-          "explanation": "Incorrect. With Azure SQL managed instance, differential backups occur every 12 hours."
+          "explanation": "Incorrect. With Azure SQL Managed Instance, differential backups occur every 12 or 24 hours."
         }
       ],
       "multi": false
@@ -515,14 +515,14 @@
           "explanation": "Correct. The primary use case for the Log Replay Service for Azure SQL Managed Instance is to migrate databases from on-premises SQL Servers or virtual machines to Azure SQL Managed Instance with minimal downtime. It's useful in cases when more control is needed, when there exists little tolerance for downtime, or when Azure Data Migration Service can't be used."
         },
         {
-          "text": "To migrate data from other cloud providers to Azure SQL Managed Instance",
+          "text": "To migrate non-SQL Server databases from other cloud providers to Azure SQL Managed Instance",
           "correct": false,
-          "explanation": "Incorrect. The Log Replay Service is designed to enable custom migrations of databases from SQL Servers on-premises, or in a virtual machine, to SQL Managed Instance in Azure. It doesn't support migrations from other cloud providers."
+          "explanation": "Incorrect. Log Replay Service migrates SQL Server databases, including SQL Server hosted by other cloud providers. It doesn't migrate databases from other database engines."
         },
         {
           "text": "To migrate data from Azure SQL Database to Azure SQL Managed Instance",
           "correct": false,
-          "explanation": "Incorrect. The Log Replay Service is designed to enable custom migrations of databases from SQL Servers 2008 through 2019 on-premises, or in a virtual machine, to SQL Managed Instance in the cloud. It doesn't support migrations from Azure SQL Database to Azure SQL Managed Instance."
+          "explanation": "Incorrect. Log Replay Service migrates databases from SQL Server 2008 and later, hosted on-premises or in virtual machines. It doesn't support migrations from Azure SQL Database to Azure SQL Managed Instance."
         }
       ],
       "multi": false
@@ -656,7 +656,7 @@
         {
           "text": "Ownership chaining",
           "correct": true,
-          "explanation": "Correct. Ownership chaining effectively gives the user temporary access to the objects called by the procedure."
+          "explanation": "Correct. An unbroken ownership chain skips permission checks on referenced objects that have the same owner as the procedure."
         },
         {
           "text": "Principle of least privilege",
@@ -675,17 +675,17 @@
       "id": "learn.wwl.protect-data-transit-at-rest#1",
       "module": "learn.wwl.protect-data-transit-at-rest",
       "learningPath": "learn.wwl.implement-secure-environment-database-service",
-      "text": "Which security object is required in order to enable transparent data encryption?",
+      "text": "Which object protects the server certificate's private key when configuring certificate-based transparent data encryption in SQL Server?",
       "choices": [
         {
           "text": "Credential",
           "correct": false,
-          "explanation": "Incorrect. A credential isn't used with TDE."
+          "explanation": "Incorrect. A credential doesn't encrypt the server certificate's private key."
         },
         {
           "text": "Master Key",
           "correct": true,
-          "explanation": "Correct. A master key is required in order to encrypt databases."
+          "explanation": "Correct. The database master key in master protects the server certificate's private key."
         },
         {
           "text": "User",
@@ -714,7 +714,7 @@
         {
           "text": "Transparent Data Encryption",
           "correct": false,
-          "explanation": "Incorrect. TDE doesn't encrypt the data in the tables."
+          "explanation": "Incorrect. TDE encrypts data at rest but decrypts it when read into memory, so authorized users can still query it."
         }
       ],
       "multi": false
@@ -723,7 +723,7 @@
       "id": "learn.wwl.protect-data-transit-at-rest#3",
       "module": "learn.wwl.protect-data-transit-at-rest",
       "learningPath": "learn.wwl.implement-secure-environment-database-service",
-      "text": "Which TLS version offers the most secure option for encryption?",
+      "text": "Which of the following TLS versions offers the most secure option for encryption?",
       "choices": [
         {
           "text": "TLS 1.1 version",
@@ -738,7 +738,7 @@
         {
           "text": "TLS 1.2 version",
           "correct": true,
-          "explanation": "Correct. TLS 1.2 version is the most secure TLS version."
+          "explanation": "Correct. TLS 1.2 is the most secure of the listed versions. TLS 1.3 provides additional security where supported."
         }
       ],
       "multi": false
@@ -810,7 +810,7 @@
         {
           "text": "In the sys.all_columns catalog view",
           "correct": false,
-          "explanation": "Incorrect. This view does contain classification."
+          "explanation": "Incorrect. This view doesn't contain sensitivity classification metadata."
         }
       ],
       "multi": false
@@ -949,7 +949,7 @@
         {
           "text": "Azure Monitor",
           "correct": false,
-          "explanation": "Incorrect. Azure Monitor doesn't include data from within the VM resource."
+          "explanation": "Incorrect. Azure Monitor platform metrics don't report SQL Server database file sizes."
         },
         {
           "text": "Database watcher",
@@ -1021,7 +1021,7 @@
         {
           "text": "Write IOPs",
           "correct": true,
-          "explanation": "Correct. Resource governor doesn't control write IOPs."
+          "explanation": "Correct. Resource Governor can limit physical read and write IOPS per volume for a resource pool."
         },
         {
           "text": "Recompilation",
@@ -1043,9 +1043,9 @@
           "explanation": "Correct. The resource provider configures your storage pool."
         },
         {
-          "text": "Availability Groups",
+          "text": "Automatic index tuning",
           "correct": false,
-          "explanation": "Incorrect. The provider doesn't configure this option."
+          "explanation": "Incorrect. The extension doesn't provide Azure SQL Database automatic index tuning for SQL Server on a VM."
         },
         {
           "text": "Maintenance plan",
@@ -1083,22 +1083,22 @@
       "id": "learn.wwl.configure-databases-for-optimal-performance#2",
       "module": "learn.wwl.configure-databases-for-optimal-performance",
       "learningPath": "learn.wwl.monitor-optimize-operational-resources-sql-server",
-      "text": "Which statistics option allows statistics to be updated while a query executes against the object the statistics are based on?",
+      "text": "Which statistics option lets a query compile with existing statistics while an automatic statistics update runs in the background?",
       "choices": [
         {
           "text": "Auto Create Incremental Statistics",
           "correct": false,
-          "explanation": "Incorrect. With this option, update of statistics will be blocked by query execution."
+          "explanation": "Incorrect. Incremental statistics maintain statistics at the partition level; they don't enable background statistics updates."
         },
         {
           "text": "Auto Create Statistics",
           "correct": false,
-          "explanation": "Incorrect. With this option, update of statistics will be blocked by query execution."
+          "explanation": "Incorrect. Auto Create Statistics controls creation of missing single-column statistics, not background updates."
         },
         {
           "text": "Auto Update Statistics Asynchronously",
           "correct": true,
-          "explanation": "Correct. The 'Auto Update Statistics Asynchronously' option allows for statistics to be updated during query execution."
+          "explanation": "Correct. With asynchronous updates, the query compiles using existing statistics while a background request updates them."
         }
       ],
       "multi": false
@@ -1115,14 +1115,14 @@
           "explanation": "Correct. This DMV shows the recommendations and the status."
         },
         {
-          "text": "sys.dm_db_automatic_tuning_options",
+          "text": "sys.database_automatic_tuning_options",
           "correct": false,
           "explanation": "Incorrect. This catalog view shows the configuration of the feature."
         },
         {
           "text": "sys.query_store_query",
           "correct": false,
-          "explanation": "Incorrect. This DMV will just show the history of query executions."
+          "explanation": "Incorrect. This catalog view contains query metadata, not automatic tuning recommendation status."
         }
       ],
       "multi": false
@@ -1131,12 +1131,12 @@
       "id": "learn.wwl.configure-databases-for-optimal-performance#4",
       "module": "learn.wwl.configure-databases-for-optimal-performance",
       "learningPath": "learn.wwl.monitor-optimize-operational-resources-sql-server",
-      "text": "Which component of resource governor allows you to configure limits on system resources?",
+      "text": "Which Resource Governor component represents a pool of CPU, memory, and physical I/O resources?",
       "choices": [
         {
           "text": "Workload groups",
           "correct": false,
-          "explanation": "Incorrect. Workload groups or just an organization role, and don't get assigned resources."
+          "explanation": "Incorrect. Workload groups group session requests and associate them with a resource pool; they can also define request-level policies."
         },
         {
           "text": "Classifier functions",
@@ -1275,22 +1275,22 @@
       "id": "learn.wwl.explore-performance-based-design#2",
       "module": "learn.wwl.explore-performance-based-design",
       "learningPath": "learn.wwl.optimize-query-performance-sql-server",
-      "text": "What is the minimum number of rows you need to bulk insert into a columnstore index?",
+      "text": "What is the minimum bulk-load batch size that can load directly into a compressed rowgroup in a clustered columnstore index?",
       "choices": [
         {
           "text": "102,400",
           "correct": true,
-          "explanation": "That's correct. 102,400 is the minimum number of rows to bulk insert into a columnstore index, fewer rows will use a normal insert operation."
+          "explanation": "That's correct. A batch of at least 102,400 rows can load directly into a compressed rowgroup. Smaller batches load into delta rowgroups."
         },
         {
           "text": "1,000,000",
           "correct": false,
-          "explanation": "That's incorrect. While this row count would be bulk inserted, it's well above the minimum."
+          "explanation": "That's incorrect. This batch can load directly into a compressed rowgroup, but it's larger than the minimum."
         },
         {
           "text": "1000",
           "correct": false,
-          "explanation": "That's incorrect. This row count wouldn't be bulk loaded."
+          "explanation": "That's incorrect. A bulk-load batch this small goes to a delta rowgroup rather than directly to a compressed rowgroup."
         }
       ],
       "multi": false
@@ -1477,7 +1477,7 @@
         {
           "text": "az sql server create",
           "correct": true,
-          "explanation": "Correct. `az sql server create` creates a SQL Database."
+          "explanation": "Correct. `az sql server create` creates a logical server for Azure SQL Database."
         },
         {
           "text": "az sql db create",
@@ -1731,7 +1731,7 @@
       "id": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr#1",
       "module": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr",
       "learningPath": "learn.wwl.plan-implement-ha-dr-environment",
-      "text": "What component in Azure needs to be configured for the listener in an AG to work properly?",
+      "text": "What Azure component routes client connections to a virtual network name AG listener in a single-subnet deployment without a DNN?",
       "choices": [
         {
           "text": "The NIC",
@@ -1746,7 +1746,7 @@
         {
           "text": "A load balancer",
           "correct": true,
-          "explanation": "Correct. The listener requires the creation of an Azure load balancer and has some other configuration in the WSFC related to the load balancer."
+          "explanation": "Correct. A single-subnet deployment using a virtual network name listener requires an Azure Standard Load Balancer and associated WSFC configuration. Multi-subnet and supported DNN deployments don't require a load balancer."
         }
       ],
       "multi": false
@@ -1755,22 +1755,22 @@
       "id": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr#2",
       "module": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr",
       "learningPath": "learn.wwl.plan-implement-ha-dr-environment",
-      "text": "What tool can be used to create a WSFC in Azure for AGs and FCIs?",
+      "text": "Which PowerShell cmdlet creates a WSFC with explicit static IP addresses?",
       "choices": [
         {
-          "text": "Wizard in Failover Cluster Manager",
+          "text": "Install-WindowsFeature",
           "correct": false,
-          "explanation": "Incorrect. The Failover Cluster feature can be enabled using Server Manager, or via PowerShell."
+          "explanation": "Incorrect. Install-WindowsFeature enables the Failover Clustering feature but doesn't create the cluster."
         },
         {
-          "text": "PowerShell",
+          "text": "New-Cluster",
           "correct": true,
-          "explanation": "Correct. The Failover Cluster feature can be created using Server Manager, or via PowerShell."
+          "explanation": "Correct. The New-Cluster PowerShell cmdlet creates the WSFC and accepts explicit static IP addresses."
         },
         {
-          "text": "WMI",
+          "text": "Test-Cluster",
           "correct": false,
-          "explanation": "Incorrect. The Failover Cluster feature can be enabled using Server Manager, or via PowerShell."
+          "explanation": "Incorrect. Test-Cluster validates a cluster configuration but doesn't create the cluster."
         }
       ],
       "multi": false
@@ -1803,17 +1803,17 @@
       "id": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr#4",
       "module": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr",
       "learningPath": "learn.wwl.plan-implement-ha-dr-environment",
-      "text": "What feature creates a replica of the database in another region that is asynchronously kept up to date?",
+      "text": "Which Azure SQL Database feature configures asynchronous replication for an individual database without providing a failover-group listener?",
       "choices": [
         {
           "text": "Failover group",
           "correct": false,
-          "explanation": "Incorrect. Active geo-replication creates a replica of the database in another region that is asynchronously kept up to date."
+          "explanation": "Incorrect. A failover group manages replication and failover for a group of databases and provides listener endpoints."
         },
         {
           "text": "Secondary replica that is readable",
           "correct": false,
-          "explanation": "Incorrect. Active geo-replication creates a replica of the database in another region that is asynchronously kept up to date."
+          "explanation": "Incorrect. A readable secondary is a replica, not the feature that configures the replication relationship."
         },
         {
           "text": "Active geo-replication",
@@ -1827,7 +1827,7 @@
       "id": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr#5",
       "module": "learn.wwl.explore-iaas-paas-platform-tools-for-ha-dr",
       "learningPath": "learn.wwl.plan-implement-ha-dr-environment",
-      "text": "What setting for auto-failover groups must be changed to ensure a low RPO?",
+      "text": "Which setting controls the minimum wait before a Microsoft-managed forced failover of a failover group?",
       "choices": [
         {
           "text": "RPOZero",
@@ -1842,7 +1842,7 @@
         {
           "text": "GracePeriodWithDataLossHours",
           "correct": true,
-          "explanation": "Correct. Configuring GracePeriodWithDataLossHours controls how long Azure waits before failing over."
+          "explanation": "Correct. GracePeriodWithDataLossHours sets the minimum wait before Azure initiates a Microsoft-managed forced failover. It doesn't guarantee a particular RPO."
         }
       ],
       "multi": false
@@ -1875,22 +1875,22 @@
       "id": "learn.wwl.backup-restore-databases#2",
       "module": "learn.wwl.backup-restore-databases",
       "learningPath": "learn.wwl.plan-implement-ha-dr-environment",
-      "text": "What is the default redundancy option for Azure SQL databases?",
+      "text": "What is the default backup storage redundancy for an Azure SQL database created with the Production workload environment?",
       "choices": [
         {
           "text": "Locally redundant backup storage (LRS)",
           "correct": false,
-          "explanation": "Incorrect. Locally redundant backup storage isn't the default redundancy option for Azure SQL databases."
+          "explanation": "Incorrect. The Development workload environment selects locally redundant backup storage, but the Production environment defaults to geo-redundant storage."
         },
         {
           "text": "Zone-redundant backup storage (ZRS)",
           "correct": false,
-          "explanation": "Incorrect. Zone-redundant backup storage isn't the default redundancy option for Azure SQL databases."
+          "explanation": "Incorrect. The Production workload environment defaults to geo-redundant backup storage, not zone-redundant storage."
         },
         {
           "text": "Geo-redundant backup storage",
           "correct": true,
-          "explanation": "Correct. Geo-redundant backup storage is the default redundancy option for Azure SQL databases."
+          "explanation": "Correct. The Production workload environment selects geo-redundant backup storage by default."
         }
       ],
       "multi": false
