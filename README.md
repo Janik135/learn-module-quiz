@@ -36,11 +36,18 @@ npm run check                    # unit tests, data validation, E2E tests
 A GitHub Actions workflow does this weekly and deploys `app/` to GitHub Pages when everything passes.
 
 ## Contributing
-Read [AGENTS.md](AGENTS.md) first. It lists the constraints, the commands and links to
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DATA.md](docs/DATA.md).
-Each feature in `feature_list.json` has a verification command. Pull requests run `npm run check`
-(`.github/workflows/ci.yml`), and it must pass before a pull request can be merged.
-`DECISIONS.md` records why things are the way they are.
+Read [AGENTS.md](AGENTS.md) first. It lists the constraints and the commands.
+
+| File | What it's for |
+|---|---|
+| [AGENTS.md](AGENTS.md) | Constraints, commands and the session routine (for people and AI coding agents) |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Module layout and data flow; read before changing code |
+| [docs/DATA.md](docs/DATA.md) | Data layout, import pipeline, coverage limits, failure policy |
+| [DECISIONS.md](DECISIONS.md) | Why things are the way they are |
+| [PROGRESS.md](PROGRESS.md) | Current state, known issues and ideas |
+| [feature_list.json](feature_list.json) | Every feature with its verification command; `npm run features` runs them |
+| [.github/workflows/ci.yml](.github/workflows/ci.yml) | Runs `npm run check` on pull requests; it must pass before merging |
+| [.github/workflows/pages.yml](.github/workflows/pages.yml) | Weekly data refresh, checks and GitHub Pages deploy |
 
 ## Attribution
 Questions and explanations are from [Microsoft Learn](https://learn.microsoft.com/training/)
