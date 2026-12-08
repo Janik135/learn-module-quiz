@@ -7,7 +7,6 @@
   `data/exams/index.json`. Exams without public module assessments are left out (see `docs/DATA.md`).
 
 ## Known issues
-- GitHub warns that the v4 actions run on Node 20, which is deprecated; bump them when newer major versions are out.
 - One E2E failure was seen once in a full run and could not be reproduced. If it recurs, run
   `npx playwright test --repeat-each=3` and look at the trace.
 

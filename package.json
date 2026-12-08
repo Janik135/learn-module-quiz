@@ -5,7 +5,7 @@
   "description": "Shuffled practice quizzes built from the Microsoft Learn module assessments of each certification exam's learning paths.",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "setup": "npm install",

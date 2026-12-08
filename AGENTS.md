@@ -12,7 +12,7 @@ CC BY 4.0 repo `MicrosoftDocs/learn`. The app is a static page: `app/index.html`
 - WIP=1: one feature `active` in `feature_list.json`. Never set `passing` by hand.
 
 ## Commands
-- Setup: `npm run setup` (Node >= 20; E2E uses the installed Microsoft Edge)
+- Setup: `npm run setup` (Node >= 22; E2E uses the installed Microsoft Edge)
 - Unit tests: `npm test` · E2E tests: `npm run e2e` · Data check: `npm run validate`
 - Full verification: `npm run check`
 - Feature gate: `npm run features` (runs each feature's verification, updates states)
