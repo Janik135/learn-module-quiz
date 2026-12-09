@@ -51,3 +51,10 @@
   deploy keys may bypass it. GitHub does not allow the Actions app as a bypass actor on personal repos, so
   `pages.yml` pushes the weekly data commit with a write deploy key (secret `DEPLOY_KEY`) and `[skip ci]`.
   Pull requests from forks get no secrets, so the key is only available to runs on `main`.
+
+## 2026-12-09: Dependabot, monthly and grouped
+- `.github/dependabot.yml` opens one PR per month for GitHub Actions and one for npm. Each runs `ci.yml`,
+  so the 26 E2E tests check every update; merge by hand once `test` is green. No auto-merge: one or two
+  PRs a month don't justify a workflow with write access.
+- Security alerts and security update PRs are enabled in the repo settings, so known vulnerabilities do
+  not wait for the monthly run.
