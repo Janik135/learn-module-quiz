@@ -1,6 +1,6 @@
 // Static checks for .github/workflows/pages.yml (F12). Every failure says how to fix it.
 import { readFileSync } from 'node:fs';
-import yaml from 'js-yaml';
+import { load as loadYaml } from 'js-yaml';
 
 const FILE = '.github/workflows/pages.yml';
 const errors = [];
@@ -8,7 +8,7 @@ const fail = (msg) => errors.push(msg);
 
 let wf;
 try {
-  wf = yaml.load(readFileSync(FILE, 'utf8'));
+  wf = loadYaml(readFileSync(FILE, 'utf8'));
 } catch (e) {
   console.error(`ERROR: cannot parse ${FILE}: ${e.message}`);
   process.exit(1);
@@ -64,7 +64,7 @@ const CI_FILE = '.github/workflows/ci.yml';
 const ciErrors = [];
 let ci;
 try {
-  ci = yaml.load(readFileSync(CI_FILE, 'utf8'));
+  ci = loadYaml(readFileSync(CI_FILE, 'utf8'));
 } catch (e) {
   ciErrors.push(`cannot read or parse: ${e.message}. FIX: restore ${CI_FILE}.`);
 }

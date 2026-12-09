@@ -1,6 +1,6 @@
 // Pure parsing helpers for the import pipeline. No network, no file I/O.
 // See docs/DATA.md for the pipeline these functions implement.
-import yaml from 'js-yaml';
+import { load as loadYaml } from 'js-yaml';
 
 export const RAW_BASE = 'https://raw.githubusercontent.com/MicrosoftDocs/learn/main';
 
@@ -107,7 +107,7 @@ const str = (v) => (v == null ? '' : String(v).trim());
 
 /** Parse a knowledge-check unit YAML into normalized questions (schema: docs/DATA.md). */
 export function parseKnowledgeCheckYaml(text, { module, learningPath }) {
-  const doc = yaml.load(text);
+  const doc = loadYaml(text);
   const raw = doc?.quiz?.questions;
   if (!Array.isArray(raw) || raw.length === 0) {
     throw new Error(`no quiz.questions in knowledge-check YAML for module '${module}'`);
