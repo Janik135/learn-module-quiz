@@ -329,7 +329,11 @@
     var btn = app.querySelector('[data-testid=practice-mistakes]');
     if (btn) btn.onclick = function () { startQuiz('ids:' + loadMistakes().join(','), 0); };
     var clear = app.querySelector('[data-testid=clear-mistakes]');
-    if (clear) clear.onclick = function () { saveMistakes([]); renderStart(); };
+    if (clear) clear.onclick = function () {
+      if (!window.confirm('Clear all saved ' + DATA.exam + ' mistakes?')) return;
+      saveMistakes([]);
+      renderStart();
+    };
   }
 
   function finish() {
