@@ -72,6 +72,18 @@
       "behavior": "A GitHub Actions workflow refreshes the data weekly (and on demand), runs npm run check, and deploys app/ to GitHub Pages only if the check passes. Pull requests run npm run check read-only (ci.yml, job `test`), which the main branch ruleset requires before merging.",
       "verification": "node scripts/check-workflow.mjs",
       "state": "passing"
+    },
+    {
+      "id": "F13",
+      "behavior": "An unfinished quiz is saved per exam after every answer. 'Start page' leaves the quiz, and the start page offers to continue it at the first unanswered question with score and order intact, also after a reload. Questions that changed since then are removed with a note. Finishing a quiz clears it.",
+      "verification": "node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/continue.spec.mjs",
+      "state": "passing"
+    },
+    {
+      "id": "F14",
+      "behavior": "'Back' shows earlier questions read-only with the given answer, the correct answer and the explanations; 'Next question' returns to the current question. Reviewing does not change the score or the saved mistakes.",
+      "verification": "npx playwright test tests/e2e/back.spec.mjs",
+      "state": "not_started"
     }
   ]
 }

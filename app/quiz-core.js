@@ -112,6 +112,58 @@
     return out;
   }
 
+  /** Short hash of what a saved answer depends on: the text, the choices and which are correct. */
+  function fingerprint(question) {
+    var s = JSON.stringify([question.text, question.choices.map(function (c) { return [c.text, !!c.correct]; })]);
+    var h = 0x811c9dc5; // FNV-1a, 32 bit
+    for (var i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 0x01000193);
+    return (h >>> 0).toString(36);
+  }
+
+  /** JSON-safe form of a session. Holds ids and fingerprints, not the question texts. */
+  function serializeSession(session) {
+    return {
+      v: 1,
+      items: session.items.map(function (i) {
+        return { id: i.question.id, fp: fingerprint(i.question), order: i.order, selected: i.answer ? i.answer.selected : null };
+      }),
+    };
+  }
+
+  /**
+   * Rebuilds a saved session from the current questions, at the first unanswered one (index equals
+   * items.length when all are answered). Ids are positions within a module, so a refresh can move
+   * a question: the fingerprint decides. Questions that no longer exist unchanged are dropped.
+   * Returns { session, dropped }, or null when the data is unusable or no question is left.
+   */
+  function restoreSession(saved, questions) {
+    if (!saved || saved.v !== 1 || !Array.isArray(saved.items)) return null;
+    var byId = {}, byPrint = {};
+    questions.forEach(function (q) {
+      var fp = fingerprint(q);
+      byId[q.id] = { question: q, fp: fp };
+      if (!byPrint[fp]) byPrint[fp] = q;
+    });
+    var items = [];
+    saved.items.forEach(function (s) {
+      if (!s || !Array.isArray(s.order)) return;
+      var same = byId[s.id] && byId[s.id].fp === s.fp;
+      var question = same ? byId[s.id].question : byPrint[s.fp];
+      if (!question) return;
+      items.push({
+        question: question,
+        order: s.order,
+        answer: Array.isArray(s.selected) ? { selected: s.selected, correct: isCorrect(question, s.selected) } : null,
+      });
+    });
+    if (!items.length) return null;
+    var index = items.findIndex(function (i) { return !i.answer; });
+    return {
+      session: { items: items, index: index < 0 ? items.length : index },
+      dropped: saved.items.length - items.length,
+    };
+  }
+
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -137,7 +189,7 @@
   return {
     rng: rng, shuffle: shuffle, createSession: createSession,
     isCorrect: isCorrect, answer: answer, next: next, summarize: summarize, selectPool: selectPool,
-    updateMistakes: updateMistakes,
+    updateMistakes: updateMistakes, serializeSession: serializeSession, restoreSession: restoreSession,
     escapeHtml: escapeHtml, renderInline: renderInline,
   };
 });

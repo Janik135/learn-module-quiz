@@ -120,3 +120,65 @@ test('updateMistakes adds wrong answers once, removes fixed ones, drops unknown 
   assert.deepEqual(m, ['b']);
   assert.deepEqual(QuizCore.updateMistakes(['gone', 'b'], 'c', false, ['b', 'c']), ['b', 'c']);
 });
+
+// --- F13: save and restore --------------------------------------------------
+/** A 4-question session with the first two answered (right, wrong), after a JSON round trip. */
+function savedQuiz() {
+  const qs = ['a', 'b', 'c', 'd'].map((id) => q(id));
+  const s = createSession(qs, { random: rng(5) });
+  QuizCore.answer(s, [0]); QuizCore.next(s);
+  QuizCore.answer(s, [1]);
+  return { qs, s, saved: JSON.parse(JSON.stringify(QuizCore.serializeSession(s))) };
+}
+const itemIds = (s) => s.items.map((i) => i.question.id);
+
+test('a restored session keeps order, choices and answers, and resumes at the first unanswered question', () => {
+  const { qs, s, saved } = savedQuiz();
+  const r = QuizCore.restoreSession(saved, qs);
+  assert.equal(r.dropped, 0);
+  assert.equal(r.session.index, 2);
+  assert.deepEqual(itemIds(r.session), itemIds(s));
+  assert.deepEqual(r.session.items.map((i) => i.order), s.items.map((i) => i.order));
+  assert.deepEqual(r.session.items.map((i) => i.answer), s.items.map((i) => i.answer));
+});
+
+test('restoring drops questions whose text, choices or correct answer changed', () => {
+  const { qs, s, saved } = savedQuiz();
+  const [first, , third] = itemIds(s);
+  const edited = qs.map((x) => {
+    if (x.id === first) return { ...x, text: 'new text' };
+    if (x.id === third) return { ...x, choices: x.choices.map((c, i) => ({ ...c, correct: i === 2 })) };
+    return x;
+  });
+  const r = QuizCore.restoreSession(saved, edited);
+  assert.equal(r.dropped, 2);
+  assert.deepEqual(itemIds(r.session), itemIds(s).filter((id) => id !== first && id !== third));
+  assert.equal(r.session.index, 1);
+});
+
+test('restoring follows a question that moved to another id, and ignores changed explanations', () => {
+  const { qs, s, saved } = savedQuiz();
+  const moved = qs.map((x, i) => ({
+    ...qs[(i + 1) % qs.length], id: x.id,
+    choices: qs[(i + 1) % qs.length].choices.map((c) => ({ ...c, explanation: 'reworded' })),
+  }));
+  const r = QuizCore.restoreSession(saved, moved);
+  assert.equal(r.dropped, 0);
+  assert.deepEqual(r.session.items.map((i) => i.question.text), s.items.map((i) => i.question.text));
+});
+
+test('a fully answered session restores past its last question', () => {
+  const qs = [q('a')];
+  const s = createSession(qs, { random: rng(1) });
+  QuizCore.answer(s, [0]);
+  const r = QuizCore.restoreSession(QuizCore.serializeSession(s), qs);
+  assert.equal(r.session.index, 1);
+});
+
+test('restoring returns null for unusable data or when no question is left', () => {
+  const { qs, saved } = savedQuiz();
+  for (const bad of [null, {}, [], { v: 99, items: saved.items }, { v: 1, items: [null] }, { v: 1, items: 'x' }]) {
+    assert.equal(QuizCore.restoreSession(bad, qs), null);
+  }
+  assert.equal(QuizCore.restoreSession(saved, []), null);
+});
