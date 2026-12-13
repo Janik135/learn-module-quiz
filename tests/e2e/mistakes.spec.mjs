@@ -46,12 +46,18 @@ test('wrong answers are saved, survive a reload, and correct answers remove them
   await expect(page.getByTestId('question')).toHaveAttribute('data-question-id', second);
 });
 
-test('clear mistakes empties the list', async ({ page }) => {
+test('clear mistakes empties the list after a confirmation', async ({ page }) => {
   await page.goto(appUrl({ seed: 5, count: 1 }));
   await page.getByTestId('start').click();
   await answerCurrent(page, false);
   await page.getByTestId('restart').click();
   await expect(page.getByTestId('mistakes-count')).toHaveText('1');
+
+  page.once('dialog', (d) => d.dismiss());
+  await page.getByTestId('clear-mistakes').click();
+  await expect(page.getByTestId('mistakes-count')).toHaveText('1');
+
+  page.once('dialog', (d) => d.accept());
   await page.getByTestId('clear-mistakes').click();
   await expect(page.getByTestId('mistakes-count')).toHaveText('0');
   await expect(page.getByTestId('practice-mistakes')).toBeDisabled();
