@@ -54,7 +54,16 @@
 
 ## 2026-12-09: Dependabot, monthly and grouped
 - `.github/dependabot.yml` opens one PR per month for GitHub Actions and one for npm. Each runs `ci.yml`,
-  so the 26 E2E tests check every update; merge by hand once `test` is green. No auto-merge: one or two
+  so the E2E tests check every update; merge by hand once `test` is green. No auto-merge: one or two
   PRs a month don't justify a workflow with write access.
 - Security alerts and security update PRs are enabled in the repo settings, so known vulnerabilities do
   not wait for the monthly run.
+
+## 2026-12-13: Continue an unfinished quiz, review answers read-only
+- One unfinished quiz per exam in `localStorage`, like the mistakes. It is written with each answer, so
+  opening a new quiz by accident does not lose the saved one.
+- Question ids are positions (`<module uid>#n`), and the weekly refresh can shift them. Each saved question
+  carries a fingerprint of its text, choices and correct answers. A moved question is found again; an edited
+  or removed one is dropped, answered or not, and the start page says how many.
+- "Back" is read-only: the explanations already show the correct answer, so changing an answer would make
+  the score meaningless.

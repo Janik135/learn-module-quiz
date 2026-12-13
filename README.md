@@ -9,6 +9,7 @@ questions** of each exam's official learning paths on Microsoft Learn.
 - Shuffled questions and answers, explanations for every choice, link to the source module
 - Pick an exam, a learning path or a single module, and how many questions
 - Results per learning path; wrong answers are saved so you can practise just your mistakes
+- Leave a quiz at any time and continue it later; go back to review earlier answers
 - Runs entirely in the browser; data refreshed weekly from Microsoft Learn
 
 > These are the knowledge checks from Microsoft Learn modules, not exam questions.

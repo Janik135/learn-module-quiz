@@ -15,13 +15,15 @@ app/index.html
 ## Layers (dependencies point one way)
 1. `src/learn.mjs`: pure parsing helpers for the import (catalog, module page, YAML, exam selection). No I/O.
 2. `scripts/import.mjs`: network + file writes; uses `src/learn.mjs`.
-3. `app/quiz-core.js`: pure quiz logic (seeded shuffle, sessions, grading, scoring, scopes, mistakes).
+3. `app/quiz-core.js`: pure quiz logic (seeded shuffle, sessions, save and restore, grading, scoring, scopes, mistakes).
    UMD-style: global `QuizCore` in the browser, `require()`-able in Node for unit tests.
 4. `app/app.js`: the only file that touches the DOM or `localStorage`.
 
 ## Browser state (localStorage)
 - `learn-quiz.exam`: last selected exam.
 - `learn-quiz.mistakes.<EXAM>`: question ids answered wrong, per exam.
+- `learn-quiz.session.<EXAM>`: the unfinished quiz, per exam: question ids, fingerprints, choice order and answers.
+  Written after every answer, removed on the results screen.
 - `ai200-quiz.mistakes.v1`: legacy single-exam key, migrated to `learn-quiz.mistakes.AI-200` once.
 
 ## URL parameters

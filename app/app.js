@@ -167,8 +167,10 @@
     renderQuestion();
   }
 
-  function renderQuestion() {
-    var item = session.items[session.index];
+  /** Shows question `at` (default: the current one). Answered questions are shown read-only. */
+  function renderQuestion(at) {
+    if (at === undefined) at = session.index;
+    var item = session.items[at];
     var q = item.question;
     var total = session.items.length;
     var type = q.multi ? 'checkbox' : 'radio';
@@ -178,9 +180,9 @@
         '<span><span class="ctext">' + md(q.choices[ci].text) + '</span></span></label>';
     }).join('');
     app.innerHTML =
-      '<div class="meta"><span data-testid="progress">Question ' + (session.index + 1) + ' of ' + total + '</span>' +
+      '<div class="meta"><span data-testid="progress">Question ' + (at + 1) + ' of ' + total + '</span>' +
       '<span class="pill">' + esc(DATA.exam) + ' · ' + esc(pathById[q.learningPath].title) + '</span></div>' +
-      '<div class="bar"><span style="width:' + (100 * session.index / total) + '%"></span></div>' +
+      '<div class="bar"><span style="width:' + (100 * at / total) + '%"></span></div>' +
       '<div class="card" data-testid="question" data-question-id="' + esc(q.id) + '">' +
       '<p class="qtext" data-testid="question-text">' + md(q.text) + '</p>' +
       (q.multi ? '<p class="lead" style="margin:-8px 0 12px">Select all that apply.</p>' : '') +
@@ -189,7 +191,8 @@
       '<div class="actions">' +
       '<button class="primary" data-testid="submit" disabled>Check answer</button>' +
       '<button class="primary" data-testid="next" hidden>' +
-      (session.index === total - 1 ? 'See results' : 'Next question') + '</button>' +
+      (at === total - 1 ? 'See results' : 'Next question') + '</button>' +
+      (at > 0 ? '<button data-testid="back">Back</button>' : '') +
       '<button class="to-start" data-testid="to-start">Start page</button>' +
       '</div>' +
       '<p class="src">Module: <a data-testid="source-link" target="_blank" rel="noopener" href="' +
@@ -200,6 +203,8 @@
     var submit = app.querySelector('[data-testid=submit]');
     var nextBtn = app.querySelector('[data-testid=next]');
     app.querySelector('[data-testid=to-start]').onclick = renderStart;
+    var backBtn = app.querySelector('[data-testid=back]');
+    if (backBtn) backBtn.onclick = function () { renderQuestion(at - 1); window.scrollTo(0, 0); };
     inputs.forEach(function (input) {
       input.onchange = function () {
         submit.disabled = !app.querySelector('input[name=choice]:checked');
@@ -211,13 +216,18 @@
       if (!selected.length) return;
       onAnswered(item, Q.answer(session, selected));
       saveSession();
+      showAnswered();
+    };
+    function showAnswered() {
       showFeedback(item);
       submit.hidden = true;
       nextBtn.hidden = false;
       nextBtn.focus();
-    };
+    }
+    if (item.answer) showAnswered();
     nextBtn.onclick = function () {
-      if (Q.next(session)) renderQuestion();
+      if (at < session.index) renderQuestion(at + 1);
+      else if (Q.next(session)) renderQuestion();
       else finish();
       window.scrollTo(0, 0);
     };
@@ -229,6 +239,7 @@
       var ci = Number(label.dataset.choiceIndex);
       var c = q.choices[ci];
       var picked = item.answer.selected.indexOf(ci) >= 0;
+      label.querySelector('input').checked = picked;
       label.querySelector('input').disabled = true;
       if (c.correct) label.classList.add('correct');
       else if (picked) label.classList.add('wrong');

@@ -83,7 +83,7 @@
       "id": "F14",
       "behavior": "'Back' shows earlier questions read-only with the given answer, the correct answer and the explanations; 'Next question' returns to the current question. Reviewing does not change the score or the saved mistakes.",
       "verification": "npx playwright test tests/e2e/back.spec.mjs",
-      "state": "not_started"
+      "state": "passing"
     }
   ]
 }
