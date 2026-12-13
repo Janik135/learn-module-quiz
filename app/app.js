@@ -113,7 +113,7 @@
       (partial ? ' <span data-testid="coverage">Covers ' + entry.modules + ' of ' + entry.modulesTotal +
         ' modules; the others have no public assessment.</span>' : '') + '</p>' +
       continueCard(saved) +
-      '<div class="card">' +
+      '<div class="card" data-testid="new-quiz-card"><h2>New quiz</h2>' +
       '<div class="field"><label for="exam">Exam</label>' +
       '<select id="exam" data-testid="exam">' + examOptions(DATA.exam) + '</select></div>' +
       '<div class="field"><label for="scope">Questions from</label>' +
@@ -122,7 +122,11 @@
       '<input id="count" data-testid="count" type="number" min="1" style="width:8em">' +
       '<span class="lead" style="margin:0" data-testid="available"></span></div>' +
       '<div class="actions">' +
-      '<button' + (saved ? '' : ' class="primary"') + ' data-testid="start">Start quiz</button>' + mistakesButton() +
+      '<button' + (saved ? '' : ' class="primary"') + ' data-testid="start">Start quiz</button>' +
+      '</div></div>' +
+      '<div class="card" data-testid="mistakes-card"><h2>Mistakes</h2>' +
+      '<p class="hint">Questions you answered wrong in any ' + esc(DATA.exam) + ' quiz. A correct answer removes them.</p>' +
+      '<div class="actions">' + mistakesButton() +
       (loadMistakes().length ? '<button data-testid="clear-mistakes">Clear mistakes</button>' : '') +
       '</div></div>';
 
@@ -149,7 +153,14 @@
     app.querySelector('[data-testid=start]').onclick = function () {
       startQuiz(scopeEl.value, Number(countEl.value));
     };
-    if (saved) app.querySelector('[data-testid=continue]').onclick = function () { continueQuiz(saved.session); };
+    if (saved) {
+      app.querySelector('[data-testid=continue]').onclick = function () { continueQuiz(saved.session); };
+      app.querySelector('[data-testid=discard]').onclick = function () {
+        if (!window.confirm('Discard this unfinished quiz? Your saved mistakes are kept.')) return;
+        store(sessionKey(), null);
+        renderStart();
+      };
+    }
     wireMistakes();
   }
 
@@ -158,6 +169,7 @@
     if (!pool.length) return;
     if (scope.indexOf('ids:') === 0) {
       session = Q.createSession(pool, { random: random });
+      session.practice = true;
       renderQuestion();
       return;
     }
@@ -255,8 +267,9 @@
 
   // --- Unfinished quiz (persisted in localStorage, one per exam) --------------
   // Saved with each answer, so a new quiz replaces the saved one only once it has an answer.
+  // Practicing mistakes is not saved: the mistakes list already holds what is left to do.
   function sessionKey() { return 'learn-quiz.session.' + DATA.exam; }
-  function saveSession() { store(sessionKey(), JSON.stringify(Q.serializeSession(session))); }
+  function saveSession() { if (!session.practice) store(sessionKey(), JSON.stringify(Q.serializeSession(session))); }
   function loadSession() {
     try { return Q.restoreSession(JSON.parse(store(sessionKey())), DATA.questions); } catch (e) { return null; }
   }
@@ -281,7 +294,8 @@
         ' changed on Microsoft Learn since you started and will be left out.</p>' : '') +
       '<p class="hint">Starting a new quiz replaces this one after your first answer.</p>' +
       '<div class="actions"><button class="primary" data-testid="continue">' +
-      (done ? 'See results' : 'Continue quiz') + '</button></div></div>';
+      (done ? 'See results' : 'Continue quiz') + '</button>' +
+      '<button data-testid="discard">Discard quiz</button></div></div>';
   }
 
   // --- Mistakes (persisted in localStorage, one list per exam) ----------------
@@ -319,7 +333,7 @@
   }
 
   function finish() {
-    store(sessionKey(), null);
+    if (!session.practice) store(sessionKey(), null);
     renderResults(Q.summarize(session, DATA.learningPaths));
   }
 

@@ -56,3 +56,10 @@ test('clear mistakes empties the list', async ({ page }) => {
   await expect(page.getByTestId('mistakes-count')).toHaveText('0');
   await expect(page.getByTestId('practice-mistakes')).toBeDisabled();
 });
+
+test('mistakes have their own section on the start page, apart from the new quiz', async ({ page }) => {
+  await page.goto(appUrl());
+  await expect(page.getByTestId('mistakes-card').getByTestId('practice-mistakes')).toBeVisible();
+  await expect(page.getByTestId('new-quiz-card').getByTestId('start')).toBeVisible();
+  await expect(page.getByTestId('new-quiz-card').getByTestId('practice-mistakes')).toHaveCount(0);
+});

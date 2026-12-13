@@ -65,5 +65,7 @@
 - Question ids are positions (`<module uid>#n`), and the weekly refresh can shift them. Each saved question
   carries a fingerprint of its text, choices and correct answers. A moved question is found again; an edited
   or removed one is dropped, answered or not, and the start page says how many.
+- Practicing mistakes is not saved and does not touch the unfinished quiz: correct answers leave the
+  mistakes list, so the list already holds what is left to do.
 - "Back" is read-only: the explanations already show the correct answer, so changing an answer would make
   the score meaningless.
