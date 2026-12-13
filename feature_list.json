@@ -75,7 +75,7 @@
     },
     {
       "id": "F13",
-      "behavior": "An unfinished quiz is saved per exam after every answer. 'Start page' leaves the quiz, and the start page offers to continue it at the first unanswered question with score and order intact, also after a reload. Questions that changed since then are removed with a note. Finishing a quiz clears it.",
+      "behavior": "An unfinished quiz is saved per exam after every answer. 'Start page' leaves the quiz, and the start page offers to continue it at the first unanswered question with score and order intact, also after a reload. Questions that changed since then are removed with a note. Finishing or discarding a quiz clears it; practicing mistakes does not touch it.",
       "verification": "node --test tests/unit/quiz-core.test.mjs && npx playwright test tests/e2e/continue.spec.mjs",
       "state": "passing"
     },

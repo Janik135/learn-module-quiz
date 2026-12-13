@@ -23,7 +23,7 @@ app/index.html
 - `learn-quiz.exam`: last selected exam.
 - `learn-quiz.mistakes.<EXAM>`: question ids answered wrong, per exam.
 - `learn-quiz.session.<EXAM>`: the unfinished quiz, per exam: question ids, fingerprints, choice order and answers.
-  Written after every answer, removed on the results screen.
+  Written after every answer, removed on the results screen or by "Discard quiz". Not used when practicing mistakes.
 - `ai200-quiz.mistakes.v1`: legacy single-exam key, migrated to `learn-quiz.mistakes.AI-200` once.
 
 ## URL parameters

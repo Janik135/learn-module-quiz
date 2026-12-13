@@ -112,3 +112,40 @@ test('Enter on the focused Start page button leaves the quiz', async ({ page }) 
   await page.keyboard.press('Enter');
   await expect(page.getByTestId('continue-info')).toContainText('Question 3 of 5');
 });
+
+test('practicing mistakes leaves the unfinished quiz untouched', async ({ page }) => {
+  await startAndAnswerTwo(page);
+  await page.getByTestId('to-start').click();
+  await page.getByTestId('practice-mistakes').click();
+  await expect(page.getByTestId('progress')).toHaveText('Question 1 of 1');
+  await answerCurrent(page, data, true, { next: false });
+  await page.getByTestId('to-start').click();
+  await expect(page.getByTestId('continue-info')).toContainText('Question 3 of 5');
+  await expect(page.getByTestId('mistakes-count')).toHaveText('0');
+});
+
+test('finishing a mistakes practice keeps the unfinished quiz', async ({ page }) => {
+  await startAndAnswerTwo(page);
+  await page.getByTestId('to-start').click();
+  await page.getByTestId('practice-mistakes').click();
+  await answerCurrent(page, data, true);
+  await page.getByTestId('restart').click();
+  await expect(page.getByTestId('continue-info')).toContainText('Question 3 of 5');
+});
+
+test('Discard removes the unfinished quiz after a confirmation and keeps the mistakes', async ({ page }) => {
+  await startAndAnswerTwo(page);
+  await page.getByTestId('to-start').click();
+
+  page.once('dialog', (d) => d.dismiss());
+  await page.getByTestId('discard').click();
+  await expect(page.getByTestId('continue')).toBeVisible();
+
+  page.once('dialog', (d) => d.accept());
+  await page.getByTestId('discard').click();
+  await expect(page.getByTestId('continue')).toHaveCount(0);
+  await expect(page.getByTestId('mistakes-count')).toHaveText('1');
+  await page.reload();
+  await expect(page.getByTestId('start')).toBeVisible();
+  await expect(page.getByTestId('continue')).toHaveCount(0);
+});
