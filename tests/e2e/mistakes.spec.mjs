@@ -53,12 +53,12 @@ test('clear mistakes empties the list after a confirmation', async ({ page }) =>
   await page.getByTestId('restart').click();
   await expect(page.getByTestId('mistakes-count')).toHaveText('1');
 
-  page.once('dialog', (d) => d.dismiss());
   await page.getByTestId('clear-mistakes').click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Keep mistakes' }).click();
   await expect(page.getByTestId('mistakes-count')).toHaveText('1');
 
-  page.once('dialog', (d) => d.accept());
   await page.getByTestId('clear-mistakes').click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Clear mistakes' }).click();
   await expect(page.getByTestId('mistakes-count')).toHaveText('0');
   await expect(page.getByTestId('practice-mistakes')).toBeDisabled();
 });

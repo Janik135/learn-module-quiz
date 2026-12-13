@@ -26,6 +26,10 @@ app/index.html
   Written after every answer, removed on the results screen or by "Discard quiz". Not used when practicing mistakes.
 - `ai200-quiz.mistakes.v1`: legacy single-exam key, migrated to `learn-quiz.mistakes.AI-200` once.
 
+## Deployed file links
+`pages.yml` runs `scripts/version-assets.mjs` before the upload: local links in `index.html` get `?v=<content hash>`,
+and `app.js` uses the same version for the exam data. The repo and local runs have no version.
+
 ## URL parameters
 `?exam=AZ-104` preselects an exam · `?count=N` default question count · `?seed=N` deterministic order (tests).
 

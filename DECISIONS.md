@@ -69,3 +69,11 @@
   mistakes list, so the list already holds what is left to do.
 - "Back" is read-only: the explanations already show the correct answer, so changing an answer would make
   the score meaningless.
+- Deleting saved data asks in the app's own `<dialog>`, with the focus on "keep". The browser's `confirm()`
+  always opens at the top of the window and only offers "OK" and "Cancel".
+
+## 2026-12-13: Version the file links on deploy
+- GitHub Pages lets browsers cache files for 10 minutes, so after a deploy a browser could combine a new
+  `app.js` with an old `quiz-core.js`. All links now carry one `?v=<content hash>`.
+- A content hash instead of the commit ID: the weekly run deploys data it has only just committed, so
+  its commit ID is the one of the previous deploy.
