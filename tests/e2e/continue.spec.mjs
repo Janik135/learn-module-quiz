@@ -137,15 +137,38 @@ test('Discard removes the unfinished quiz after a confirmation and keeps the mis
   await startAndAnswerTwo(page);
   await page.getByTestId('to-start').click();
 
-  page.once('dialog', (d) => d.dismiss());
   await page.getByTestId('discard').click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Keep quiz' }).click();
   await expect(page.getByTestId('continue')).toBeVisible();
 
-  page.once('dialog', (d) => d.accept());
   await page.getByTestId('discard').click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Discard quiz' }).click();
   await expect(page.getByTestId('continue')).toHaveCount(0);
   await expect(page.getByTestId('mistakes-count')).toHaveText('1');
   await page.reload();
   await expect(page.getByTestId('start')).toBeVisible();
   await expect(page.getByTestId('continue')).toHaveCount(0);
+});
+
+for (const key of ['Enter', 'Escape']) {
+  test(`${key} in the confirmation dialog keeps the quiz`, async ({ page }) => {
+    await startAndAnswerTwo(page);
+    await page.getByTestId('to-start').click();
+    await page.getByTestId('discard').click();
+    await expect(page.getByRole('dialog')).toBeVisible();
+    await page.keyboard.press(key);
+    await expect(page.getByRole('dialog')).toHaveCount(0);
+    await expect(page.getByTestId('continue')).toBeVisible();
+  });
+}
+
+test('the confirmation dialog is centered and fits a phone screen', async ({ page }) => {
+  await page.setViewportSize({ width: 380, height: 800 });
+  await startAndAnswerTwo(page);
+  await page.getByTestId('to-start').click();
+  await page.getByTestId('discard').click();
+  const box = await page.getByRole('dialog').boundingBox();
+  expect(box.x).toBeGreaterThanOrEqual(0);
+  expect(box.x + box.width).toBeLessThanOrEqual(380);
+  expect(Math.abs(box.y + box.height / 2 - 400)).toBeLessThan(5);
 });

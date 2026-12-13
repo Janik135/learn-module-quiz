@@ -29,6 +29,20 @@
     return null;
   }
 
+  /** Modal question. "Keep" has the focus, so Enter and Escape both leave everything as it is. */
+  function confirmDialog(title, text, yesLabel, noLabel, onYes) {
+    var d = document.createElement('dialog');
+    d.setAttribute('aria-labelledby', 'dialog-title');
+    d.innerHTML = '<h2 id="dialog-title">' + esc(title) + '</h2><p>' + esc(text) + '</p>' +
+      '<div class="actions"><button class="primary" autofocus>' + esc(noLabel) + '</button>' +
+      '<button class="danger">' + esc(yesLabel) + '</button></div>';
+    d.querySelector('.primary').onclick = function () { d.close(); };
+    d.querySelector('.danger').onclick = function () { d.close(); onYes(); };
+    d.onclose = function () { d.remove(); };
+    document.body.appendChild(d);
+    d.showModal();
+  }
+
   function examEntry(code) {
     for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i].exam === code) return EXAMS[i];
     return null;
@@ -156,9 +170,8 @@
     if (saved) {
       app.querySelector('[data-testid=continue]').onclick = function () { continueQuiz(saved.session); };
       app.querySelector('[data-testid=discard]').onclick = function () {
-        if (!window.confirm('Discard this unfinished quiz? Your saved mistakes are kept.')) return;
-        store(sessionKey(), null);
-        renderStart();
+        confirmDialog('Discard this unfinished quiz?', 'Its progress cannot be restored. Your saved mistakes are kept.',
+          'Discard quiz', 'Keep quiz', function () { store(sessionKey(), null); renderStart(); });
       };
     }
     wireMistakes();
@@ -330,9 +343,8 @@
     if (btn) btn.onclick = function () { startQuiz('ids:' + loadMistakes().join(','), 0); };
     var clear = app.querySelector('[data-testid=clear-mistakes]');
     if (clear) clear.onclick = function () {
-      if (!window.confirm('Clear all saved ' + DATA.exam + ' mistakes?')) return;
-      saveMistakes([]);
-      renderStart();
+      confirmDialog('Clear all saved ' + DATA.exam + ' mistakes?', 'The list cannot be restored.',
+        'Clear mistakes', 'Keep mistakes', function () { saveMistakes([]); renderStart(); });
     };
   }
 
