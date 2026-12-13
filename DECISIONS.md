@@ -27,11 +27,6 @@
   Actions import + `npm run check` + Pages deploy keeps data fresh; a failed run keeps the last good site.
 - Per-exam files loaded on demand keep the first page small (~10 KB manifest; exams 5-210 KB).
 
-## 2026-12-07: Read the module's HTML page instead of its markdown
-- Learn dropped `source_path` from the `?accept=text/markdown` front matter (seen 2026-12-07; every
-  module failed in the first CI import, and the size guard kept the previous data). The HTML page still
-  has `<meta name="source_path">` and the unit links, so one request per module is still enough.
-
 ## 2026-11-30: Import failure policy
 - 404 / no assessment unit = permanent -> `skipped` list. 429 / 5xx / network = temporary -> exam not
   written (exit 2). An exam losing >25% of its questions keeps the previous data. Reason: a throttled
@@ -43,6 +38,11 @@
 
 ## 2026-11-30: CI browser
 - Local E2E uses the installed Edge; CI sets `PW_CHANNEL=chromium` and installs Playwright's Chromium.
+
+## 2026-12-07: Read the module's HTML page instead of its markdown
+- Learn dropped `source_path` from the `?accept=text/markdown` front matter (seen 2026-12-07; every
+  module failed in the first CI import, and the size guard kept the previous data). The HTML page still
+  has `<meta name="source_path">` and the unit links, so one request per module is still enough.
 
 ## 2026-12-07: Pull request checks in a separate, read-only workflow
 - `ci.yml` runs `npm run check` on pull requests with `contents: read`; `pages.yml` keeps the write
