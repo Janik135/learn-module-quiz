@@ -17,7 +17,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 sys
 .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
 .brand { font-weight: 700; letter-spacing: .2px; }
 .brand-sub { font-weight: 400; color: var(--muted); }
-main { padding-top: 28px; padding-bottom: 28px; }
+main.wrap { padding-top: 28px; padding-bottom: 28px; }
 h1 { font-size: 1.6rem; margin: 0 0 6px; }
 h2 { font-size: 1.15rem; margin: 0 0 12px; }
 p.lead { color: var(--muted); margin: 0 0 22px; }
