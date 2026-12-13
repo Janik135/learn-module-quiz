@@ -69,6 +69,10 @@ jobs:
             echo "No data changes."
           fi
 
+      # After the data commit, so the versioned index.html is only deployed, never committed.
+      - name: Version the file links
+        run: node scripts/version-assets.mjs app
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: app

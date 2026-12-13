@@ -10,6 +10,8 @@
   var esc = Q.escapeHtml;
   var md = Q.renderInline;
 
+  // '?v=<hash>' on the deployed site, '' locally (scripts/version-assets.mjs).
+  var VERSION = new URL(document.currentScript.src).search;
   var EXAM_KEY = 'learn-quiz.exam';
   var DEFAULT_EXAM = 'AI-200';
   var DATA = null;            // data of the selected exam
@@ -60,7 +62,7 @@
     if (cache[code]) { done(cache[code]); return; }
     app.innerHTML = '<p class="lead" data-testid="loading">Loading ' + esc(code) + ' …</p>';
     var s = document.createElement('script');
-    s.src = 'data/' + encodeURIComponent(code) + '.js';
+    s.src = 'data/' + encodeURIComponent(code) + '.js' + VERSION;
     s.onload = function () { done((window.LEARN_QUIZ_DATA || {})[code]); };
     s.onerror = function () {
       app.innerHTML = '<div class="card"><p data-testid="load-error">Could not load the questions for ' + esc(code) +

@@ -43,6 +43,10 @@ if (!/secrets\.DEPLOY_KEY/.test(checkout?.with?.['ssh-key'] ?? '')) {
 if (commitAt >= 0 && !/git commit -m "[^"]*\[skip ci\]/.test(steps[commitAt].run)) {
   fail('the data commit would start a second deploy run. FIX: add [skip ci] to its commit message.');
 }
+const versionAt = idx((s) => runs(s, 'scripts/version-assets.mjs app'));
+if (versionAt < commitAt || versionAt > uploadAt) {
+  fail('the file links are not versioned for the deploy. FIX: run `node scripts/version-assets.mjs app` after the data commit and before the upload.');
+}
 if (uploadAt < 0) fail('no actions/upload-pages-artifact step.');
 else {
   if (uploadAt < checkAt) fail('the site is uploaded before `npm run check`. FIX: upload after the verify step.');

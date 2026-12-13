@@ -84,6 +84,12 @@
       "behavior": "'Back' shows earlier questions read-only with the given answer, the correct answer and the explanations; 'Next question' returns to the current question. Reviewing does not change the score or the saved mistakes.",
       "verification": "npx playwright test tests/e2e/back.spec.mjs",
       "state": "passing"
+    },
+    {
+      "id": "F15",
+      "behavior": "The deployed page links all its scripts, styles and exam data with one version derived from their content, so browsers never mix cached files from two deploys.",
+      "verification": "node --test tests/unit/version-assets.test.mjs && npx playwright test tests/e2e/versions.spec.mjs && node scripts/check-workflow.mjs",
+      "state": "passing"
     }
   ]
 }
