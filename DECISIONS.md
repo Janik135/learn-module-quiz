@@ -27,11 +27,6 @@
   Actions import + `npm run check` + Pages deploy keeps data fresh; a failed run keeps the last good site.
 - Per-exam files loaded on demand keep the first page small (~10 KB manifest; exams 5-210 KB).
 
-## 2026-12-07: Read the module's HTML page instead of its markdown
-- Learn dropped `source_path` from the `?accept=text/markdown` front matter (seen 2026-12-07; every
-  module failed in the first CI import, and the size guard kept the previous data). The HTML page still
-  has `<meta name="source_path">` and the unit links, so one request per module is still enough.
-
 ## 2026-11-30: Import failure policy
 - 404 / no assessment unit = permanent -> `skipped` list. 429 / 5xx / network = temporary -> exam not
   written (exit 2). An exam losing >25% of its questions keeps the previous data. Reason: a throttled
@@ -44,6 +39,11 @@
 ## 2026-11-30: CI browser
 - Local E2E uses the installed Edge; CI sets `PW_CHANNEL=chromium` and installs Playwright's Chromium.
 
+## 2026-12-07: Read the module's HTML page instead of its markdown
+- Learn dropped `source_path` from the `?accept=text/markdown` front matter (seen 2026-12-07; every
+  module failed in the first CI import, and the size guard kept the previous data). The HTML page still
+  has `<meta name="source_path">` and the unit links, so one request per module is still enough.
+
 ## 2026-12-07: Pull request checks in a separate, read-only workflow
 - `ci.yml` runs `npm run check` on pull requests with `contents: read`; `pages.yml` keeps the write
   permissions for the data commit and the deploy, so code from other people's pull requests never runs with them.
@@ -54,7 +54,16 @@
 
 ## 2026-12-09: Dependabot, monthly and grouped
 - `.github/dependabot.yml` opens one PR per month for GitHub Actions and one for npm. Each runs `ci.yml`,
-  so the 26 E2E tests check every update; merge by hand once `test` is green. No auto-merge: one or two
+  so the E2E tests check every update; merge by hand once `test` is green. No auto-merge: one or two
   PRs a month don't justify a workflow with write access.
 - Security alerts and security update PRs are enabled in the repo settings, so known vulnerabilities do
   not wait for the monthly run.
+
+## 2026-12-13: Continue an unfinished quiz, review answers read-only
+- One unfinished quiz per exam in `localStorage`, like the mistakes. It is written with each answer, so
+  opening a new quiz by accident does not lose the saved one.
+- Question ids are positions (`<module uid>#n`), and the weekly refresh can shift them. Each saved question
+  carries a fingerprint of its text, choices and correct answers. A moved question is found again; an edited
+  or removed one is dropped, answered or not, and the start page says how many.
+- "Back" is read-only: the explanations already show the correct answer, so changing an answer would make
+  the score meaningless.

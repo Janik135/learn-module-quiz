@@ -23,6 +23,7 @@
   function store(key, value) {
     try {
       if (value === undefined) return localStorage.getItem(key);
+      if (value === null) { localStorage.removeItem(key); return null; }
       localStorage.setItem(key, value);
     } catch (e) { /* storage unavailable (private mode, file:// policies) */ }
     return null;
@@ -103,6 +104,7 @@
   function renderStart() {
     session = null;
     var entry = examEntry(DATA.exam);
+    var saved = loadSession();
     var partial = entry && entry.modulesTotal > entry.modules;
     app.innerHTML =
       '<h1 data-testid="title">' + esc(DATA.exam) + ' practice quiz</h1>' +
@@ -110,6 +112,7 @@
       DATA.modules.length + ' Microsoft Learn modules, shuffled every time.' +
       (partial ? ' <span data-testid="coverage">Covers ' + entry.modules + ' of ' + entry.modulesTotal +
         ' modules; the others have no public assessment.</span>' : '') + '</p>' +
+      continueCard(saved) +
       '<div class="card">' +
       '<div class="field"><label for="exam">Exam</label>' +
       '<select id="exam" data-testid="exam">' + examOptions(DATA.exam) + '</select></div>' +
@@ -119,7 +122,7 @@
       '<input id="count" data-testid="count" type="number" min="1" style="width:8em">' +
       '<span class="lead" style="margin:0" data-testid="available"></span></div>' +
       '<div class="actions">' +
-      '<button class="primary" data-testid="start">Start quiz</button>' + mistakesButton() +
+      '<button' + (saved ? '' : ' class="primary"') + ' data-testid="start">Start quiz</button>' + mistakesButton() +
       (loadMistakes().length ? '<button data-testid="clear-mistakes">Clear mistakes</button>' : '') +
       '</div></div>';
 
@@ -146,6 +149,7 @@
     app.querySelector('[data-testid=start]').onclick = function () {
       startQuiz(scopeEl.value, Number(countEl.value));
     };
+    if (saved) app.querySelector('[data-testid=continue]').onclick = function () { continueQuiz(saved.session); };
     wireMistakes();
   }
 
@@ -163,8 +167,10 @@
     renderQuestion();
   }
 
-  function renderQuestion() {
-    var item = session.items[session.index];
+  /** Shows question `at` (default: the current one). Answered questions are shown read-only. */
+  function renderQuestion(at) {
+    if (at === undefined) at = session.index;
+    var item = session.items[at];
     var q = item.question;
     var total = session.items.length;
     var type = q.multi ? 'checkbox' : 'radio';
@@ -174,9 +180,9 @@
         '<span><span class="ctext">' + md(q.choices[ci].text) + '</span></span></label>';
     }).join('');
     app.innerHTML =
-      '<div class="meta"><span data-testid="progress">Question ' + (session.index + 1) + ' of ' + total + '</span>' +
+      '<div class="meta"><span data-testid="progress">Question ' + (at + 1) + ' of ' + total + '</span>' +
       '<span class="pill">' + esc(DATA.exam) + ' · ' + esc(pathById[q.learningPath].title) + '</span></div>' +
-      '<div class="bar"><span style="width:' + (100 * session.index / total) + '%"></span></div>' +
+      '<div class="bar"><span style="width:' + (100 * at / total) + '%"></span></div>' +
       '<div class="card" data-testid="question" data-question-id="' + esc(q.id) + '">' +
       '<p class="qtext" data-testid="question-text">' + md(q.text) + '</p>' +
       (q.multi ? '<p class="lead" style="margin:-8px 0 12px">Select all that apply.</p>' : '') +
@@ -185,7 +191,9 @@
       '<div class="actions">' +
       '<button class="primary" data-testid="submit" disabled>Check answer</button>' +
       '<button class="primary" data-testid="next" hidden>' +
-      (session.index === total - 1 ? 'See results' : 'Next question') + '</button>' +
+      (at === total - 1 ? 'See results' : 'Next question') + '</button>' +
+      (at > 0 ? '<button data-testid="back">Back</button>' : '') +
+      '<button class="to-start" data-testid="to-start">Start page</button>' +
       '</div>' +
       '<p class="src">Module: <a data-testid="source-link" target="_blank" rel="noopener" href="' +
       esc(moduleById[q.module].unitUrl) + '">' + esc(moduleById[q.module].title) + '</a></p>' +
@@ -194,6 +202,9 @@
     var inputs = app.querySelectorAll('input[name=choice]');
     var submit = app.querySelector('[data-testid=submit]');
     var nextBtn = app.querySelector('[data-testid=next]');
+    app.querySelector('[data-testid=to-start]').onclick = renderStart;
+    var backBtn = app.querySelector('[data-testid=back]');
+    if (backBtn) backBtn.onclick = function () { renderQuestion(at - 1); window.scrollTo(0, 0); };
     inputs.forEach(function (input) {
       input.onchange = function () {
         submit.disabled = !app.querySelector('input[name=choice]:checked');
@@ -204,13 +215,19 @@
         .map(function (i) { return Number(i.value); });
       if (!selected.length) return;
       onAnswered(item, Q.answer(session, selected));
+      saveSession();
+      showAnswered();
+    };
+    function showAnswered() {
       showFeedback(item);
       submit.hidden = true;
       nextBtn.hidden = false;
       nextBtn.focus();
-    };
+    }
+    if (item.answer) showAnswered();
     nextBtn.onclick = function () {
-      if (Q.next(session)) renderQuestion();
+      if (at < session.index) renderQuestion(at + 1);
+      else if (Q.next(session)) renderQuestion();
       else finish();
       window.scrollTo(0, 0);
     };
@@ -222,6 +239,7 @@
       var ci = Number(label.dataset.choiceIndex);
       var c = q.choices[ci];
       var picked = item.answer.selected.indexOf(ci) >= 0;
+      label.querySelector('input').checked = picked;
       label.querySelector('input').disabled = true;
       if (c.correct) label.classList.add('correct');
       else if (picked) label.classList.add('wrong');
@@ -233,6 +251,37 @@
     app.querySelector('[data-testid=feedback]').innerHTML = item.answer.correct
       ? '<p class="verdict ok" data-testid="verdict">Correct</p>'
       : '<p class="verdict bad" data-testid="verdict">Incorrect</p>';
+  }
+
+  // --- Unfinished quiz (persisted in localStorage, one per exam) --------------
+  // Saved with each answer, so a new quiz replaces the saved one only once it has an answer.
+  function sessionKey() { return 'learn-quiz.session.' + DATA.exam; }
+  function saveSession() { store(sessionKey(), JSON.stringify(Q.serializeSession(session))); }
+  function loadSession() {
+    try { return Q.restoreSession(JSON.parse(store(sessionKey())), DATA.questions); } catch (e) { return null; }
+  }
+  function continueQuiz(saved) {
+    session = saved;
+    if (session.index < session.items.length) renderQuestion();
+    else finish();
+    window.scrollTo(0, 0);
+  }
+  function continueCard(saved) {
+    if (!saved) return '';
+    var total = saved.session.items.length;
+    var done = saved.session.index >= total;
+    var r = Q.summarize(saved.session, []);
+    return '<div class="card" data-testid="continue-card"><h2>Unfinished quiz</h2>' +
+      '<p data-testid="continue-info">' + (done
+        ? 'All questions answered, ' + r.correct + ' of ' + r.total + ' correct.'
+        : 'Question ' + (saved.session.index + 1) + ' of ' + total +
+          (r.total ? ', ' + r.correct + ' of ' + r.total + ' correct so far.' : '.')) + '</p>' +
+      (saved.dropped ? '<p class="hint" data-testid="continue-dropped">' + saved.dropped +
+        (saved.dropped === 1 ? ' question' : ' questions') +
+        ' changed on Microsoft Learn since you started and will be left out.</p>' : '') +
+      '<p class="hint">Starting a new quiz replaces this one after your first answer.</p>' +
+      '<div class="actions"><button class="primary" data-testid="continue">' +
+      (done ? 'See results' : 'Continue quiz') + '</button></div></div>';
   }
 
   // --- Mistakes (persisted in localStorage, one list per exam) ----------------
@@ -270,6 +319,7 @@
   }
 
   function finish() {
+    store(sessionKey(), null);
     renderResults(Q.summarize(session, DATA.learningPaths));
   }
 
@@ -294,11 +344,11 @@
     wireMistakes();
   }
 
-  // Enter submits the answer, or goes to the next question.
+  // Enter submits the answer, or goes to the next question. Focused buttons and links keep their own Enter.
   document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Enter' || !session) return;
+    if (e.key !== 'Enter' || !session || /^(BUTTON|A)$/.test(document.activeElement.tagName)) return;
     var btn = app.querySelector('[data-testid=submit]:not([hidden]):not([disabled]), [data-testid=next]:not([hidden])');
-    if (btn && document.activeElement !== btn) { e.preventDefault(); btn.click(); }
+    if (btn) { e.preventDefault(); btn.click(); }
   });
 
   renderFooter();

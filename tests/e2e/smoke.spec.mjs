@@ -9,3 +9,10 @@ test('app page opens without script errors', async ({ page }) => {
   await expect(page).toHaveTitle(/AI-200/);
   expect(errors).toEqual([]);
 });
+
+test('the page content keeps a gap to the header', async ({ page }) => {
+  await page.goto(appUrl());
+  const gap = await page.evaluate(() =>
+    document.querySelector('h1').getBoundingClientRect().top - document.querySelector('.top').getBoundingClientRect().bottom);
+  expect(gap).toBeGreaterThanOrEqual(20);
+});
