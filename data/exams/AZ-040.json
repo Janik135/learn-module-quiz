@@ -2,7 +2,7 @@
   "exam": "AZ-040",
   "course": "AZ-040T00",
   "title": "Automate Administration with PowerShell",
-  "generatedAt": "2026-12-08T16:46:59.205Z",
+  "generatedAt": "2026-12-14T20:52:46.624Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -1956,22 +1956,22 @@
       "id": "learn.wwl.manage-users-groups-licenses-azure-active-directory-use-windows-powershell#1",
       "module": "learn.wwl.manage-users-groups-licenses-azure-active-directory-use-windows-powershell",
       "learningPath": "learn.wwl.manage-microsoft-365-services-use-windows-powershell",
-      "text": "Which cmdlet should you use to authenticate to Microsoft Entra ID to create user accounts?",
+      "text": "Which Microsoft Entra PowerShell cmdlet authenticates a session to Microsoft Entra ID to manage user accounts?",
       "choices": [
         {
           "text": "`Connect-SPOTenant`",
           "correct": false,
-          "explanation": "Incorrect. After you install the Azure Active Directory module for Windows PowerShell module, you can use `Connect-MSOnline` to connect to Microsoft Entra ID to manage users, groups, and licensing. Alternatively, you can use `Connect-AzureAD` if you installed the Azure AD PowerShell for Graph module instead."
+          "explanation": "Incorrect. This option doesn't authenticate a Microsoft Entra PowerShell session. Use `Connect-Entra` to connect to Microsoft Entra ID."
         },
         {
-          "text": "`Connect-MSOnline`",
+          "text": "`Connect-Entra`",
           "correct": true,
-          "explanation": "Correct. After you install the Azure Active Directory module for Windows PowerShell module, you can use `Connect-MSOnline` to connect to Microsoft Entra ID to manage users, groups, and licensing. Alternatively, you can use `Connect-AzureAD` if you installed the Azure AD PowerShell for Graph module instead."
+          "explanation": "Correct. `Connect-Entra` authenticates a Microsoft Entra PowerShell session to Microsoft Entra ID. Request the required permissions, such as `User.ReadWrite.All`, to manage user accounts."
         },
         {
           "text": "`Connect-ExchangeOnline`",
           "correct": false,
-          "explanation": "Incorrect. After you install the Azure Active Directory module for Windows PowerShell module, you can use `Connect-MSOnline` to connect to Microsoft Entra ID to manage users, groups, and licensing. Alternatively, you can use `Connect-AzureAD` if you installed the Azure AD PowerShell for Graph module instead."
+          "explanation": "Incorrect. `Connect-ExchangeOnline` connects to Exchange Online to manage Exchange resources. Use `Connect-Entra` for Microsoft Entra PowerShell user management."
         }
       ],
       "multi": false
