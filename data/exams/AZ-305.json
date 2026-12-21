@@ -2,7 +2,7 @@
   "exam": "AZ-305",
   "course": "AZ-305T00",
   "title": "Design Microsoft Azure Infrastructure Solutions",
-  "generatedAt": "2026-12-14T20:52:46.624Z",
+  "generatedAt": "2026-12-21T11:49:02.863Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -1030,7 +1030,7 @@
       "id": "learn.wwl.describe-high-availability-disaster-recovery-strategies#3",
       "module": "learn.wwl.describe-high-availability-disaster-recovery-strategies",
       "learningPath": "learn.wwl.design-business-continuity-solutions",
-      "text": "What is available after failover with database-level protection in SQL Server?",
+      "text": "What is available after failover with database-level protection in a traditional, non-contained availability group?",
       "choices": [
         {
           "text": "Logins, Databases, and SQL Server Agent Job",

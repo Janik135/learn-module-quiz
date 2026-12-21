@@ -2,7 +2,7 @@
   "exam": "GH-300",
   "course": "GH-300T00",
   "title": "GitHub Copilot",
-  "generatedAt": "2026-12-14T20:52:46.624Z",
+  "generatedAt": "2026-12-21T11:49:02.863Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -261,7 +261,7 @@
         {
           "text": "To make AI systems' operations and decisions understandable and clear.",
           "correct": true,
-          "explanation": "Correct! This is not the role of transparency in Microsoft's Responsible AI principles."
+          "explanation": "Correct. Transparency means that people can understand how an AI system works and how it reaches its decisions."
         },
         {
           "text": "To hide the limitations of AI systems.",
@@ -319,7 +319,7 @@
         {
           "text": "GitHub Copilot is a single AI model that OpenAI created.",
           "correct": false,
-          "explanation": "GitHub Copilot supports multiple AI models from providers such as OpenAI, Anthropic, and Google."
+          "explanation": "GitHub Copilot isn't a single AI model. It supports multiple AI models from providers such as OpenAI, Anthropic, and Google."
         },
         {
           "text": "GitHub Copilot is a JavaScript public repository and is one of the best-supported languages.",
@@ -338,22 +338,22 @@
       "id": "learn.github.introduction-to-github-copilot#2",
       "module": "learn.github.introduction-to-github-copilot",
       "learningPath": "learn.github-copilot",
-      "text": "What are the supported IDE extensions for GitHub Copilot?",
+      "text": "Which statement correctly describes supported editors and IDEs for GitHub Copilot?",
       "choices": [
         {
-          "text": "VS Code and Visual Studio",
-          "correct": false,
-          "explanation": "Although GitHub Copilot supports VS Code and Visual Studio, the platform supports more than just these two IDEs."
-        },
-        {
-          "text": "GitHub.com, VS Code, Visual Studio, JetBrains, Eclipse, Xcode, and Neovim",
-          "correct": false,
-          "explanation": "Although GitHub.com is supported, it doesn't need an extension."
-        },
-        {
-          "text": "VS Code, Visual Studio, JetBrains, Eclipse, Xcode, and Neovim",
+          "text": "Copilot is available in VS Code, Visual Studio, JetBrains IDEs, Eclipse, Xcode, and Vim/Neovim.",
           "correct": true,
-          "explanation": "Correct! All of the listed IDEs have supported GitHub extensions."
+          "explanation": "Correct! GitHub Copilot is available in all of the listed editors and IDEs."
+        },
+        {
+          "text": "VS Code and Visual Studio are the only supported editors and IDEs.",
+          "correct": false,
+          "explanation": "GitHub Copilot supports VS Code and Visual Studio, and it also supports JetBrains IDEs, Eclipse, Xcode, and Vim/Neovim."
+        },
+        {
+          "text": "GitHub Copilot is supported only on GitHub.com and has no editor or IDE integrations.",
+          "correct": false,
+          "explanation": "GitHub Copilot is available on GitHub.com, and it also integrates with editors and IDEs such as VS Code, Visual Studio, and JetBrains IDEs."
         }
       ],
       "multi": false
@@ -375,9 +375,9 @@
           "explanation": "GitHub Copilot Business does have chat in IDE and mobile as features."
         },
         {
-          "text": "GitHub Copilot Enterprise has an extra layer of personalization. Organizations use their own codebase to train GitHub Copilot.",
+          "text": "GitHub Copilot Enterprise includes more AI credits per user and priority access to new models and features.",
           "correct": true,
-          "explanation": "Correct! GitHub Copilot Enterprise enables organizations to have a smarter, more tailored experience by using their own codebase to train it."
+          "explanation": "Correct! Copilot Enterprise includes everything in Copilot Business, plus more AI credits per user and priority access to new models and features."
         },
         {
           "text": "GitHub Copilot Enterprise has an extra layer of security, with IP indemnity and enterprise-grade security, safety, and privacy.",
@@ -699,9 +699,9 @@
           "explanation": "Incorrect: Uploads are supported and can be used as context."
         },
         {
-          "text": "@-mentioning a Copilot extension so it can run in Space chat",
+          "text": "Starting a new chat without attaching the Space",
           "correct": true,
-          "explanation": "Correct: Mentions don't notify anyone, and extensions can't be invoked from Space chats."
+          "explanation": "Correct: A chat that you start without the Space doesn't use the Space's sources as context."
         }
       ],
       "multi": false
@@ -728,7 +728,7 @@
           "explanation": "Incorrect: Spaces don't copy or expose private content beyond entitlements."
         },
         {
-          "text": "A Space requires repo admins to approved list each viewer manually",
+          "text": "A Space requires repository admins to approve each viewer manually",
           "correct": false,
           "explanation": "Incorrect: Manual approved list in Spaces isn't required; permissions are inherited."
         }
@@ -980,7 +980,7 @@
         {
           "text": "/generate",
           "correct": false,
-          "explanation": "Incorrect. The /generate command isn't used for generating unit tests."
+          "explanation": "Incorrect. /generate isn't a slash command in GitHub Copilot Chat in Visual Studio Code."
         },
         {
           "text": "/test",
@@ -1004,27 +1004,27 @@
       "id": "learn.github.github-copilot-across-environments#3",
       "module": "learn.github.github-copilot-across-environments",
       "learningPath": "learn.github-copilot",
-      "text": "What command would you use to get an explanation of a specific command using GitHub Copilot CLI?",
+      "text": "Which option lets you send a prompt to GitHub Copilot CLI without starting an interactive session?",
       "choices": [
         {
-          "text": "gh copilot suggest",
+          "text": "copilot --non-interactive",
           "correct": false,
-          "explanation": "Incorrect. The 'suggest' command is used for getting command suggestions, not explanations."
+          "explanation": "Incorrect. Use `--prompt` or its short form, `-p`, to pass a prompt directly to the CLI."
+        },
+        {
+          "text": "copilot --prompt",
+          "correct": true,
+          "explanation": "Correct. The `--prompt` option (or its short form, `-p`) sends a prompt without starting an interactive session."
+        },
+        {
+          "text": "copilot -i",
+          "correct": false,
+          "explanation": "Incorrect. `-i` starts an interactive session."
         },
         {
           "text": "gh copilot explain",
-          "correct": true,
-          "explanation": "Correct. The 'gh copilot explain' command is used to get explanations for specific commands."
-        },
-        {
-          "text": "gh copilot clarify",
           "correct": false,
-          "explanation": "Incorrect. 'clarify' isn't a valid command in GitHub Copilot CLI."
-        },
-        {
-          "text": "gh copilot describe",
-          "correct": false,
-          "explanation": "Incorrect. 'describe' isn't a valid command in GitHub Copilot CLI."
+          "explanation": "Incorrect. The GitHub CLI Copilot extension has been retired; use GitHub Copilot CLI."
         }
       ],
       "multi": false
@@ -1033,7 +1033,7 @@
       "id": "learn.github.github-copilot-across-environments#4",
       "module": "learn.github.github-copilot-across-environments",
       "learningPath": "learn.github-copilot",
-      "text": "Which of the following is NOT a common use case for GitHub Copilot agent tasks on GitHub.com?",
+      "text": "Which of the following is NOT a common use case for Copilot on GitHub.com?",
       "choices": [
         {
           "text": "Generating pull request summaries",
@@ -1046,9 +1046,9 @@
           "explanation": "Incorrect. Repository exploration and code explanation are key features of Copilot on GitHub.com."
         },
         {
-          "text": "Compiling and deploying applications",
+          "text": "Managing GitHub billing settings",
           "correct": true,
-          "explanation": "Correct. Copilot on GitHub.com provides AI assistance for understanding and reviewing code, but doesn't compile or deploy applications."
+          "explanation": "Correct. Copilot on GitHub.com can help with code and repository tasks, but it doesn't manage GitHub billing settings."
         },
         {
           "text": "Suggesting code review comments",
@@ -1491,17 +1491,17 @@
         {
           "text": "It exclusively relies on user-provided step-by-step instructions to generate code.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode autonomously analyzes and executes complex tasks without needing explicit step-by-step instructions."
+          "explanation": "Incorrect. Agent Mode can use a task description and available workspace context; clear requirements and review are still important."
         },
         {
-          "text": "It dynamically analyzes entire projects, autonomously performs multi-step tasks, and iteratively refines its outputs.",
+          "text": "It can use relevant project context and available tools to help with multi-step tasks.",
           "correct": true,
-          "explanation": "Correct. GitHub Copilot Agent Mode goes beyond traditional assistants by autonomously managing comprehensive tasks and continuously improving its own solutions."
+          "explanation": "Correct. Agent Mode can work across relevant project context and use available tools to help with multi-step tasks."
         },
         {
           "text": "It primarily suggests code snippets based on the immediate context of a single open file.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode analyzes the broader context of the entire workspace, not just single-file context."
+          "explanation": "Incorrect. Agent Mode can use relevant project context, but its context and actions depend on the task and available tools."
         },
         {
           "text": "It provides real-time inline suggestions but cannot autonomously refactor or execute code.",
@@ -1520,22 +1520,22 @@
         {
           "text": "It suggests initial solutions, then requires manual developer intervention to run tests and debug.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode autonomously runs tests, identifies issues, and iterates without requiring manual debugging."
+          "explanation": "Incorrect. Agent Mode can use test output to revise suggestions, but developers should review and validate the changes."
         },
         {
-          "text": "It automatically identifies issues through testing, autonomously corrects errors, and repeats the cycle to refine the solution.",
+          "text": "It can use available test results to revise its suggestions, which the developer reviews and validates.",
           "correct": true,
-          "explanation": "Correct. Agent Mode employs an iterative, autonomous process to diagnose and correct errors, continuously improving its solutions."
+          "explanation": "Correct. Agent Mode can use available tool results to iterate, though this doesn't guarantee that errors will be found or fixed."
         },
         {
           "text": "It only generates code once per task and relies on manual review to make improvements.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode autonomously iterates multiple times to refine and improve the code solutions."
+          "explanation": "Incorrect. Agent Mode may iterate, but it doesn't necessarily do so for every task."
         },
         {
           "text": "It delegates all code improvements entirely to external testing frameworks and does not autonomously address failures.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode internally diagnoses test failures and autonomously corrects issues without relying solely on external frameworks."
+          "explanation": "Incorrect. Agent Mode can use test results to revise its suggestions, but developers should review changes and test the result."
         }
       ],
       "multi": false
@@ -1544,27 +1544,27 @@
       "id": "learn.github.github-copilot-agent-mode#3",
       "module": "learn.github.github-copilot-agent-mode",
       "learningPath": "learn.github-copilot-2",
-      "text": "You instruct GitHub Copilot Agent Mode to migrate a legacy JavaScript application to a modern framework. What actions would Agent Mode likely perform autonomously?",
+      "text": "You instruct GitHub Copilot Agent Mode to migrate a legacy JavaScript application to a modern framework. What actions might Agent Mode perform?",
       "choices": [
         {
           "text": "Provide inline code completions only for individual files without modifying dependencies or project structure.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode would autonomously modify dependencies, project structure, and files as needed for migration."
+          "explanation": "Incorrect. Agent Mode can suggest and apply broader changes when appropriate, but its actions depend on the task and available tools."
         },
         {
-          "text": "Identify relevant files, update dependencies, refactor existing code across multiple files, and iteratively verify changes by running tests.",
+          "text": "It may identify relevant files, propose dependency updates and refactoring, and run tests when the required tools and permissions are available.",
           "correct": true,
-          "explanation": "Correct. Agent Mode autonomously handles comprehensive migration tasks, including dependencies, refactoring, and testing."
+          "explanation": "Correct. Agent Mode can help with these multi-step tasks when the relevant tools and permissions are available; review the changes and run appropriate tests."
         },
         {
           "text": "Generate new documentation explaining why the migration should occur, but leave the actual code implementation to the developer.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode actively performs code refactoring and migration tasks rather than focusing solely on documentation."
+          "explanation": "Incorrect. Agent Mode can help implement code changes as well as documentation."
         },
         {
           "text": "Prompt the developer for manual inputs at each step of code modification without autonomously running any tests.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode autonomously manages tasks without requiring frequent manual inputs, including running tests to validate code."
+          "explanation": "Incorrect. Agent Mode can perform some steps with available tools, but developers may need to provide input and should validate the result."
         }
       ],
       "multi": false
@@ -1607,22 +1607,22 @@
         {
           "text": "It requires manual configuration after every code generation to be effective.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode autonomously handles configurations based on existing project context."
+          "explanation": "Incorrect. The need for configuration depends on the project and task."
         },
         {
           "text": "It may struggle with highly specialized domain knowledge or nuanced business logic that lacks clear patterns.",
           "correct": true,
-          "explanation": "Correct. Agent Mode performs best with clear patterns and complete context and may struggle when domain-specific logic is unclear or undocumented."
+          "explanation": "Correct. Agent Mode may struggle when specialized logic is unclear or undocumented, so provide context and review its work."
         },
         {
           "text": "It only supports generating code snippets and cannot autonomously refactor or run tests.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode fully supports autonomous refactoring, test creation, and execution."
+          "explanation": "Incorrect. Agent Mode can help with refactoring, test creation, and test execution when those tools are available."
         },
         {
           "text": "It cannot analyze project structure and dependencies, relying solely on explicit developer-provided context.",
           "correct": false,
-          "explanation": "Incorrect. Agent Mode autonomously analyzes project structure and dependencies to perform tasks effectively."
+          "explanation": "Incorrect. Agent Mode can use project context when it is available, but developers may need to supply additional information."
         }
       ],
       "multi": false
@@ -1651,7 +1651,7 @@
         {
           "text": "A GitHub Actions workflow that runs your tests on every pull request.",
           "correct": false,
-          "explanation": "Incorrect. Copilot in the cloud uses a GitHub Actions-powered environment, but it is an autonomous development assistant."
+          "explanation": "Incorrect. Copilot in the cloud can run on GitHub Actions, but it is an autonomous development assistant."
         }
       ],
       "multi": false
@@ -1665,7 +1665,7 @@
         {
           "text": "A coordinated change across several repositories at once.",
           "correct": false,
-          "explanation": "Incorrect. The agent can only make changes in the same repository as the assigned issue or pull request."
+          "explanation": "Incorrect. Well-scoped tasks get the best results. On GitHub Actions, a task can change only the repository that you specify."
         },
         {
           "text": "An undefined redesign with no expected outcome.",
@@ -1680,7 +1680,7 @@
         {
           "text": "A change that must be pushed directly to the default branch.",
           "correct": false,
-          "explanation": "Incorrect. The agent can push only to branches whose names begin with copilot/."
+          "explanation": "Incorrect. The agent can push only to a single branch: a new copilot/ branch, or the branch of an existing pull request where someone mentions @copilot."
         }
       ],
       "multi": false
@@ -1704,12 +1704,12 @@
         {
           "text": "To any repository in the organization.",
           "correct": false,
-          "explanation": "Incorrect. The agent works in the repository where you assign the task and remains subject to repository controls."
+          "explanation": "Incorrect. The agent pushes only to a single branch and remains subject to repository controls."
         },
         {
-          "text": "Only to branches whose names begin with copilot/.",
+          "text": "Only to a single branch: a new copilot/ branch, or the branch of an existing pull request where someone mentions @copilot.",
           "correct": true,
-          "explanation": "Correct. The agent can create and push only to branches whose names begin with copilot/."
+          "explanation": "Correct. The agent pushes only to a single branch: a new copilot/ branch, or the branch of an existing pull request where someone mentions @copilot."
         }
       ],
       "multi": false
@@ -1810,7 +1810,7 @@
         {
           "text": "Install extensions in the agent's IDE session.",
           "correct": false,
-          "explanation": "Incorrect. Copilot in the cloud runs in a GitHub Actions-powered environment, not an IDE session."
+          "explanation": "Incorrect. Copilot in the cloud runs in a cloud sandbox or on GitHub Actions, not an IDE session."
         },
         {
           "text": "Configure Model Context Protocol (MCP) servers in the repository.",
@@ -1929,9 +1929,14 @@
           "explanation": "Incorrect. Running a local MCP server doesn't remove the need for supported authentication."
         },
         {
-          "text": "To access resources or APIs that enterprise policy restricts.",
+          "text": "To run the server on your own machine for more control over its configuration.",
           "correct": true,
-          "explanation": "Correct. A local MCP server can provide access to resources and APIs that enterprise policies restrict."
+          "explanation": "Correct. The local setup with Docker gives you more control. It still follows the API scopes that your organization's policy allows."
+        },
+        {
+          "text": "To access resources or APIs that enterprise policy restricts.",
+          "correct": false,
+          "explanation": "Incorrect. A local MCP server can access only the API scopes that your organization's policy allows."
         },
         {
           "text": "To enable only OAuth authentication.",
@@ -2218,7 +2223,7 @@
           "explanation": "Incorrect. Copilot Free includes limited monthly code completions and an allowance of AI credits."
         },
         {
-          "text": "It provides several suggestions and chats per month directly in your IDE and on github.com.",
+          "text": "It provides 2,000 completions per month and a monthly allowance of AI credits, in your IDE and on github.com.",
           "correct": true,
           "explanation": "Correct. Copilot Free includes limited monthly code completions and AI credits, with model access through automatic selection."
         },

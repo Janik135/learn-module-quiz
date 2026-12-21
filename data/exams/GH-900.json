@@ -2,7 +2,7 @@
   "exam": "GH-900",
   "course": "GH-900T00",
   "title": "GitHub Foundations",
-  "generatedAt": "2026-12-14T20:52:46.624Z",
+  "generatedAt": "2026-12-21T11:49:02.863Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -610,7 +610,7 @@
         {
           "text": "GitHub Copilot is a single AI model that OpenAI created.",
           "correct": false,
-          "explanation": "GitHub Copilot supports multiple AI models from providers such as OpenAI, Anthropic, and Google."
+          "explanation": "GitHub Copilot isn't a single AI model. It supports multiple AI models from providers such as OpenAI, Anthropic, and Google."
         },
         {
           "text": "GitHub Copilot is a JavaScript public repository and is one of the best-supported languages.",
@@ -629,22 +629,22 @@
       "id": "learn.github.introduction-to-github-copilot#2",
       "module": "learn.github.introduction-to-github-copilot",
       "learningPath": "learn.github-foundations",
-      "text": "What are the supported IDE extensions for GitHub Copilot?",
+      "text": "Which statement correctly describes supported editors and IDEs for GitHub Copilot?",
       "choices": [
         {
-          "text": "VS Code and Visual Studio",
-          "correct": false,
-          "explanation": "Although GitHub Copilot supports VS Code and Visual Studio, the platform supports more than just these two IDEs."
-        },
-        {
-          "text": "GitHub.com, VS Code, Visual Studio, JetBrains, Eclipse, Xcode, and Neovim",
-          "correct": false,
-          "explanation": "Although GitHub.com is supported, it doesn't need an extension."
-        },
-        {
-          "text": "VS Code, Visual Studio, JetBrains, Eclipse, Xcode, and Neovim",
+          "text": "Copilot is available in VS Code, Visual Studio, JetBrains IDEs, Eclipse, Xcode, and Vim/Neovim.",
           "correct": true,
-          "explanation": "Correct! All of the listed IDEs have supported GitHub extensions."
+          "explanation": "Correct! GitHub Copilot is available in all of the listed editors and IDEs."
+        },
+        {
+          "text": "VS Code and Visual Studio are the only supported editors and IDEs.",
+          "correct": false,
+          "explanation": "GitHub Copilot supports VS Code and Visual Studio, and it also supports JetBrains IDEs, Eclipse, Xcode, and Vim/Neovim."
+        },
+        {
+          "text": "GitHub Copilot is supported only on GitHub.com and has no editor or IDE integrations.",
+          "correct": false,
+          "explanation": "GitHub Copilot is available on GitHub.com, and it also integrates with editors and IDEs such as VS Code, Visual Studio, and JetBrains IDEs."
         }
       ],
       "multi": false
@@ -666,9 +666,9 @@
           "explanation": "GitHub Copilot Business does have chat in IDE and mobile as features."
         },
         {
-          "text": "GitHub Copilot Enterprise has an extra layer of personalization. Organizations use their own codebase to train GitHub Copilot.",
+          "text": "GitHub Copilot Enterprise includes more AI credits per user and priority access to new models and features.",
           "correct": true,
-          "explanation": "Correct! GitHub Copilot Enterprise enables organizations to have a smarter, more tailored experience by using their own codebase to train it."
+          "explanation": "Correct! Copilot Enterprise includes everything in Copilot Business, plus more AI credits per user and priority access to new models and features."
         },
         {
           "text": "GitHub Copilot Enterprise has an extra layer of security, with IP indemnity and enterprise-grade security, safety, and privacy.",
@@ -1671,7 +1671,7 @@
           "explanation": "Incorrect. Copilot Free includes limited monthly code completions and an allowance of AI credits."
         },
         {
-          "text": "It provides several suggestions and chats per month directly in your IDE and on github.com.",
+          "text": "It provides 2,000 completions per month and a monthly allowance of AI credits, in your IDE and on github.com.",
           "correct": true,
           "explanation": "Correct. Copilot Free includes limited monthly code completions and AI credits, with model access through automatic selection."
         },
