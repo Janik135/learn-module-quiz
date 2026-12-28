@@ -2,7 +2,7 @@
   "exam": "GH-600",
   "course": "GH-600T00",
   "title": "Developing in Agentic AI Systems",
-  "generatedAt": "2026-12-21T11:49:02.863Z",
+  "generatedAt": "2026-12-28T13:05:40.598Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -361,27 +361,27 @@
       "id": "learn.github.agent-tooling-mcp-execution-environments#1",
       "module": "learn.github.agent-tooling-mcp-execution-environments",
       "learningPath": "learn.github.developing-agentic-systems-1",
-      "text": "Where do agents execute tasks when working with GitHub repositories?",
+      "text": "Which execution environments can Copilot in the cloud use?",
       "choices": [
         {
-          "text": "Directly on the developer's local machine.",
+          "text": "The browser tab used to submit the task.",
           "correct": false,
-          "explanation": "Incorrect. Agents do not execute tasks on your local machine."
+          "explanation": "Incorrect. The browser provides an interface for submitting and viewing tasks, not the environment that executes them."
         },
         {
-          "text": "Within workflows powered by GitHub Actions.",
+          "text": "A cloud sandbox or GitHub Actions.",
           "correct": true,
-          "explanation": "Correct! Agent tasks are executed through workflows."
+          "explanation": "Correct! Copilot in the cloud can execute tasks in a cloud sandbox or on GitHub Actions."
         },
         {
-          "text": "Inside the GitHub web interface without workflows.",
+          "text": "Only GitHub Actions workflows.",
           "correct": false,
-          "explanation": "Incorrect. Execution is not handled directly in the UI."
+          "explanation": "Incorrect. Copilot in the cloud can also use a cloud sandbox."
         },
         {
-          "text": "On external servers without using GitHub workflows.",
+          "text": "Only the developer's local IDE.",
           "correct": false,
-          "explanation": "Incorrect. Agent execution in GitHub relies on workflows."
+          "explanation": "Incorrect. Copilot in the cloud runs in a cloud environment. In an IDE, agent mode runs locally by default and can run terminal commands in a local sandbox when you enable sandboxing."
         }
       ],
       "multi": false
@@ -410,7 +410,7 @@
         {
           "text": "By applying changes only after deployment.",
           "correct": false,
-          "explanation": "Incorrect. Changes are reviewed before deployment."
+          "explanation": "Incorrect. A separate branch isolates changes while they're being prepared for review, before deployment."
         }
       ],
       "multi": false
@@ -419,12 +419,12 @@
       "id": "learn.github.agent-tooling-mcp-execution-environments#3",
       "module": "learn.github.agent-tooling-mcp-execution-environments",
       "learningPath": "learn.github.developing-agentic-systems-1",
-      "text": "What determines what an agent can do during workflow execution?",
+      "text": "What limits the GitHub API actions an agent can perform using a workflow's GITHUB_TOKEN?",
       "choices": [
         {
           "text": "The number of contributors in the repository.",
           "correct": false,
-          "explanation": "Incorrect. Contributors do not control permissions."
+          "explanation": "Incorrect. The contributor count doesn't determine the workflow token's permissions."
         },
         {
           "text": "Workflow permissions and the GITHUB_TOKEN scope.",
@@ -453,7 +453,7 @@
         {
           "text": "To automatically merge agent changes into the default branch.",
           "correct": false,
-          "explanation": "Incorrect. Pull requests require review before merging."
+          "explanation": "Incorrect. A pull request provides a place to review changes; merging depends on repository rules and the tools allowed."
         },
         {
           "text": "To provide a place to review and validate changes before merging.",
@@ -468,7 +468,7 @@
         {
           "text": "To execute code changes immediately without checks.",
           "correct": false,
-          "explanation": "Incorrect. Changes are validated before merging."
+          "explanation": "Incorrect. Pull requests provide a place to run checks and review changes, rather than immediately executing them."
         }
       ],
       "multi": false
@@ -487,12 +487,12 @@
         {
           "text": "Through events such as push or pull request.",
           "correct": true,
-          "explanation": "Correct! Events trigger workflow runs."
+          "explanation": "Correct! Events can trigger workflow runs, subject to token restrictions and approval requirements."
         },
         {
           "text": "Only when a repository is forked.",
           "correct": false,
-          "explanation": "Incorrect. Forking does not trigger workflows."
+          "explanation": "Incorrect. Workflow triggers aren't limited to forks."
         },
         {
           "text": "Only when code is downloaded locally.",
@@ -637,7 +637,7 @@
         {
           "text": "By executing actions outside GitHub.",
           "correct": false,
-          "explanation": "Incorrect. Actions remain within GitHub systems."
+          "explanation": "Incorrect. Executing outside GitHub doesn't by itself make actions visible or reviewable."
         },
         {
           "text": "By skipping validation steps.",

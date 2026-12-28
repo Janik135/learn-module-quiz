@@ -2,7 +2,7 @@
   "exam": "GH-200",
   "course": "GH-200T00",
   "title": "Automate your workflow with GitHub Actions",
-  "generatedAt": "2026-12-21T11:49:02.863Z",
+  "generatedAt": "2026-12-28T13:05:40.598Z",
   "source": "https://github.com/MicrosoftDocs/learn (CC BY 4.0)",
   "learningPaths": [
     {
@@ -169,9 +169,9 @@
           "explanation": "Larger runners offer increased CPU and memory, allowing you to run workflows that require more resources than standard runners provide."
         },
         {
-          "text": "GitHub's larger runners are available at no additional cost beyond standard runners.",
+          "text": "Larger runners never incur charges, even after included compute usage is exhausted.",
           "correct": false,
-          "explanation": "Larger runners incur additional costs based on their usage, unlike standard runners which may be included in your plan."
+          "explanation": "Larger-runner costs can draw from the monthly included compute usage for GitHub Team and GitHub Enterprise Cloud. After that shared amount is exhausted, additional usage is billed at the applicable rates."
         },
         {
           "text": "Larger runners come with completely different pre-installed tools compared to standard runners.",
